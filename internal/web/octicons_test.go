@@ -14,7 +14,7 @@ import (
 // Icons are Octicons, used at the size they are drawn (docs/design-system.md,
 // "Icons"). The page asks for them by name in its scripts and its HTML; this
 // holds the three to each other: what is asked for exists, what exists is
-// asked for, and the licence travels with the icons.
+// asked for, and the license travels with the icons.
 
 var iconName = regexp.MustCompile(`"([a-z]+(?:-[a-z]+)*-(?:12|16))"`)
 var iconRef = regexp.MustCompile(`octicons\.svg#([a-z0-9-]+)`)
@@ -79,13 +79,13 @@ func TestIconSizesAreOcticonSizes(t *testing.T) {
 	}
 }
 
-func TestOcticonsLicenceIsKept(t *testing.T) {
+func TestOcticonsLicenseIsKept(t *testing.T) {
 	b, err := os.ReadFile("octicons/LICENSE")
 	if err != nil {
 		t.Fatal(err)
 	}
 	if !strings.Contains(string(b), "MIT License") || !strings.Contains(string(b), "GitHub") {
-		t.Error("octicons/LICENSE is not GitHub's MIT licence")
+		t.Error("octicons/LICENSE is not GitHub's MIT license")
 	}
 }
 

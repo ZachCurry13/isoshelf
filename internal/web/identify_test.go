@@ -37,7 +37,7 @@ func TestIdentify(t *testing.T) {
 	}
 	got := decode[guessesResponse](t, request(t, s, http.MethodGet, "/api/guesses?path=mystery.iso", nil))
 	if len(got.Guesses) == 0 {
-		t.Fatal("no guesses for a disc labelled Ubuntu 22.04.3 LTS amd64")
+		t.Fatal("no guesses for a disc labeled Ubuntu 22.04.3 LTS amd64")
 	}
 	best := got.Guesses[0]
 	if best.Entry != "ubuntu-desktop-lts" {

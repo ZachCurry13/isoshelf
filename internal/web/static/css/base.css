@@ -15,7 +15,7 @@ a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 .muted { color: var(--muted); }
-/* An Octicon (icons.js): the colour of the text around it, at the size it is drawn. */
+/* An Octicon (icons.js): the color of the text around it, at the size it is drawn. */
 .octicon { display: inline-block; flex: none; fill: currentColor; vertical-align: text-bottom; overflow: visible; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 [hidden] { display: none !important; }

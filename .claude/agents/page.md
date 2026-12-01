@@ -22,7 +22,7 @@ House rules for the stylesheet:
 - Sizes are `rem` against `:root { font-size: 14px }`, which is what makes
   "larger text" in Settings work. Never a bare `px` font size.
 - Settings' answers arrive as `data-theme`, `data-contrast`, `data-text` and
-  `data-motion` on `<html>`. Honour them.
+  `data-motion` on `<html>`. Honor them.
 - Any `details.menu` has to go through `wireMenu`, or it will hang off the
   bottom of the window on a full drive.
 - A new setting is one entry in `SETTING_GROUPS` in `settings.js`, with the

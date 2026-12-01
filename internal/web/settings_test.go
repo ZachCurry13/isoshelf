@@ -162,25 +162,25 @@ func TestAContainerAsksOnceAboutUpdatingByItself(t *testing.T) {
 	}
 }
 
-// Status colours is one of three, and anything else a hand-edited settings file
-// might say becomes the standard colours rather than a theme nothing can draw.
-func TestStatusColoursAreOneOfThree(t *testing.T) {
+// Status colors is one of three, and anything else a hand-edited settings file
+// might say becomes the standard colors rather than a theme nothing can draw.
+func TestStatusColorsAreOneOfThree(t *testing.T) {
 	s := newServer(t, testDirs(t), "")
-	for _, want := range []string{settings.ColoursRedGreen, settings.ColoursBlueYellow, settings.ColoursStandard} {
+	for _, want := range []string{settings.ColorsRedGreen, settings.ColorsBlueYellow, settings.ColorsStandard} {
 		got := decode[stateJSON](t, request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": want}))
-		if got.Appearance.Colours != want {
-			t.Errorf("asked for %q, the page is told %q", want, got.Appearance.Colours)
+		if got.Appearance.Colors != want {
+			t.Errorf("asked for %q, the page is told %q", want, got.Appearance.Colors)
 		}
 	}
-	request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": settings.ColoursRedGreen})
+	request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": settings.ColorsRedGreen})
 	got := decode[stateJSON](t, request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": "neon"}))
-	if got.Appearance.Colours != settings.ColoursStandard {
-		t.Errorf("an unknown colour set became %q, want the standard colours", got.Appearance.Colours)
+	if got.Appearance.Colors != settings.ColorsStandard {
+		t.Errorf("an unknown color set became %q, want the standard colors", got.Appearance.Colors)
 	}
 	// The others survive it, and a reset puts it back.
-	request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": settings.ColoursBlueYellow, "high_contrast": true})
+	request(t, s, http.MethodPost, "/api/settings", map[string]any{"colours": settings.ColorsBlueYellow, "high_contrast": true})
 	got = decode[stateJSON](t, request(t, s, http.MethodPost, "/api/settings", map[string]any{"reset": true}))
-	if got.Appearance.Colours != settings.ColoursStandard || got.Appearance.HighContrast {
+	if got.Appearance.Colors != settings.ColorsStandard || got.Appearance.HighContrast {
 		t.Errorf("after a reset the appearance is %+v", got.Appearance)
 	}
 }

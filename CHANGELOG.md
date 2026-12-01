@@ -6,6 +6,16 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.15.2] - 2026-11-30
+
+### Upkeep: American spelling
+- **Words on the page and in the docs are spelled the American way** ("color",
+  "license", "centered", "behavior", "canceled"), including the style guide
+  page. Nothing about how isoshelf works changed, and a "Status colors"
+  choice saved earlier is kept.
+- The license line now reads "isoshelf contributors" instead of a person's
+  name.
+
 ## [v0.15.1] - 2026-11-23
 
 ### Upkeep: three holes from an audit

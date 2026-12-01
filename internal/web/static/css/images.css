@@ -63,7 +63,7 @@
 
 .empty { text-align: center; }
 
-/* A dismissed update (v0.8.2): still listed, greyed, until it's undone. */
+/* A dismissed update (v0.8.2): still listed, grayed, until it's undone. */
 .row.dismissed > :not(.row-actions) { opacity: 0.6; }
 .dismissed-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
 .dismissed-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-6); }

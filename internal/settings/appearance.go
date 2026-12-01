@@ -10,10 +10,10 @@ type Appearance struct {
 	// HighContrast darkens text and strengthens borders, for a screen in
 	// sunlight or eyes that want the edges clearer.
 	HighContrast bool `json:"high_contrast,omitempty"`
-	// Colours is ColoursStandard, ColoursRedGreen or ColoursBlueYellow: the
-	// page's colours, or a set chosen to stay apart for the common kinds of
-	// colour blindness. Statuses lean on green and red, so it matters.
-	Colours string `json:"colours,omitempty"`
+	// Colors is ColorsStandard, ColorsRedGreen or ColorsBlueYellow: the
+	// page's colors, or a set chosen to stay apart for the common kinds of
+	// color blindness. Statuses lean on green and red, so it matters.
+	Colors string `json:"colours,omitempty"`
 	// LargerText makes every word on the page bigger, without the browser's
 	// own zoom, which people often don't know is there.
 	LargerText bool `json:"larger_text,omitempty"`
@@ -30,26 +30,26 @@ const (
 	ThemeDark   = "dark"
 )
 
-// The colour sets. These are Primer's own names for its themes, which is why
+// The color sets. These are Primer's own names for its themes, which is why
 // the second is spelt the American way and the third is a medical term.
 const (
-	ColoursStandard   = ""
-	ColoursRedGreen   = "colorblind"
-	ColoursBlueYellow = "tritanopia"
+	ColorsStandard   = ""
+	ColorsRedGreen   = "colorblind"
+	ColorsBlueYellow = "tritanopia"
 )
 
 // On reads a switch that is on until the user turns it off: the settings
 // file leaves out what nobody has answered, and the answer then is "yes".
 func On(v *bool) bool { return v == nil || *v }
 
-// CleanColours turns anything unexpected into ColoursStandard, for the same
+// CleanColors turns anything unexpected into ColorsStandard, for the same
 // reason as CleanTheme.
-func CleanColours(colours string) string {
-	switch colours {
-	case ColoursRedGreen, ColoursBlueYellow:
-		return colours
+func CleanColors(colors string) string {
+	switch colors {
+	case ColorsRedGreen, ColorsBlueYellow:
+		return colors
 	}
-	return ColoursStandard
+	return ColorsStandard
 }
 
 // CleanTheme turns anything unexpected into ThemeSystem, so a hand-edited

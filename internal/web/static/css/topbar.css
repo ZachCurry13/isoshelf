@@ -24,7 +24,7 @@
 /* A disc on a shelf: the name, drawn. It replaced three stacked bars in
    v0.6.1, which read as a menu button. The disc's hole is cut out of the
    shape rather than painted, so it shows whatever is behind it; the shelf is
-   the text colour thinned, so the mark follows the palette. */
+   the text color thinned, so the mark follows the palette. */
 .logo-disc { fill: var(--header-fg-strong); }
 .logo-shelf { fill: color-mix(in srgb, var(--header-fg-strong), transparent 35%); }
 .brand-name { font-size: var(--text-large); font-weight: 600; color: var(--header-fg-strong); }

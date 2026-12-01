@@ -174,7 +174,7 @@ the archive timer and the update scheduler "next" after all three shipped.
 - **The architecture badge shows only when it isn't ordinary 64-bit PC.**
 - **In a container, isoshelf asks once** whether to update images
   automatically; everywhere else it stays off by default.
-- Order: v0.6.1 is upload speed and the good-neighbour pass; v0.7.0 is this;
+- Order: v0.6.1 is upload speed and the good-neighbor pass; v0.7.0 is this;
   then the rest of the queue. Details in TODO.
 
 ## Decided 2026-09-24 (the maintainer, using v0.6.0)
@@ -312,3 +312,7 @@ Earlier releases, v0.9.2 back to the start, are written up in
   release. The release is also the whole fix for the v0.11.0 programs having
   been built with Go 1.27.3. Closing #108 follows from the merge.
 
+
+- **Spelling:** text, docs and code comments use American spelling. The saved
+  "colours" settings key keeps its old name so earlier choices still load.
+  Next: the 43 source files over 200 lines, split when next changed.

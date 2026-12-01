@@ -10,7 +10,7 @@ is one the page could not be read for; it is not a rule until someone reads it.
 ## Foundations
 
 **Layout** ([source](https://primer.style/foundations/layout))
-- F1. Full pages are centred, at most 1280px wide. Content padding is 16px up to 1012px and 24px from 1280px.
+- F1. Full pages are centered, at most 1280px wide. Content padding is 16px up to 1012px and 24px from 1280px.
 - F2. Under 768px one column; from 768px up to two; from 1400px up to three.
 - F3. Breakpoints (reference values, not rules): 320, 544, 768, 1012, 1280, 1400.
 - F4. Settings-style list and detail: on narrow screens show the list or the detail, with a parent link back; never both.
@@ -25,20 +25,20 @@ is one the page could not be read for; it is not a rule until someone reads it.
 **Typography** ([source](https://primer.style/product/primitives/typography/), [guide](https://primer.style/foundations/typography))
 - F10. Body medium 14px/1.5 is the dense default. Weights 300, 400, 500, 600 only. Caption and body small 12px. Title small 16/600.
 - F11. Units in rem; unitless line heights. Left-aligned text, about 80 characters per line at most.
-- F12. Monospace is for code (file names and versions are code here). Don't make emphasis with colour alone.
+- F12. Monospace is for code (file names and versions are code here). Don't make emphasis with color alone.
 - F13. Headings: use semantic order; never change the order for looks.
 - F14. Links navigate or download; buttons act. Links prefer an underline or another signifier meeting contrast.
 
-**Colour** ([source](https://primer.style/accessibility/color-considerations))
-- F15. Never colour alone: state needs text or an icon too. Contrast 4.5:1 text, 3:1 large text, input borders, functional icons.
-- F16. Light and dark both pass; high-contrast themes exist; forced-colours mode is left alone.
+**Color** ([source](https://primer.style/accessibility/color-considerations))
+- F15. Never color alone: state needs text or an icon too. Contrast 4.5:1 text, 3:1 large text, input borders, functional icons.
+- F16. Light and dark both pass; high-contrast themes exist; forced-colors mode is left alone.
 - F17. Octicon pairs: info = accent, check = success, x = danger, alert = attention. Per-role meanings elsewhere are **unverified**.
 
 **Icons** ([source](https://primer.style/octicons/usage-guidelines/))
 - F18. Octicons at 12, 16 or 24px, only at their drawn size; 16 is the default; 12 only in condensed UI.
-- F19. Don't recolour except to `fgColor-onEmphasis` on a coloured background. A meaningful icon has 3:1 contrast.
+- F19. Don't recolor except to `fgColor-onEmphasis` on a colored background. A meaningful icon has 3:1 contrast.
 - F20. Decorative icons are `aria-hidden`. Meaningful ones have `aria-label` and `role="img"`.
-- F21. Outline for off, filled for on. MIT licence, "(c) GitHub, Inc." (check the LICENSE file for the artwork).
+- F21. Outline for off, filled for on. MIT license, "(c) GitHub, Inc." (check the LICENSE file for the artwork).
 - F22. An icon-only button needs an accessible name (visible text, then sr-only text, then `aria-labelledby`, then `aria-label`), written verb-noun.
 
 **Accessibility** ([focus](https://primer.style/accessibility/design-guidance/focus-management), [motion](https://primer.style/accessibility/design-guidance/motion-and-animation), [semantics](https://primer.style/accessibility/design-guidance/semantic-html-and-aria))
@@ -77,7 +77,7 @@ is one the page could not be read for; it is not a rule until someone reads it.
 - C12. Explains why content is missing: a title, optional brief secondary text, at most one primary action and a link; a graphic never carries the meaning alone.
 
 **Dialog** ([source](https://primer.style/product/components/dialog/))
-- C13. A title (an h1 labelled by `aria-labelledby`) and a close button that can't be hidden; primary actions on the right, secondary on the left; single column.
+- C13. A title (an h1 labeled by `aria-labelledby`) and a close button that can't be hidden; primary actions on the right, secondary on the left; single column.
 - C14. A dialog with form changes isn't dismissed by the backdrop. Esc closes the top one. A 16px safe area; with inputs it is full-screen on narrow screens.
 - C15. Confirmation dialogs: a specific title under five words (never "Are you sure?"), a body naming what is affected, imperative buttons of one to three words, never Yes and No, danger styling on the destructive one. Don't confirm low-risk or easily undone actions.
 
@@ -86,7 +86,7 @@ is one the page could not be read for; it is not a rule until someone reads it.
 
 **Forms** ([source](https://primer.style/product/ui-patterns/forms/))
 - C17. Labels three words or fewer, sentence case, never a placeholder instead of a label; fields stacked vertically; required fields marked; errors say what is wrong and how to fix it; `aria-invalid` and `aria-describedby`; avoid disabled submit.
-- C18. ToggleSwitch applies at once, is labelled with a noun or verb (not the state), has `aria-labelledby`, and never replaces a checkbox. Checkboxes and radios sit in groups.
+- C18. ToggleSwitch applies at once, is labeled with a noun or verb (not the state), has `aria-labelledby`, and never replaces a checkbox. Checkboxes and radios sit in groups.
 - C19. Saving: explicit by default; automatic only for toggles, segmented controls and single-select menus; don't mix in one form; say with text whether it saved; one save button, enabled, with an active verb; failure keeps the data.
 
 **Progress and loading** ([source](https://primer.style/ui-patterns/loading))
@@ -103,7 +103,7 @@ is one the page could not be read for; it is not a rule until someone reads it.
 - P1. Empty states ([source](https://primer.style/ui-patterns/empty-states)): a title, one primary action, no vague "There was a problem", alert icon on errors.
 - P2. Degraded states ([source](https://primer.style/ui-patterns/degraded-experiences)): when a secondary part fails, show the page without it and say so; hide counts that are unavailable; never disable a control because of availability.
 - P3. Notifications ([source](https://primer.style/ui-patterns/notification-messaging)): avoid toasts; use a Banner or an inline message near the control; keep a dialog open while its action runs and show a failure Banner at its top; if success is obvious, announce it to screen readers only.
-- P4. Filtering ([source](https://primer.style/product/scenario-patterns/filter/)): filters above the content they govern, named; every filter input visibly labelled; the trigger shows the selected value; a way back from applied filters that doesn't rely on colour; empty results name the filters and offer reset; result changes announced in a `role="status"` region.
+- P4. Filtering ([source](https://primer.style/product/scenario-patterns/filter/)): filters above the content they govern, named; every filter input visibly labeled; the trigger shows the selected value; a way back from applied filters that doesn't rely on color; empty results name the filters and offer reset; result changes announced in a `role="status"` region.
 - P5. Navigation ([source](https://primer.style/product/ui-patterns/navigation/)): start the page with a PageHeader; tabs directly above their content; skip links; tab order follows visual order; narrow filters move into a menu.
 - P6. Progressive disclosure ([source](https://primer.style/ui-patterns/progressive-disclosure)): sparingly; a chevron for show more, an ellipsis for truncated text, a kebab for menus; never a caret.
 - P7. Drag and drop ([source](https://primer.style/accessibility/patterns/drag-and-drop/)): always another way to do it; keyboard dragging from a grab icon with arrows, Enter or Space, and Escape; announce every step through a live region; visual cues for origin and destination.
@@ -111,4 +111,4 @@ is one the page could not be read for; it is not a rule until someone reads it.
 
 ## Not covered by the sources read (unverified)
 
-Per-role colour meanings, tooltip requirements for icon buttons, truncation rules, tab ARIA details, motion and shadow values, touch target minimums beyond 24px, landmarks, and the CSS-only `Box` and `Box-row` list pattern (the chosen draft used it). These need the pages read in a real browser.
+Per-role color meanings, tooltip requirements for icon buttons, truncation rules, tab ARIA details, motion and shadow values, touch target minimums beyond 24px, landmarks, and the CSS-only `Box` and `Box-row` list pattern (the chosen draft used it). These need the pages read in a real browser.

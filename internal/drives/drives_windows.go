@@ -11,7 +11,7 @@ var (
 )
 
 // label asks Windows for a volume's name. It works for drive letters, mapped
-// network drives and UNC paths; an unlabelled or unreadable volume gives "".
+// network drives and UNC paths; an unlabeled or unreadable volume gives "".
 func label(path string) string {
 	root, err := syscall.UTF16PtrFromString(path)
 	if err != nil {

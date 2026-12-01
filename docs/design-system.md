@@ -1,7 +1,7 @@
 # The design system
 
 How the page looks, in one place, and how to change it. Read this before
-touching a colour, a size or a stylesheet.
+touching a color, a size or a stylesheet.
 
 isoshelf's look is [Primer](https://primer.style) - GitHub's design system -
 taken as its design tokens (`@primer/primitives 11.10.0`, MIT) and its component
@@ -25,7 +25,7 @@ primer.css     Primer's tokens, under Primer's names. Generated. Never edited.
 tokens.css     isoshelf's names for them: --surface, --muted, --ok-fg ...
    |           The one file that says what each name is. Hand-written.
 the rest       One stylesheet per part of the page, using only tokens.css's
-               names. No colour, shadow or Primer name of its own.
+               names. No color, shadow or Primer name of its own.
 ```
 
 Because the rules are in the middle layer, a different design is a different
@@ -109,24 +109,24 @@ micro-labels: Primer doesn't use them.
 
 ## Themes, and what Settings changes
 
-Three attributes on `<html>` pick the colours: `data-color-mode` (`auto`,
+Three attributes on `<html>` pick the colors: `data-color-mode` (`auto`,
 `light` or `dark`; `auto` follows the computer), `data-light-theme` and
 `data-dark-theme`. `settings.js` sets them from the Look settings, and
 `index.html` carries the defaults so the page is right before any script runs.
-`primer.css` defines twelve themes: light or dark, with ordinary colours or one of
-Primer's two sets for colour blindness (`colorblind`, for red-green, and
+`primer.css` defines twelve themes: light or dark, with ordinary colors or one of
+Primer's two sets for color blindness (`colorblind`, for red-green, and
 `tritanopia`, for blue-yellow), each ordinary or high contrast. Their names are
 those three put together: `light`, `dark_high_contrast`, `light_colorblind`,
 `dark_tritanopia_high_contrast` and so on. `settings.js` builds the name from the
-Theme, Status colours and Higher contrast choices; `internal/web/primer` lists
+Theme, Status colors and Higher contrast choices; `internal/web/primer` lists
 them all.
 
-- **Status colours** selects a colour-blind set: red-green turns the greens into
+- **Status colors** selects a color-blind set: red-green turns the greens into
   blue and the reds into orange, so the statuses and the primary button no longer
   depend on telling them apart.
 - **Higher contrast** selects the high-contrast version of whichever set is in use. It also sets
   `data-contrast="high"`, which `accessibility.css` uses for the one thing that
-  is not a colour: every status goes back to being a filled chip, not a dot.
+  is not a color: every status goes back to being a filled chip, not a dot.
 - **Larger text** sets `data-text="large"`, which raises the root size from 14 to
   16 px. Everything else is in `rem`, so everything follows.
 - **Reduce motion** sets `data-motion="reduce"`; `accessibility.css` stops the
@@ -147,7 +147,7 @@ holds, and none is over 200 lines.
 | `target.css` | the page header: the folder as the title, its type, room left, its buttons |
 | `feedback.css` | progress bars, the spinner, the Banner, the blank slate, field errors |
 | `controls.css` | buttons (ordinary, primary, danger), fields, chips, the switch, tooltips |
-| `status.css` | status colours and the outlined pill that carries a status word |
+| `status.css` | status colors and the outlined pill that carries a status word |
 | `labels.css` | Primer's Label and Counter |
 | `images.css` | the list of images as a box of rows, and the phone layout |
 | `logos.css` | the logo tile |
@@ -161,16 +161,16 @@ holds, and none is over 200 lines.
 | `identify.css` | the What is this file dialog |
 | `dialogs.css` | the question, the checklist, the bug report |
 | `downloads.css` | the downloads bar, adding a file, the drop overlay |
-| `accessibility.css` | what higher contrast and less motion change beyond colour |
+| `accessibility.css` | what higher contrast and less motion change beyond color |
 
 ## The rules, and the tests that hold them
 
-They are tests because the way this goes wrong is quiet: one colour typed into
+They are tests because the way this goes wrong is quiet: one color typed into
 one rule looks fine in light and is wrong in dark and in high contrast, and
 nobody notices until someone who needs those does. All are in
 `internal/web/css_test.go`.
 
-- A rule uses a name from `tokens.css`, never a colour: `TestNoRawColoursOutsideTokens`.
+- A rule uses a name from `tokens.css`, never a color: `TestNoRawColorsOutsideTokens`.
 - Only `tokens.css` names Primer: `TestOnlyTokensCssUsesPrimerNames`.
 - Every name a rule uses is defined: `TestEveryTokenUsedIsDefined`. Three are
   set by the scripts instead, because they are measured or per-element, not part
@@ -185,18 +185,18 @@ nobody notices until someone who needs those does. All are in
 - No stylesheet runs past 200 lines: `TestStylesheetsStayShort`.
 - Every padding, margin and gap is on Primer's spacing scale: `TestSpacingIsOnPrimersScale`,
   `TestSpacingTokensAreThePrimerScale` (`css_scale_test.go`).
-- Icons exist, are used, are Octicon sizes and keep their licence: `TestEveryIconAskedForExists`
-  and its neighbours (`octicons_test.go`).
+- Icons exist, are used, are Octicon sizes and keep their license: `TestEveryIconAskedForExists`
+  and its neighbors (`octicons_test.go`).
 
 And in `internal/docs`: this document names every token, every stylesheet and
 the pinned Primer version.
 
 ## How to
 
-**Change a colour or a size.** Change the value in `tokens.css`. Nothing else.
+**Change a color or a size.** Change the value in `tokens.css`. Nothing else.
 If the new value is a different Primer token, say which in the table above.
 
-**Add a colour.** Add a name in `tokens.css` defined from a Primer token, add it
+**Add a color.** Add a name in `tokens.css` defined from a Primer token, add it
 to the table, then run `go run ./internal/web/primer/fetch` (the Primer token it
 uses has to be in `primer.css` for every theme). Use the new name in the
 rule.
@@ -225,15 +225,15 @@ change. Link it from `index.html` and `styleguide.html`.
 
 ## Icons
 
-Icons are GitHub's Octicons (MIT, "(c) GitHub, Inc.", licence in
+Icons are GitHub's Octicons (MIT, "(c) GitHub, Inc.", license in
 `internal/web/octicons/LICENSE`), at the size they are drawn: 16 px, or 12 px in a
 condensed place (a field's error message). They are one SVG sprite,
 `static/octicons.svg`, built from the names in `internal/web/octicons` by
 `go run ./internal/web/octicons/fetch` (it goes online, like the others), and drawn
 by `icon("name-16")` in `icons.js` or, in the HTML, `<use href="/static/octicons.svg#name-16">`.
-An icon takes the colour of the text around it; a decorative one is `aria-hidden`,
+An icon takes the color of the text around it; a decorative one is `aria-hidden`,
 one that says something alone has a label. Tests (`octicons_test.go`) hold the three
-together: what is asked for exists, what is in the sprite is used, and the licence
+together: what is asked for exists, what is in the sprite is used, and the license
 stays.
 
 ## Spacing
@@ -265,6 +265,6 @@ under the field; and the queue can be reordered from the keyboard.
 transitions only run when the operating system allows motion.
 
 **Things Primer's pages could not be read for** (see the end of
-`docs/primer-guidelines.md`): per-role colour meanings, tab ARIA details, truncation
+`docs/primer-guidelines.md`): per-role color meanings, tab ARIA details, truncation
 and tooltip rules, and the CSS-only Box and Box-row list pattern. They are followed
 as far as they could be read.

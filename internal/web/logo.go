@@ -13,7 +13,7 @@ import (
 
 // logo serves a distro logo: one of the built-in ones, one fetched earlier,
 // or one fetched now. Images without a logo get a 404 and the page draws
-// coloured initials instead.
+// colored initials instead.
 func (s *Server) logo(w http.ResponseWriter, r *http.Request) {
 	slug := strings.TrimSuffix(r.PathValue("slug"), ".svg")
 	builtin, _ := fs.Sub(staticFiles, "static/logos")

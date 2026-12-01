@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-// Being a good neighbour to the projects' servers (#59). They are run by
+// Being a good neighbor to the projects' servers (#59). They are run by
 // volunteers as often as not, and a tool that thousands of people point at
 // them has to take "not now" for an answer.
 //

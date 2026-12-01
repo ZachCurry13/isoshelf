@@ -1,6 +1,6 @@
 "use strict";
 
-// The logo tile: the project's logo, or coloured initials when it has none.
+// The logo tile: the project's logo, or colored initials when it has none.
 
 // logoTile is the project logo, or colored initials when there is none.
 function logoTile(item) {

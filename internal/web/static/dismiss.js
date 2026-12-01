@@ -1,7 +1,7 @@
 "use strict";
 
 // Dismissing an update (v0.8.2, #56): for 7, 30 or 90 days, or for good. The
-// row stays in the list, greyed and sorted with the up-to-date ones, and is
+// row stays in the list, grayed and sorted with the up-to-date ones, and is
 // left out of the updates count, Update all and updating by itself. The
 // date holds whatever comes out meanwhile; somebody chose a date, not a
 // version. Settings lists everything dismissed, with Undo.
@@ -44,7 +44,7 @@ function dismissField(item) {
   return el("div", {},
     el("div", { class: "version-set" }, pick,
       el("button", { type: "button", class: "btn small", onclick: () => setDismiss(item.entry, pick.value) }, "Dismiss")),
-    el("div", { class: "muted" }, "Stop showing this update. The image stays in the list, greyed, and isn't counted."));
+    el("div", { class: "muted" }, "Stop showing this update. The image stays in the list, grayed, and isn't counted."));
 }
 
 async function setDismiss(entry, dismiss) {

@@ -134,7 +134,7 @@ func (s *Server) execute(ctx context.Context, target string, profile scan.Profil
 		s.lastErr = err.Error()
 	}
 	// A scan the scheduler started ends by queueing what it found. Only if
-	// it actually finished: a cancelled scan has seen part of the folder,
+	// it actually finished: a canceled scan has seen part of the folder,
 	// and acting on half a look is how a folder gets surprised.
 	if s.autoQueue {
 		s.autoQueue = false

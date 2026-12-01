@@ -24,7 +24,7 @@ function renderRow(item) {
     onclick: () => setTrack(item.entry, { starred: !track.starred }),
   }, icon(track.starred ? "star-fill-16" : "star-16"));
 
-  // Status: Primer's Label, in the colour of what it means.
+  // Status: Primer's Label, in the color of what it means.
   const status = el("div", { class: "row-status" },
     isDismissed(item)
       ? el("span", { class: "pill s-muted" }, dismissedWords(item))
@@ -148,7 +148,7 @@ function shortDate(iso) {
 // rememberRowFocus and restoreRowFocus keep the keyboard where it was when the
 // list is drawn again, which happens after almost anything: on the same
 // control of the same image if it is still there, and otherwise on its
-// neighbour, so that removing an image doesn't drop focus to the top of the
+// neighbor, so that removing an image doesn't drop focus to the top of the
 // page (Primer: after content is removed, move focus somewhere logical).
 function rememberRowFocus() {
   const active = document.activeElement;

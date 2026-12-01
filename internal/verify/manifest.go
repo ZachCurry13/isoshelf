@@ -140,7 +140,7 @@ func baseName(name string) string {
 }
 
 // Hash computes a file's digest with the given algorithm, as lowercase hex.
-// It stops when ctx is cancelled, and reports the bytes read so far to
+// It stops when ctx is canceled, and reports the bytes read so far to
 // progress, if not nil.
 func Hash(ctx context.Context, name string, algo Algorithm, progress func(done int64)) (string, error) {
 	h, err := New(algo)

@@ -11,7 +11,7 @@ import (
 
 // The rules that keep the look in one place (docs/design-system.md). They are
 // tests rather than advice because the way this goes wrong is quiet: one
-// colour typed into one rule works, looks fine in light, and is wrong in dark
+// color typed into one rule works, looks fine in light, and is wrong in dark
 // and in high contrast, and nobody sees it until someone who needs those does.
 
 // handWritten are the stylesheets a person edits; primer.css is generated.
@@ -23,7 +23,7 @@ func handWritten(t *testing.T) map[string]string {
 }
 
 // Names that are set from outside the stylesheets, one per element, by the
-// scripts: a brand colour and a logo for a tile, and how tall the downloads
+// scripts: a brand color and a logo for a tile, and how tall the downloads
 // bar is. Everything else must be
 // defined in a stylesheet.
 var setByScripts = map[string]bool{"--brand": true, "--logo": true, "--dock-height": true}
@@ -49,7 +49,7 @@ func TestEveryTokenUsedIsDefined(t *testing.T) {
 
 // primer.css has a block per theme, so a name can be defined in light and
 // missing in dark. Each of the twelve themes must define every Primer name the
-// page uses, or one of them (Higher contrast, say) loses a colour.
+// page uses, or one of them (Higher contrast, say) loses a color.
 func TestEveryThemeDefinesEveryPrimerName(t *testing.T) {
 	src := readStatic(t, "css/primer.css")
 	root, err := primer.Parse(src)
@@ -110,19 +110,19 @@ func TestPrimerFileMatchesThePinnedVersion(t *testing.T) {
 	}
 }
 
-var rawColour = regexp.MustCompile(`(?i):[^;{}]*(#[0-9a-f]{3,8}\b|\brgba?\(|\bhsla?\(|\blight-dark\(|\b(white|black)\b)`)
+var rawColor = regexp.MustCompile(`(?i):[^;{}]*(#[0-9a-f]{3,8}\b|\brgba?\(|\bhsla?\(|\blight-dark\(|\b(white|black)\b)`)
 var comment = regexp.MustCompile(`(?s)/\*.*?\*/`)
 
-// A colour typed into a rule is a colour the themes can't change. Rules use
+// A color typed into a rule is a color the themes can't change. Rules use
 // the names in tokens.css; tokens.css alone says what they are.
-func TestNoRawColoursOutsideTokens(t *testing.T) {
+func TestNoRawColorsOutsideTokens(t *testing.T) {
 	for name, css := range handWritten(t) {
 		if name == "tokens.css" {
 			continue
 		}
 		for i, line := range strings.Split(comment.ReplaceAllString(css, ""), "\n") {
-			if rawColour.MatchString(line) {
-				t.Errorf("css/%s: a colour written into a rule (line %d of the file without its comments):\n  %s\n"+
+			if rawColor.MatchString(line) {
+				t.Errorf("css/%s: a color written into a rule (line %d of the file without its comments):\n  %s\n"+
 					"Use a name from css/tokens.css; if none fits, add one there.", name, i+1, strings.TrimSpace(line))
 			}
 		}

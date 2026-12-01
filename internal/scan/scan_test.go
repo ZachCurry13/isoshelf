@@ -195,7 +195,7 @@ func TestScanErrors(t *testing.T) {
 	ctx, cancel := context.WithCancel(context.Background())
 	cancel()
 	if _, err := Scan(ctx, dir, cat, Options{}); !errors.Is(err, context.Canceled) {
-		t.Errorf("cancelled scan: got %v, want context.Canceled", err)
+		t.Errorf("canceled scan: got %v, want context.Canceled", err)
 	}
 }
 

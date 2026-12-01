@@ -5,7 +5,7 @@
 //
 // The logos come from Simple Icons (CC0 1.0). Entries without one, and
 // catalogs the user adds later, fall back to the running app fetching a logo
-// on demand or drawing coloured initials.
+// on demand or drawing colored initials.
 package main
 
 import (

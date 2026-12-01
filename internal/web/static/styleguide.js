@@ -79,7 +79,7 @@ function fillSwatches() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-  // A tile's colour and logo are set here, the way the app's own scripts do it,
+  // A tile's color and logo are set here, the way the app's own scripts do it,
   // because the page's policy refuses a style attribute in the markup.
   for (const tile of document.querySelectorAll("[data-brand]")) {
     tile.style.setProperty("--brand", tile.dataset.brand);

@@ -92,7 +92,7 @@ type Result struct {
 }
 
 // Run scans the target and, if asked, checks it online. The state is saved
-// even when ctx is cancelled partway, in which case Run returns the result so
+// even when ctx is canceled partway, in which case Run returns the result so
 // far together with ctx.Err().
 func Run(ctx context.Context, opts Options) (*Result, error) {
 	if opts.Now == nil {

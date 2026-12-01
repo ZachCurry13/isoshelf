@@ -1,4 +1,4 @@
-/* The logo tile beside each image: a project logo, or coloured initials. */
+/* The logo tile beside each image: a project logo, or colored initials. */
 
 .logo {
   width: 26px;
@@ -14,8 +14,8 @@
   margin-top: var(--sp-2);
 }
 .logo.has-logo {
-  /* A logo with no brand colour (the plain disc) is drawn in the tile's text
-     colour, which for initials is white: invisible on a card. The muted colour
+  /* A logo with no brand color (the plain disc) is drawn in the tile's text
+     color, which for initials is white: invisible on a card. The muted color
      is what a mark with no identity of its own should be. */
   color: var(--muted);
   background-color: var(--brand, currentColor);

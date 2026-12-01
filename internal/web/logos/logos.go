@@ -1,7 +1,7 @@
 // Package logos finds the distro logos the page shows. Logos for the
 // built-in catalog ship inside isoshelf; anything else, such as an entry
 // added after this release or one from the user's own catalog, is fetched
-// once and kept in the settings folder. Images without a logo get coloured
+// once and kept in the settings folder. Images without a logo get colored
 // initials drawn by the page.
 //
 // The logos come from Simple Icons (CC0 1.0). They are used to identify the
