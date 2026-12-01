@@ -60,9 +60,9 @@ func TestContrastInEveryTheme(t *testing.T) {
 		look := func(n string) rgba {
 			v, ok := resolveVar(n, tokens, vars, 0)
 			if !ok {
-				t.Fatalf("%s: %s doesn't come to a colour", name, n)
+				t.Fatalf("%s: %s doesn't come to a color", name, n)
 			}
-			c, err := parseColour(v)
+			c, err := parseColor(v)
 			if err != nil {
 				t.Fatalf("%s: %s: %v", name, n, err)
 			}
@@ -149,10 +149,10 @@ func primerThemes(t *testing.T) map[string]map[string]string {
 
 type rgba struct{ r, g, b, a float64 }
 
-func parseColour(v string) (rgba, error) {
+func parseColor(v string) (rgba, error) {
 	h := strings.TrimPrefix(v, "#")
 	if h == v || (len(h) != 6 && len(h) != 8) {
-		return rgba{}, fmt.Errorf("%q isn't a #rrggbb or #rrggbbaa colour", v)
+		return rgba{}, fmt.Errorf("%q isn't a #rrggbb or #rrggbbaa color", v)
 	}
 	n, err := strconv.ParseUint(h, 16, 32)
 	if err != nil {

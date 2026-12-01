@@ -1,22 +1,22 @@
-/* The look, in one place: isoshelf's own names for colour, shape and type,
+/* The look, in one place: isoshelf's own names for color, shape and type,
    each one defined from a Primer token (https://primer.style/product/primitives).
 
    This file is the seam. Every other stylesheet here uses only the names
-   defined below and never a Primer name, a colour or a shadow of its own, so a
+   defined below and never a Primer name, a color or a shadow of its own, so a
    different design is a different set of values in this file (and, if it comes
    from another system, its own generated file beside primer.css). The test in
-   internal/web checks both halves: nothing else uses a raw colour, and every
+   internal/web checks both halves: nothing else uses a raw color, and every
    name used anywhere is defined.
 
    The Primer names below are real; primer.css (generated, not edited) defines
    them for twelve themes - light or dark, ordinary or one of the two sets for
-   colour blindness, ordinary or high contrast - and is switched by three
+   color blindness, ordinary or high contrast - and is switched by three
    attributes on <html> that Settings sets: data-color-mode (auto, light or
-   dark), data-light-theme and data-dark-theme. Higher contrast and the colour
+   dark), data-light-theme and data-dark-theme. Higher contrast and the color
    sets are not overrides here but more Primer themes. */
 
 :root {
-  /* Surfaces and text. The page and its cards are the same colour, told apart
+  /* Surfaces and text. The page and its cards are the same color, told apart
      by a border, as on GitHub; --surface-2 is the quiet step used for table
      headings and panels, --inset for a field set into the page. */
   --bg: var(--bgColor-default);
@@ -67,7 +67,7 @@
   --shadow-dialog: var(--shadow-floating-large);
   --backdrop: var(--overlay-backdrop-bgColor);
 
-  /* What a status means, as a word colour and a tint to sit it on. */
+  /* What a status means, as a word color and a tint to sit it on. */
   --ok-fg: var(--fgColor-success);          --ok-bg: var(--bgColor-success-muted);
   --update-fg: var(--fgColor-attention);    --update-bg: var(--bgColor-attention-muted);
   --bad-fg: var(--fgColor-danger);          --bad-bg: var(--bgColor-danger-muted);
@@ -78,7 +78,7 @@
   --muted-fg: var(--fgColor-muted);         --muted-bg: var(--bgColor-neutral-muted);
   --star: var(--fgColor-attention);
   /* The edge of a Label: Primer draws a status as an outlined pill whose edge
-     is the emphasis colour of its role and whose words are the plain one. */
+     is the emphasis color of its role and whose words are the plain one. */
   --ok-border: var(--borderColor-success-emphasis);
   --update-border: var(--borderColor-attention-emphasis);
   --bad-border: var(--borderColor-danger-emphasis);

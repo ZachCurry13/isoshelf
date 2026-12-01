@@ -69,7 +69,7 @@ func (s *Server) hostOfLocked(j *job) string {
 }
 
 // atOnceWithoutLimit is how many run together when no limit is set. Tests set
-// s.atOnce to run one at a time, which is what most of the queue's behaviour
+// s.atOnce to run one at a time, which is what most of the queue's behavior
 // is easiest to see with.
 func (s *Server) atOnceWithoutLimit() int {
 	if s.atOnce > 0 {

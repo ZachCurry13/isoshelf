@@ -229,7 +229,7 @@ Then:
   "x86" for a 32-bit image because it drew the raw value (v0.5.0 fixed it).
   Anything drawn from a catalog field goes through a map to what a person
   calls it.
-- **Before changing what a release is labelled, work out what the copies
+- **Before changing what a release is labeled, work out what the copies
   already installed will ask for.** v0.4.10 marked every `v0.*` as a
   pre-release; GitHub leaves those out of `/releases/latest`, which is what
   every isoshelf already installed asks - so the update notice went silent

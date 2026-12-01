@@ -2,7 +2,7 @@
 
 // Octicons, GitHub's icon set, drawn from the sprite static/octicons.svg
 // (docs/design-system.md, "Icons"). An icon is used at the size it is drawn -
-// 16 px, or 12 px where the name ends in -12 - and takes the colour of the text
+// 16 px, or 12 px where the name ends in -12 - and takes the color of the text
 // around it. Which names exist is internal/web/octicons.
 
 const SVG_NS = "http://www.w3.org/2000/svg";

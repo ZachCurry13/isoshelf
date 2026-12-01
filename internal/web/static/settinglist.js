@@ -12,7 +12,7 @@ function look() {
 }
 
 // switchRow is the control most settings use: Primer's ToggleSwitch, which
-// applies the setting at once and says so (nothing to press). It is labelled
+// applies the setting at once and says so (nothing to press). It is labeled
 // with what it controls, not with its state. Most save through /api/settings,
 // which is what change describes; the few with a request of their own pass
 // instead, and change is then unused.
@@ -93,14 +93,14 @@ const LOOK_SETTINGS = {
         ], look().theme || "", (theme) => ({ theme })),
       },
       {
-        name: "Status colours",
+        name: "Status colors",
         fields: ["colours"],
-        hint: "Colours that stay apart for the common kinds of colour blindness, instead of green and red.",
-        words: "accessibility colour color blind blindness colorblind red green protanopia deuteranopia tritanopia blue yellow status",
-        control: () => choiceRow("Status colours", [
+        hint: "Colors that stay apart for the common kinds of color blindness, instead of green and red.",
+        words: "accessibility color color blind blindness colorblind red green protanopia deuteranopia tritanopia blue yellow status",
+        control: () => choiceRow("Status colors", [
           ["", "Standard"],
-          ["colorblind", "Red-green colour blindness"],
-          ["tritanopia", "Blue-yellow colour blindness"],
+          ["colorblind", "Red-green color blindness"],
+          ["tritanopia", "Blue-yellow color blindness"],
         ], look().colours || "", (colours) => ({ colours })),
       },
       {

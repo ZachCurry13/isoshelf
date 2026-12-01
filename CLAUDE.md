@@ -110,7 +110,7 @@ people have downloaded. Work never happens directly on it.
   field a released isoshelf can't read); otherwise it leaves it open with a
   comment saying which item held it back. It never tags, releases, or merges
   anything else. Everything else (a major version, a base image or Go
-  line jump, anything that changes behaviour) is reported in plain words:
+  line jump, anything that changes behavior) is reported in plain words:
   what changed and why it matters. One whose tests fail is closed, not
   forced. **Never "roll back" with `git checkout` or
   `git reset` over uncommitted work**: throw away the update's own branch.
@@ -168,12 +168,12 @@ people have downloaded. Work never happens directly on it.
   with a real version in it; an example version is written `vMAJOR.MINOR.PATCH`
   or `vX.Y.Z`. A test (`internal/docs`) fails the build if a release file name
   carrying a real version reappears outside the changelogs.
-- **The look lives in `css/tokens.css`.** A rule uses isoshelf's names from there and never a colour, a shadow or a Primer name of its own; tests fail if it does (`internal/web/css_test.go`). Change the look by changing values there, and read `docs/design-system.md` first. `static/styleguide.html` shows every token and component in every theme: look at a change there.
-- **The page follows Primer's manual, all of it, not only its colours** (the maintainer, 2026-11-04: "what's the point of having a design guide if you don't follow it"). `docs/primer-guidelines.md` is the manual as a checklist and `docs/primer-audit.md` is the page checked against it. A new or changed piece of the page uses Primer's component for the job (Banner, Blankslate, Label, Counter, UnderlineNav, Box and rows, ActionMenu or SelectPanel, ToggleSwitch, Dialog), Primer's spacing scale (`--sp-N`), Octicons, and Primer's content rules (sentence case, no punctuation on buttons, errors that say how to fix it). Check it against the checklist and `static/styleguide.html`, and against the chosen draft's look, before calling it done; add anything new to the style guide.
+- **The look lives in `css/tokens.css`.** A rule uses isoshelf's names from there and never a color, a shadow or a Primer name of its own; tests fail if it does (`internal/web/css_test.go`). Change the look by changing values there, and read `docs/design-system.md` first. `static/styleguide.html` shows every token and component in every theme: look at a change there.
+- **The page follows Primer's manual, all of it, not only its colors** (the maintainer, 2026-11-04: "what's the point of having a design guide if you don't follow it"). `docs/primer-guidelines.md` is the manual as a checklist and `docs/primer-audit.md` is the page checked against it. A new or changed piece of the page uses Primer's component for the job (Banner, Blankslate, Label, Counter, UnderlineNav, Box and rows, ActionMenu or SelectPanel, ToggleSwitch, Dialog), Primer's spacing scale (`--sp-N`), Octicons, and Primer's content rules (sentence case, no punctuation on buttons, errors that say how to fix it). Check it against the checklist and `static/styleguide.html`, and against the chosen draft's look, before calling it done; add anything new to the style guide.
 - Commit and push after each step; keep README and docs current.
 - **Two computers work on this repository.** Before starting, and again after a
   few hours away, `git fetch` and read `docs/TODO.md` and `docs/STATUS.md` as
   they are on `main`: the other computer may have moved on. What is on a branch
   and not merged yet is said in `docs/STATUS.md`, so neither computer has to
   guess.
-- Never stop or restart the maintainer's preview (port 8765) without asking; test downloads in a scratch folder.
+- Never stop or restart a preview the user has running without asking; test downloads in a scratch folder.

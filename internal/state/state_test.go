@@ -288,7 +288,7 @@ func TestHashing(t *testing.T) {
 	ctx, cancel := context.WithCancel(context.Background())
 	cancel()
 	if err := s.HashFiles(ctx, dir, []scan.File{hbcd}, nil); !errors.Is(err, context.Canceled) {
-		t.Errorf("cancelled hashing: got %v, want context.Canceled", err)
+		t.Errorf("canceled hashing: got %v, want context.Canceled", err)
 	}
 	if err := s.HashFiles(context.Background(), dir, []scan.File{scanned(cat, "missing.iso", 1, t0)}, nil); err == nil {
 		t.Error("hashing a missing file: want an error")

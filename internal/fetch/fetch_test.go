@@ -236,7 +236,7 @@ func TestDownloadCancel(t *testing.T) {
 		w.WriteHeader(http.StatusOK)
 		w.Write(image[:1<<20])
 		w.(http.Flusher).Flush()
-		time.Sleep(2 * time.Second) // the download is cancelled long before this
+		time.Sleep(2 * time.Second) // the download is canceled long before this
 		w.Write(image[1<<20:])
 	}))
 	defer server.Close()

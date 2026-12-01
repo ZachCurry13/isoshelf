@@ -79,7 +79,7 @@ And the rest:
   the list; *Make sure* compares the files when you ask, and *Remove this
   copy* goes through the archive.
 - **Not now, or never.** Dismiss any update for 7, 30 or 90 days, or for
-  good. It stays listed, greyed, and isn't counted; Settings lists what
+  good. It stays listed, grayed, and isn't counted; Settings lists what
   you've dismissed, with Undo.
 - **Back to the version that worked.** When a new release breaks something,
   pick an older one the project still publishes, from the image's details.
@@ -456,7 +456,7 @@ The few distro logos shown (Debian, Arch Linux, NixOS) come from [Simple Icons](
 are used only to identify the projects they belong to, where each project's own terms allow it; every other project shows a plain disc.
 
 The icons are GitHub's [Octicons](https://primer.style/octicons) (MIT, &copy;
-GitHub, Inc.; the licence is kept in `internal/web/octicons`), and the look is
+GitHub, Inc.; the license is kept in `internal/web/octicons`), and the look is
 [Primer](https://primer.style), GitHub's design system (MIT), taken as its design
 tokens. isoshelf is not made or endorsed by GitHub.
 

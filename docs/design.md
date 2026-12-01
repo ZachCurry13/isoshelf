@@ -270,7 +270,7 @@ alone is not an update.
   `.Trashes`, `$RECYCLE.BIN`) without listing their contents.
 - Flag files that match a catalog entry but have an extension the profile
   doesn't list (e.g. `.bin`) as "not bootable" and offer "Make bootable".
-- First scan hashes fixed-filename images in the background (cancellable) and
+- First scan hashes fixed-filename images in the background (cancelable) and
   records the results.
 - Several files for one entry are grouped, with a "keep newest" action.
 - Statuses: up to date, update available, missing, manual, unverified, checksum
@@ -939,7 +939,7 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
 - **Dismissing an update** (v0.8.2, #56, `dismiss.js`): for 7, 30 or 90
   days, or for good (`Track.DismissedUntil`, `DismissedForever`). A date,
   not a version: it holds whatever comes out meanwhile. The row stays,
-  greyed, sorted with the up-to-date ones; it is out of the updates count,
+  grayed, sorted with the up-to-date ones; it is out of the updates count,
   the updates filter, Update all (`updatable`) and updating by itself
   (`queueUpdatesLocked`). The details panel can still update it by hand.
   Settings lists every dismissal in force with Undo and Undo all.
@@ -1011,11 +1011,11 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
     page state. `{"reset": true}` puts the choices back to their defaults and
     keeps what isn't a choice: the folder in use, the pinned folders and
     where records are kept.
-  - How it looks is attributes on `<html>`. The colours are Primer's themes,
+  - How it looks is attributes on `<html>`. The colors are Primer's themes,
     picked by `data-color-mode`, `data-light-theme` and `data-dark-theme`
     (Higher contrast selects the two high-contrast themes), and `data-theme`,
     `data-contrast`, `data-text` and `data-motion` carry the rest. The
-    colours reach the page through `css/primer.css` (generated) and
+    colors reach the page through `css/primer.css` (generated) and
     `css/tokens.css` (isoshelf's names for them), and sizes are in `rem`
     against one number on `:root`, so "larger text" raises all of them
     together. `docs/design-system.md` is the whole story and how to change

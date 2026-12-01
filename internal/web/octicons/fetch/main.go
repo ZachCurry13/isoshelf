@@ -1,5 +1,5 @@
 // Command fetch downloads the Octicons the page uses and writes
-// static/octicons.svg and the licence beside it. Run from the repository root:
+// static/octicons.svg and the license beside it. Run from the repository root:
 //
 //	go run ./internal/web/octicons/fetch
 package main
@@ -51,7 +51,7 @@ func main() {
 		fmt.Fprintf(os.Stderr, "%d icons failed; nothing written\n", failed)
 		os.Exit(1)
 	}
-	licence, err := get(c, octicons.LicenseURL())
+	license, err := get(c, octicons.LicenseURL())
 	if err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
@@ -60,7 +60,7 @@ func main() {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
-	if err := os.WriteFile("internal/web/octicons/LICENSE", []byte(licence), 0o644); err != nil {
+	if err := os.WriteFile("internal/web/octicons/LICENSE", []byte(license), 0o644); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}

@@ -34,7 +34,7 @@ RUN apk add --no-cache ca-certificates tzdata
 COPY --from=build /out/isoshelf /usr/local/bin/isoshelf
 
 # isoshelf keeps its own files wherever the config folder points, and Go's
-# os.UserConfigDir honours XDG_CONFIG_HOME. So /config is all it needs.
+# os.UserConfigDir honors XDG_CONFIG_HOME. So /config is all it needs.
 ENV XDG_CONFIG_HOME=/config
 
 # A container is updated by pulling the new image, never by replacing the

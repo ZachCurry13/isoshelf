@@ -32,7 +32,7 @@ plain discs). What was learned:
   is `44`, so it now captures the release only.
 - **A catalog change can depend on a stylesheet.** The plain disc for the five
   brands was ready in the catalog, and showed up white on white: a logo with
-  no brand colour is drawn in the tile's text colour, which is the white used
+  no brand color is drawn in the tile's text color, which is the white used
   for initials. A copy older than the fix would have shown nothing, so the
   discs wait for the release that draws them muted (v0.9.2), the same as
   anything else the catalog needs from the program.
@@ -157,7 +157,7 @@ half-built, everything visible finished:
 *(released 2026-09-24)*: a check, then every update isoshelf can download,
 through `update.Run` as the page does; `--keep`, `--move-aside` or
 `--delete` with no default, `--only`, `--dry-run`; pins kept, dismissals
-honoured unless named. The test runs it against a made-up project site, with
+honored unless named. The test runs it against a made-up project site, with
 `--catalog` pointing at a catalog of one entry. On the way, the README's
 promise that the command line only writes to `.isoshelf` had to become a
 promise about `scan` and `check`.
@@ -183,7 +183,7 @@ chose. The built-in catalog doesn't use it yet: see item 5 in `TODO.md`.
 ### v0.8.2: dismissing an update (item 4)
 
 *(released 2026-09-24, [#56])*: for 7, 30 or 90 days or for good, from the
-details panel; the row greyed and sorted with the up-to-date ones, out of
+details panel; the row grayed and sorted with the up-to-date ones, out of
 every count and of Update all and updating by itself; Settings lists every
 dismissal with Undo and Undo all. What was learned:
 - **`shortDate` only knows the past.** It called a date a month away
@@ -393,20 +393,20 @@ instead).
 
 **Releases after v0.6.0** (decided 2026-09-23): **v0.6.1** is items 1 and 2
 below (upload speed, already built on the `missing-and-more` branch, and the
-good-neighbour pass). **v0.7.0** is the simpler shelf, next paragraph. Then
+good-neighbor pass). **v0.7.0** is the simpler shelf, next paragraph. Then
 items 3 onwards.
 
 The maintainer's queue after v0.6.0 began with these two:
 
 1. ~~**Upload speed.**~~ *(done in v0.6.1: `uploadRate` in `upload.js`,
    smoothed the way the dock's is.)*
-2. ~~**Be a good neighbour to the projects' servers**~~ *(done in v0.6.1,
+2. ~~**Be a good neighbor to the projects' servers**~~ *(done in v0.6.1,
    [#59]: `internal/remote/polite.go`. `Refused` reads `Retry-After` on a 429
    or 503 from any host; over `MaxPoliteWait` (a minute) it is a `BusyError`,
    which neither checks nor downloads retry. `NextWait` spreads the doubling
    wait between half and one and a half times itself, and each server picks
    an `autoOffset` of up to an hour for the automatic-update schedule.)*
-   Also in v0.6.1, from the maintainer's own use: sharing shown and honoured
+   Also in v0.6.1, from the maintainer's own use: sharing shown and honored
    only on a server (`sharing()` checks `AnyHost`), the Settings footer
    worded for portable and server, a new logo (a disc on a shelf, picked
    from three), and `install.sh` for Linux with a workflow that runs it on
@@ -466,7 +466,7 @@ refused for as long as a queue takes. What was learned doing it:
    release.)*
 5. ~~**Run isoshelf on a NAS**~~ *(done in v0.4.0: `Dockerfile`,
    `docker-compose.yml`, `docs/docker.md`, and `--listen` with the guard
-   changes behind it. What was learned: `os.UserConfigDir` honours
+   changes behind it. What was learned: `os.UserConfigDir` honors
    `XDG_CONFIG_HOME`, so the container needed no code change to keep its
    files on a mount; and the same-origin check hardcoded `http://`, which a
    reverse proxy in front of a NAS would have broken.)*
@@ -614,7 +614,7 @@ Read that as a design job, not a tidy-up. The bones were decided deliberately
 (decisions 1-9 and 15-17 in STATUS.md: one page, a sticky jump bar, to-do
 cards, plain status words, one filter menu with chips, slim rows, a details
 panel) and v0.3.0 delivered them; what this asks for is the surface those
-bones are wearing - type, colour, spacing, rhythm, polish - and a willingness
+bones are wearing - type, color, spacing, rhythm, polish - and a willingness
 to overturn a decision where it earns it, by argument rather than quietly.
 
 Three things it must not cost, because each has a switch in Settings and
@@ -637,7 +637,7 @@ more than one answer is good, rather than shown a finished redesign.
   real tables.
 - *The list:* keep the sortable table on desktop, cards on the phone.
 
-What is left of v0.5.0 is therefore the visual work: type scale, colour
+What is left of v0.5.0 is therefore the visual work: type scale, color
 discipline, spacing and density. Show the maintainer what it looks like
 before committing to it.
 
@@ -662,7 +662,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 
 - **A file's name can come from the pattern** when its checksum file names none and
   the pattern spells exactly one file (AnduinOS: its page links the checksum, not the
-  image). **A logo with no colour is drawn muted**, not white-on-white. Both are
+  image). **A logo with no color is drawn muted**, not white-on-white. Both are
   what the catalog was waiting for.
 - **Catalog revision 2026110301 (no release needed)**: the second step. Fedora
   follows its newest release (#6); AtlasOS is `unlisted`; PikaOS KDE and BigLinux
@@ -675,7 +675,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 
 ### v0.9.1 (2026-11-03)
 
-- **Status colours** under Look: Primer's two colour-blind sets (red-green and
+- **Status colors** under Look: Primer's two color-blind sets (red-green and
   blue-yellow), each with light, dark and high contrast, so `primer.css` now has twelve
   themes. Green and red no longer carry the statuses for people who can't tell them
   apart. One Go field, one request field, one control; the rest was Primer's.
@@ -686,12 +686,12 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
   (Primer's tokens, generated and pinned) -> `css/tokens.css` (isoshelf's names) ->
   twenty component stylesheets that use only those names. Light, dark and the two
   high-contrast themes; Higher contrast is now two Primer themes.
-- **Held in place by tests** (no raw colours, every name defined in every theme, the
+- **Held in place by tests** (no raw colors, every name defined in every theme, the
   style guide covers every stylesheet, the document names every token) and shown by
   `/static/styleguide.html`. The whole story is `docs/design-system.md`.
 - **Not tokenised yet:** spacing and layout (see the end of that document).
 - **Next:** the catalog's second step (Fedora through groups, #6; discs; AtlasOS
-  unlisted; PikaOS, BigLinux, AnduinOS as downloads); a colour-blind-safe choice
+  unlisted; PikaOS, BigLinux, AnduinOS as downloads); a color-blind-safe choice
   under Look (Primer has the themes); then #4, #2, #3, #5, #11, #12.
 
 ### v0.8.13 (2026-11-03)
@@ -807,7 +807,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 
 ### v0.8.2 (2026-09-24)
 
-- **Dismiss an update** ([#56]) for 7, 30 or 90 days, or for good: greyed,
+- **Dismiss an update** ([#56]) for 7, 30 or 90 days, or for good: grayed,
   sorted with the up-to-date ones, out of every count and of Update all and
   updating by itself; Settings lists them with Undo.
 
@@ -850,7 +850,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 
 ### v0.6.1 (2026-09-24)
 
-- **Gentler with the projects' servers** ([#59]): `Retry-After` honoured from
+- **Gentler with the projects' servers** ([#59]): `Retry-After` honored from
   every host, a long one stops rather than retries, retries spread at random,
   and a per-server offset on the automatic schedule.
 - **Adding a file shows speed and time left**; **a one-line Linux install**
@@ -889,7 +889,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 - A flaky Windows test was a real race: the page state read the remembered
   folders before checking whether a scan was running. Fixed; 0 failures in
   600 runs, against 1 in 300 before.
-- Four oversized files split with no change in behaviour: `settings.js`
+- Four oversized files split with no change in behavior: `settings.js`
   (into `settinglist.js`, `access.js`, `records.js`), `server.go` (`guard.go`),
   `records.go` (`forget.go`), `pagestate.go` (`pagedisk.go`).
 - **Next:** [#6], then item 18 (asking the server by entry).
@@ -940,11 +940,11 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
   which is the way to ask this question, because it costs nothing to say no.
 - The brief was "restrained palette, technical density - not warm, not airy",
   and, said plainly afterwards, **not a copy of anyone else's design**. So the
-  accent is isoshelf's own blue one step calmer, the greys are neutral rather
-  than tinted, and the logo's two paler blues became that same colour thinned.
+  accent is isoshelf's own blue one step calmer, the grays are neutral rather
+  than tinted, and the logo's two paler blues became that same color thinned.
   What makes it read as a tool is the density and the restraint, not the
-  colour.
-- The change that carries it: **a status is a coloured mark beside plain
+  color.
+- The change that carries it: **a status is a colored mark beside plain
   words, not a filled chip**. Ten filled chips in one column competed with
   each other and with the names beside them. Only the two that should
   interrupt you keep a tint.
@@ -1089,7 +1089,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
   have had to be told about.
   - The trap was spotted for the code being written and missed completely
     for the copies already running. **Changing what a published thing is
-    labelled is a change to every client that already asks about it**, and
+    labeled is a change to every client that already asks about it**, and
     that is the question to ask first.
   - Only a `-rc` tag is a pre-release now. The list-reading in `appupdate`
     stays: it is more robust anyway, and it is what makes a real `-rc`
@@ -1423,7 +1423,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 
 ## v0.11.0: the page follows Primer's manual
 
-- Why: the maintainer found that v0.9.0 had taken Primer's colours and type but not its structure or spacing, so the page did
+- Why: the maintainer found that v0.9.0 had taken Primer's colors and type but not its structure or spacing, so the page did
   not look like the draft they chose or like GitHub ("what's the point of having a design guide if you don't follow it").
 - What: three researchers read primer.style into `docs/primer-guidelines.md`; three audits of the page against it are
   `docs/primer-audit.md` (about 60 findings and 79 wording fixes); the build followed it package by package. Tests now hold the

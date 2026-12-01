@@ -241,7 +241,7 @@ func (s *State) NeedsHash(res *scan.Result, cat *catalog.Catalog, all bool) []sc
 
 // HashFiles hashes files one at a time and records each result, unless the
 // file changed while it was being read. It goes on after a file fails, but
-// stops when ctx is cancelled; hashes finished before that are kept. progress,
+// stops when ctx is canceled; hashes finished before that are kept. progress,
 // if not nil, is called with the bytes read so far of the current file.
 func (s *State) HashFiles(ctx context.Context, target string, files []scan.File, progress func(f scan.File, done int64)) error {
 	var errs []error
@@ -278,7 +278,7 @@ func (s *State) setHash(f scan.File, sum string, now time.Time) {
 }
 
 // HashFile returns the SHA-256 of a file as lowercase hex. It stops when ctx is
-// cancelled, and calls progress (if not nil) with the bytes read so far.
+// canceled, and calls progress (if not nil) with the bytes read so far.
 func HashFile(ctx context.Context, name string, progress func(done int64)) (string, error) {
 	f, err := os.Open(name)
 	if err != nil {

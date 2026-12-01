@@ -70,7 +70,7 @@ function renderDock() {
 
 // rememberFocus and restoreFocus keep the keyboard on the download that was
 // just moved, across the list being rebuilt; after one is taken off the
-// queue, on its neighbour.
+// queue, on its neighbor.
 function rememberFocus() {
   const active = document.activeElement;
   if (!active || !active.dataset || !active.dataset.focus || !$("dock-list").contains(active)) return null;
@@ -149,7 +149,7 @@ function gripFor(job, i, count) {
       const back = grabbed.from;
       grabbed = null;
       await moveJob(job, back);
-      announce(`Cancelled. ${job.name} is back at ${where(back)}.`);
+      announce(`Canceled. ${job.name} is back at ${where(back)}.`);
     }
   });
   return grip;

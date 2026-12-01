@@ -264,7 +264,7 @@ What each project's page says, for the next time someone asks:
   ([branding repo](https://github.com/NixOS/branding): CC BY 4.0; it is silent on
   the trademark, so a cautious reading would drop it).
 - **Needs permission:** Kali, TrueNAS (text only), Raspberry Pi, Rocky Linux.
-- **Logo must not be changed** (isoshelf draws it in one colour): CentOS,
+- **Logo must not be changed** (isoshelf draws it in one color): CentOS,
   pfSense, FreeBSD, Proxmox, AlmaLinux.
 - **No policy found, or unclear:** Alpine, CachyOS, Linux Mint, Manjaro, MX Linux,
   Parrot, Pop!_OS, Qubes, Tails, Home Assistant, Zorin (non-commercial only),

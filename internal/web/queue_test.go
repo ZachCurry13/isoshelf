@@ -23,7 +23,7 @@ type fakeDownloads struct {
 
 func useFakeDownloads(s *Server) *fakeDownloads {
 	f := &fakeDownloads{finish: map[string]chan error{}}
-	// One at a time unless a test says otherwise: the queue's own behaviour is
+	// One at a time unless a test says otherwise: the queue's own behavior is
 	// what these tests are about, and schedule_test.go has the rest.
 	s.atOnce = 1
 	s.runJob = func(ctx context.Context, j *job) (string, error) {

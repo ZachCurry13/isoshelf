@@ -1,7 +1,7 @@
 # Audit of the page against Primer's rules
 
 Checked 2026-11-04 against `docs/primer-guidelines.md` (v0.10.1). Three read-only
-audits: structure and styling, behaviour and patterns, wording. Where a rule is not
+audits: structure and styling, behavior and patterns, wording. Where a rule is not
 named here it passed or does not apply. The aim is that someone who runs GitHub's
 design system could audit the page and find nothing out of line; this lists
 everything they would find today. Work through it top to bottom; when an item is
@@ -16,7 +16,7 @@ done, change its mark to **done** and say which release.
 | Patterns and content (P1-P8) | 8 | 0 | 6 | 2 |
 | Wording sweep | 79 findings in 10 groups | | | |
 
-Nothing is wrong in colour, radius, weights, mono for file names, the sentence case
+Nothing is wrong in color, radius, weights, mono for file names, the sentence case
 of labels, or the absence of toasts, "click here", "oops" and exclamation marks.
 
 ## Package 1 - foundations (spacing, size, focus, breakpoints, motion) - done in v0.11.0, see the result at the end
@@ -33,7 +33,7 @@ of labels, or the absence of toasts, "click here", "oops" and exclamation marks.
    downloads bar is 1320px wide against a 1280px page (F1).
 6. **Type:** a few hard-coded line heights (1, 1.1); long lines unbounded except one
    place; no 80-character measure (F10, F11).
-7. **Forced-colours mode** is not handled (F16). Contrast of muted text, the star at
+7. **Forced-colors mode** is not handled (F16). Contrast of muted text, the star at
    55% opacity and the pills is not measured (F15).
 8. **Motion:** caret and bar transitions are not inside `prefers-reduced-motion:
    no-preference`; only the Settings override stops them (F26).
@@ -45,7 +45,7 @@ of labels, or the absence of toasts, "click here", "oops" and exclamation marks.
 10. **No Octicons.** Icons are text glyphs (gear, x, warning triangle, up and down
     arrows, a caret, a star); two SVGs are drawn at 14px, which is not an Octicon size
     (F18-F22). Needed: Octicons at 16px (12px only in condensed spots), bundled with
-    their MIT notice; decorative ones `aria-hidden`, meaningful ones labelled;
+    their MIT notice; decorative ones `aria-hidden`, meaningful ones labeled;
     outline for off and filled for on (star, pin).
 11. **Icon-only buttons:** "Close" is a bare noun, not verb-noun; `title` duplicates
     `aria-label`; the drag grip's hint is on an `aria-hidden` span (F22, C16).
@@ -72,7 +72,7 @@ of labels, or the absence of toasts, "click here", "oops" and exclamation marks.
 19. **Truncation** (dock names, picker rows) has no full text for keyboard or tooltip
     (C21).
 
-## Package 4 - behaviour - done in v0.11.0, see the result at the end
+## Package 4 - behavior - done in v0.11.0, see the result at the end
 
 20. **Settings mixes save models.** Toggles and selects save at once; the speed limit
     saves on blur; there is a Reset button and a Check now button; "Saved" disappears
@@ -123,7 +123,7 @@ of labels, or the absence of toasts, "click here", "oops" and exclamation marks.
   not separate tab views.
 - Every setting saves at once and says so in a live region; the speed limit becomes
   a single-select of common values plus the current custom one.
-- Filtering becomes a labelled filter panel; the sort stays a select.
+- Filtering becomes a labeled filter panel; the sort stays a select.
 - Octicons are bundled (MIT notice in the repository).
 
 ## Result, v0.11.0

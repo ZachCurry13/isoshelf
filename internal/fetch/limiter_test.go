@@ -97,10 +97,10 @@ func TestAStoppedDownloadStopsWaiting(t *testing.T) {
 	select {
 	case err := <-done:
 		if err == nil {
-			t.Error("a cancelled wait said it finished")
+			t.Error("a canceled wait said it finished")
 		}
 	case <-time.After(2 * time.Second):
-		t.Fatal("a cancelled download kept waiting")
+		t.Fatal("a canceled download kept waiting")
 	}
 }
 

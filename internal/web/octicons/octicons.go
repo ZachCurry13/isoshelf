@@ -1,10 +1,10 @@
 // Package octicons builds static/octicons.svg, the icons the page draws, from
 // GitHub's Octicons (https://primer.style/octicons, MIT, copyright GitHub, Inc.;
-// the licence is in this folder and is kept with the sprite).
+// the license is in this folder and is kept with the sprite).
 //
 // Primer's guidance (foundations/icons) is followed as written: icons are used
 // at the size they are drawn, 16 px by default and 12 px only in condensed
-// spots, and they take the colour of the text around them. A name here is the
+// spots, and they take the color of the text around them. A name here is the
 // Octicons name with its size, as in the sprite's symbol ids ("gear-16").
 //
 // Updating is a version number and one command, the same as the Primer tokens
@@ -43,7 +43,7 @@ func SourceURL(name string) string {
 	return fmt.Sprintf("https://cdn.jsdelivr.net/npm/@primer/octicons@%s/build/svg/%s.svg", Version, name)
 }
 
-// LicenseURL is where the licence is published.
+// LicenseURL is where the license is published.
 func LicenseURL() string {
 	return fmt.Sprintf("https://cdn.jsdelivr.net/npm/@primer/octicons@%s/LICENSE", Version)
 }

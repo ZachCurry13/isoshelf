@@ -1,4 +1,4 @@
-/* Status colours, and the pill that carries a status word. */
+/* Status colors, and the pill that carries a status word. */
 
 /* Status colors */
 
@@ -12,7 +12,7 @@
 .s-muted { --fg: var(--muted-fg); --bgc: var(--muted-bg); --bd: var(--neutral-border); }
 
 /* A status is Primer's Label: a small outlined pill, its edge and words in the
-   colour of what it means, and the words always there (never the colour
+   color of what it means, and the words always there (never the color
    alone). Higher contrast fills it, which is what that setting is for. */
 .pill {
   display: inline-flex;

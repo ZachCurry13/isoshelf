@@ -1,7 +1,7 @@
 /* The style guide's own furniture. Not part of the design, and not one of the
    app's stylesheets (it is not in index.html and does not count toward the
    rules in css_test.go that keep the design in one place), but it follows the
-   same one: tokens only, no colour of its own. It is a file rather than a
+   same one: tokens only, no color of its own. It is a file rather than a
    <style> because the page's Content-Security-Policy refuses inline styles. */
 
 .guide-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 20px; position: sticky; top: 0; z-index: 40; background: var(--surface-2); border-bottom: 1px solid var(--border); }
