@@ -689,7 +689,7 @@ ran off the left edge at phone width, and Escape didn't close an open menu.
 - **Held in place by tests** (no raw colors, every name defined in every theme, the
   style guide covers every stylesheet, the document names every token) and shown by
   `/static/styleguide.html`. The whole story is `docs/design-system.md`.
-- **Not tokenised yet:** spacing and layout (see the end of that document).
+- **Not tokenized yet:** spacing and layout (see the end of that document).
 - **Next:** the catalog's second step (Fedora through groups, #6; discs; AtlasOS
   unlisted; PikaOS, BigLinux, AnduinOS as downloads); a color-blind-safe choice
   under Look (Primer has the themes); then #4, #2, #3, #5, #11, #12.

@@ -31,7 +31,7 @@ const (
 )
 
 // The color sets. These are Primer's own names for its themes, which is why
-// the second is spelt the American way and the third is a medical term.
+// the second is spelled the American way and the third is a medical term.
 const (
 	ColorsStandard   = ""
 	ColorsRedGreen   = "colorblind"
