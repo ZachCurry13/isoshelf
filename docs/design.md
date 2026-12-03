@@ -1035,10 +1035,10 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
   carry went with the v0.3.0 redesign.
 - The page is one script per part, all plain scripts sharing the same names
   and loaded in the order `index.html` lists them: `icons.js` (Octicons), `jumpnav.js` (the tab bar), `app.js` (what isoshelf has
-  said, how the page asks, what gets drawn, the wiring), `images.js` (statuses, `logotile.js`, `menus.js`, `imagerow.js` (one image), `blankslate.js`,
-  filters, rows), `summary.js` (the line saying what wants doing, and the
+  said, how the page asks, the wiring), `format.js` (sizes and dates in words), `render.js` (what gets drawn), `images.js` (statuses, `filters.js` (the Filter menu), `logotile.js`, `menus.js`, `imagerow.js` (one image), `blankslate.js`,
+  rows), `summary.js` (the line saying what wants doing, and the
   question a container asks once), `details.js` (the panel), `checklist.js`
-  (the checklist), `downloads.js` (the queue), `dockitems.js` and `dockprogress.js` (the downloads bar), `notices.js`, `actions.js` (updating,
+  (the checklist), `downloads.js` (the queue), `dockitems.js`, `dockkeys.js` and `dockprogress.js` (the downloads bar), `notices.js`, `actions.js` (updating,
   removing), `catalog.js` (the Add images tab), `identify.js` (What is this?),
   `missing.js` (getting a missing image back, or not expecting it),
   `origin.js` (where each file came from, and Check it), `fromserver.js`
