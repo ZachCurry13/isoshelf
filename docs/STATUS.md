@@ -315,4 +315,6 @@ Earlier releases, v0.9.2 back to the start, are written up in
 
 - **Spelling:** text, docs and code comments use American spelling. The saved
   "colours" settings key keeps its old name so earlier choices still load.
-  Next: the 43 source files over 200 lines, split when next changed.
+  Split by job (v0.15.3): 11 of the 14 largest files. Left as they are: state.go,
+  update.go and queue.go (they write to drives); about 30 files just over 200
+  lines are split when next changed.

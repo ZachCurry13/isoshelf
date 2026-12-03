@@ -3,11 +3,8 @@ package web
 import (
 	"crypto/rand"
 	"crypto/subtle"
-	"net"
 	"net/http"
-	"path/filepath"
 	"strconv"
-	"strings"
 	"time"
 
 	"github.com/ZachCurry13/isoshelf/internal/auth"
@@ -52,45 +49,6 @@ const (
 	formField  = "form_token"
 )
 
-// addrOf is who is knocking, for the lockout. It is the connection's own
-// address unless isoshelf has been told it sits behind a proxy it trusts
-// (ISOSHELF_TRUST_PROXY): otherwise a header saying who the visitor is
-// would be somebody's claim rather than a fact, and a guesser could change
-// it with every guess.
-//
-// Behind a tunnel the connection is always the tunnel's, so without that every
-// visitor in the world is one address: five wrong guesses from a stranger make
-// the owner wait too. Told to trust the proxy, isoshelf takes the visitor's own
-// address from what the proxy says it saw (v0.9.3).
-func (s *Server) addrOf(r *http.Request) string {
-	if s.cfg.TrustProxy {
-		if ip := proxiedAddr(r); ip != "" {
-			return ip
-		}
-	}
-	host, _, err := net.SplitHostPort(r.RemoteAddr)
-	if err != nil {
-		return r.RemoteAddr
-	}
-	return host
-}
-
-// proxiedAddr is the visitor's address as the proxy reports it, or "" when it
-// reports nothing usable. Cloudflare sets CF-Connecting-IP itself, replacing
-// anything the visitor sent. Failing that, the last entry of X-Forwarded-For
-// is the one the nearest proxy added; the ones before it are whatever the
-// visitor chose to write.
-func proxiedAddr(r *http.Request) string {
-	if ip := net.ParseIP(strings.TrimSpace(r.Header.Get("CF-Connecting-IP"))); ip != nil {
-		return ip.String()
-	}
-	parts := strings.Split(r.Header.Get("X-Forwarded-For"), ",")
-	if ip := net.ParseIP(strings.TrimSpace(parts[len(parts)-1])); ip != nil {
-		return ip.String()
-	}
-	return ""
-}
-
 // account is the login as it is on disk right now, or nil if nobody has set
 // one. It is read each time rather than remembered, so a password changed on
 // the command line takes effect without a restart.
@@ -130,46 +88,6 @@ func (s *Server) loginInstead() bool {
 // asking to invent a password would be a question with no purpose.
 func (s *Server) canLogIn() bool {
 	return s.account() != nil || s.cfg.AnyHost
-}
-
-// signedIn says whether this request carries a session isoshelf signed.
-func (s *Server) signedIn(r *http.Request) bool {
-	c, err := r.Cookie(sessionCookie)
-	if err != nil {
-		return false
-	}
-	// The key can be replaced while isoshelf runs - that is what signing out
-	// everywhere does - so it is read under the lock like anything else.
-	s.mu.Lock()
-	key := s.sessions
-	s.mu.Unlock()
-	return key != nil && key.Valid(c.Value, s.cfg.Now())
-}
-
-// mintSession signs a cookie value for user, under the key as it is now.
-func (s *Server) mintSession(user string) string {
-	s.mu.Lock()
-	key := s.sessions
-	s.mu.Unlock()
-	if key == nil {
-		return ""
-	}
-	return key.Mint(user, s.cfg.Now())
-}
-
-// setSession puts the cookie on, or takes it off when user is empty.
-func (s *Server) setSession(w http.ResponseWriter, r *http.Request, user string) {
-	c := &http.Cookie{
-		Name: sessionCookie, Path: "/", HttpOnly: true, Secure: isHTTPS(r),
-		SameSite: http.SameSiteStrictMode,
-	}
-	if user == "" {
-		c.MaxAge = -1
-	} else {
-		c.Value = s.mintSession(user)
-		c.MaxAge = int(auth.SessionLife / time.Second)
-	}
-	http.SetCookie(w, c)
 }
 
 // formToken sets the value this form and its cookie must agree on, and
@@ -269,37 +187,4 @@ func plural(n int, word string) string {
 		return "1 " + word
 	}
 	return strconv.Itoa(n) + " " + word + "s"
-}
-
-// sessionKeyNote warns that logins won't survive a restart, and says how to
-// fix it.
-//
-// Sessions are signed with a key kept in isoshelf's own folder. When that
-// folder can't be written the key lives only in memory, so every restart
-// throws away every session - on a NAS that is every app update and every
-// reboot. Reported by the maintainer as "it would be awesome if I didn't have
-// to log in every time", which is the right complaint about a thing isoshelf
-// knew and never said: the write error was discarded, the caller discarded it
-// again, and the only hint was a line on stderr that nobody reads on a NAS.
-//
-// Empty when the key is safely on disk, which is the ordinary case.
-func (s *Server) sessionKeyNote() string {
-	if s.keyIsSaved || !s.canLogIn() {
-		// Nowhere a login is in play means nobody is being signed out of
-		// anything, and the warning would be noise on a desktop that opens
-		// itself with a link.
-		return ""
-	}
-	// Name the file, not the folder. Both shapes end up here - a folder
-	// isoshelf can't write, and a key file left behind by a run under another
-	// user that it can't read - and only the second is common on a NAS, where
-	// the app's user changes between versions. The file is what to look at
-	// either way.
-	note := "isoshelf can't use the key it signs logins with"
-	if dir := s.cfg.Dirs.Config; dir != "" {
-		note += " (" + filepath.Join(dir, auth.KeyFileName) + ")"
-	}
-	return note + ", so everyone is signed out whenever isoshelf restarts - " +
-		"on a NAS that means every update and every reboot. Make sure that file " +
-		"and the folder holding it belong to the user isoshelf runs as."
 }

@@ -12,28 +12,22 @@
 package main
 
 import (
-	"bytes"
 	"context"
-	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
 	"io"
 	"maps"
 	"net/http"
-	"net/url"
 	"os"
 	"path/filepath"
-	"regexp"
 	"slices"
 	"strconv"
 	"strings"
-	"sync"
 	"time"
 
 	"github.com/ZachCurry13/isoshelf/internal/catalog"
 	"github.com/ZachCurry13/isoshelf/internal/remote"
-	"github.com/ZachCurry13/isoshelf/internal/remote/remotetest"
 	"github.com/ZachCurry13/isoshelf/internal/resolve"
 	"github.com/ZachCurry13/isoshelf/internal/source"
 )
@@ -173,122 +167,4 @@ func contentLength(ctx context.Context, client *http.Client, method, url, rang s
 		return 0, nil
 	}
 	return max(resp.ContentLength, 0), nil
-}
-
-// recorder is a transport that saves every successful response it passes on.
-type recorder struct {
-	base http.RoundTripper
-	dir  string
-	mu   sync.Mutex
-}
-
-func (r *recorder) RoundTrip(req *http.Request) (*http.Response, error) {
-	resp, err := r.base.RoundTrip(req)
-	if err != nil {
-		return resp, err
-	}
-	if loc := resp.Header.Get("Location"); resp.StatusCode >= 300 && resp.StatusCode < 400 && loc != "" {
-		// Tests can't replay redirects, and checksum files must not redirect
-		// to another host, so the catalog should use the final address.
-		fmt.Printf("note  %s redirects (%d) to %s; use that address in the catalog\n", req.URL, resp.StatusCode, loc)
-	}
-	if resp.StatusCode != http.StatusOK {
-		return resp, nil
-	}
-	body, err := io.ReadAll(resp.Body)
-	resp.Body.Close()
-	if err != nil {
-		return nil, err
-	}
-	resp.Body = io.NopCloser(bytes.NewReader(body))
-
-	saved, err := trim(req.URL, body)
-	if err != nil {
-		return nil, fmt.Errorf("trimming %s: %w", req.URL, err)
-	}
-	name := filepath.Join(r.dir, filepath.FromSlash(remotetest.Name(req.URL)))
-	r.mu.Lock()
-	defer r.mu.Unlock()
-	if err := os.MkdirAll(filepath.Dir(name), 0o755); err != nil {
-		return nil, err
-	}
-	return resp, os.WriteFile(name, saved, 0o644)
-}
-
-// trim keeps the parts of large responses that isoshelf reads.
-func trim(u *url.URL, body []byte) ([]byte, error) {
-	switch {
-	case u.Host == "api.github.com" && strings.HasSuffix(u.Path, "/releases"):
-		return releases(body, 10)
-	case u.Host == "manjaro.org":
-		return links(body, `https://download\.manjaro\.org/[^"]+`), nil
-	case u.Host == "sourceforge.net" && strings.HasSuffix(u.Path, "/rss"):
-		return rssItems(body, 6), nil
-	}
-	return body, nil
-}
-
-var imageAsset = regexp.MustCompile(`\.(iso|img|xz|gz|zip|7z)$`)
-
-// releases keeps the first n GitHub releases, and up to n more that are not
-// pre-releases, the fields isoshelf reads, and assets that look like images.
-// The newest releases are not always the ones isoshelf wants: Bazzite
-// publishes dozens of unstable and testing builds, marked pre-release, for
-// every stable one, so its stable tag fell out of the first ten and the
-// recording stopped matching what the live check finds.
-func releases(body []byte, n int) ([]byte, error) {
-	var all []map[string]any
-	if err := json.Unmarshal(body, &all); err != nil {
-		return nil, err
-	}
-	var kept []map[string]any
-	extra := 0
-	for i, r := range all {
-		if i >= n {
-			if pre, _ := r["prerelease"].(bool); pre || extra >= n {
-				continue
-			}
-			extra++
-		}
-		release := map[string]any{}
-		for _, k := range []string{"tag_name", "name", "draft", "prerelease", "published_at", "html_url"} {
-			release[k] = r[k]
-		}
-		assets := []map[string]any{}
-		list, _ := r["assets"].([]any)
-		for _, a := range list {
-			asset, _ := a.(map[string]any)
-			if name, _ := asset["name"].(string); imageAsset.MatchString(name) {
-				assets = append(assets, map[string]any{
-					"name": asset["name"], "size": asset["size"],
-					"digest": asset["digest"], "browser_download_url": asset["browser_download_url"],
-				})
-			}
-		}
-		release["assets"] = assets
-		kept = append(kept, release)
-	}
-	return json.MarshalIndent(kept, "", "  ")
-}
-
-// links keeps only the links whose href matches hrefPattern.
-func links(body []byte, hrefPattern string) []byte {
-	re := regexp.MustCompile(`<a[^>]*href="` + hrefPattern + `"[^>]*>`)
-	var b bytes.Buffer
-	b.WriteString("<html><body>\n")
-	for _, m := range re.FindAll(body, -1) {
-		b.Write(m)
-		b.WriteString("\n")
-	}
-	b.WriteString("</body></html>\n")
-	return b.Bytes()
-}
-
-// rssItems keeps the first n items of an RSS feed.
-func rssItems(body []byte, n int) []byte {
-	parts := strings.Split(string(body), "<item>")
-	if len(parts) <= n+1 {
-		return body
-	}
-	return []byte(strings.Join(parts[:n+1], "<item>") + "</channel></rss>\n")
 }

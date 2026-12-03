@@ -50,7 +50,7 @@ func readStatic(t *testing.T, name string) string {
 // them. Everything below checks all of them: a mistake in the newer file
 // leaves just as blank a page as one in the older.
 var scripts = []string{
-	"icons.js", "jumpnav.js", "app.js", "images.js", "logotile.js", "menus.js", "imagerow.js", "summary.js", "details.js", "checklist.js", "downloads.js", "dockitems.js", "dockprogress.js", "notices.js", "blankslate.js", "actions.js", "catalog.js", "identify.js", "missing.js", "origin.js", "fromserver.js", "dismiss.js", "older.js", "bootable.js", "duplicates.js", "folders.js", "drivelist.js", "thisfolder.js", "archive.js", "settings.js",
+	"icons.js", "jumpnav.js", "app.js", "format.js", "render.js", "images.js", "filters.js", "logotile.js", "menus.js", "imagerow.js", "summary.js", "details.js", "checklist.js", "downloads.js", "dockitems.js", "dockkeys.js", "dockprogress.js", "notices.js", "blankslate.js", "actions.js", "catalog.js", "identify.js", "missing.js", "origin.js", "fromserver.js", "dismiss.js", "older.js", "bootable.js", "duplicates.js", "folders.js", "drivelist.js", "thisfolder.js", "archive.js", "settings.js",
 	"settinglist.js", "updatesettings.js", "access.js", "records.js", "upload.js", "report.js", "selfupdate.js", "history.js", "system.js",
 }
 
@@ -259,7 +259,7 @@ func TestTheSortControlCanGrowWithLargerText(t *testing.T) {
 // maintainer as the catalog needing cleaning up; the catalog was right (all
 // ten x86 entries say "(32-bit)" in their names) and the badge was wrong.
 func TestTheArchitectureBadgeSaysTheBitWidth(t *testing.T) {
-	js := readStatic(t, "images.js")
+	js := readStatic(t, "filters.js")
 
 	for _, want := range []string{`"x86": "32-bit"`, `"x86_64": "64-bit"`} {
 		if !strings.Contains(js, want) {

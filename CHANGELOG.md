@@ -6,6 +6,17 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.15.3] - 2026-12-03
+
+### Upkeep: smaller source files
+- Eleven of the largest source files are split by job into smaller ones
+  (page scripts for formatting, drawing, filters and the downloads bar's
+  keyboard handling; Go for sign-in sessions, removing, online checks and
+  the like). The code was only moved, not changed. The files that write to a
+  drive or run the download queue were left as they are.
+- The catalog moves on to this week's builds and adds KDE neon (User
+  edition), update-check only.
+
 ## [v0.15.2] - 2026-11-30
 
 ### Upkeep: American spelling
