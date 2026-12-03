@@ -7,7 +7,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="author" content="MirrorCache contributors">
 
-      <meta name="csrf-token" content="131353d74147968e88860f6ed4114b7dcd97d41997411d3d4d1abe764a51bb76d5917bf5d16cb6c0" />
+      <meta name="csrf-token" content="1e9498fa10c8b274f4858cc01b62782eac69974ff97fd31d5570b4b49d1217c3c17b3749ab32cd1d" />
       <meta name="csrf-param" content="csrf_token" />
 
 
@@ -1329,6 +1329,66 @@ tr.td.a::after{
         <td class="size"><a href="./Changes.20261110.txt.mirrorlist">20KiB</a></td>
       </tr>
       <tr>
+        <td  class="name"><a href="./Changes.20261116.txt">Changes.20261116.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261116.txt.mirrorlist">17-Nov-2026 11:21</a></td>
+        <td class="size"><a href="./Changes.20261116.txt.mirrorlist">142KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261117.txt">Changes.20261117.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261117.txt.mirrorlist">18-Nov-2026 16:09</a></td>
+        <td class="size"><a href="./Changes.20261117.txt.mirrorlist">16KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261118.txt">Changes.20261118.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261118.txt.mirrorlist">19-Nov-2026 11:36</a></td>
+        <td class="size"><a href="./Changes.20261118.txt.mirrorlist">5.9KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261119.txt">Changes.20261119.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261119.txt.mirrorlist">20-Nov-2026 13:14</a></td>
+        <td class="size"><a href="./Changes.20261119.txt.mirrorlist">37KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261120.txt">Changes.20261120.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261120.txt.mirrorlist">21-Nov-2026 19:40</a></td>
+        <td class="size"><a href="./Changes.20261120.txt.mirrorlist">19KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261121.txt">Changes.20261121.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261121.txt.mirrorlist">22-Nov-2026 15:38</a></td>
+        <td class="size"><a href="./Changes.20261121.txt.mirrorlist">17KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261123.txt">Changes.20261123.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261123.txt.mirrorlist">24-Nov-2026 15:15</a></td>
+        <td class="size"><a href="./Changes.20261123.txt.mirrorlist">43KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261124.txt">Changes.20261124.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261124.txt.mirrorlist">25-Nov-2026 13:43</a></td>
+        <td class="size"><a href="./Changes.20261124.txt.mirrorlist">21KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261125.txt">Changes.20261125.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261125.txt.mirrorlist">26-Nov-2026 13:36</a></td>
+        <td class="size"><a href="./Changes.20261125.txt.mirrorlist">20KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261126.txt">Changes.20261126.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261126.txt.mirrorlist">27-Nov-2026 20:07</a></td>
+        <td class="size"><a href="./Changes.20261126.txt.mirrorlist">1336 Byte</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261127.txt">Changes.20261127.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261127.txt.mirrorlist">28-Nov-2026 19:21</a></td>
+        <td class="size"><a href="./Changes.20261127.txt.mirrorlist">22KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.20261128.txt">Changes.20261128.txt</a></td>
+        <td class="mtime"><a href="./Changes.20261128.txt.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./Changes.20261128.txt.mirrorlist">1081 Byte</a></td>
+      </tr>
+      <tr>
         <td  class="name"><a href="./Changes.MicroOS.20260101.txt">Changes.MicroOS.20260101.txt</a></td>
         <td class="mtime"><a href="./Changes.MicroOS.20260101.txt.mirrorlist">02-Jan-2026 09:03</a></td>
         <td class="size"><a href="./Changes.MicroOS.20260101.txt.mirrorlist">3.6KiB</a></td>
@@ -2439,238 +2499,298 @@ tr.td.a::after{
         <td class="size"><a href="./Changes.MicroOS.20261111.txt.mirrorlist">3.4KiB</a></td>
       </tr>
       <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261116.txt">Changes.MicroOS.20261116.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261116.txt.mirrorlist">17-Nov-2026 11:21</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261116.txt.mirrorlist">87KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261117.txt">Changes.MicroOS.20261117.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261117.txt.mirrorlist">18-Nov-2026 16:09</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261117.txt.mirrorlist">16KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261118.txt">Changes.MicroOS.20261118.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261118.txt.mirrorlist">19-Nov-2026 11:36</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261118.txt.mirrorlist">948 Byte</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261119.txt">Changes.MicroOS.20261119.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261119.txt.mirrorlist">20-Nov-2026 13:14</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261119.txt.mirrorlist">7.6KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261120.txt">Changes.MicroOS.20261120.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261120.txt.mirrorlist">21-Nov-2026 19:40</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261120.txt.mirrorlist">15KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261121.txt">Changes.MicroOS.20261121.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261121.txt.mirrorlist">22-Nov-2026 15:39</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261121.txt.mirrorlist">16KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261123.txt">Changes.MicroOS.20261123.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261123.txt.mirrorlist">24-Nov-2026 15:15</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261123.txt.mirrorlist">24KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261124.txt">Changes.MicroOS.20261124.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261124.txt.mirrorlist">25-Nov-2026 13:43</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261124.txt.mirrorlist">4.7KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261125.txt">Changes.MicroOS.20261125.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261125.txt.mirrorlist">26-Nov-2026 13:36</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261125.txt.mirrorlist">12KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261126.txt">Changes.MicroOS.20261126.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261126.txt.mirrorlist">27-Nov-2026 20:08</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261126.txt.mirrorlist">371 Byte</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261127.txt">Changes.MicroOS.20261127.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261127.txt.mirrorlist">28-Nov-2026 19:21</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261127.txt.mirrorlist">14KiB</a></td>
+      </tr>
+      <tr>
+        <td  class="name"><a href="./Changes.MicroOS.20261128.txt">Changes.MicroOS.20261128.txt</a></td>
+        <td class="mtime"><a href="./Changes.MicroOS.20261128.txt.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./Changes.MicroOS.20261128.txt.mirrorlist">1041 Byte</a></td>
+      </tr>
+      <tr>
         <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso">openSUSE-MicroOS-DVD-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:36</a></td>
-        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.mirrorlist">2.7GiB</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.mirrorlist">29-Nov-2026 02:01</a></td>
+        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.mirrorlist">2.8GiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256">openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:23</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 11:53</a></td>
         <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.mirrorlist">121 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc">openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:23</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 11:53</a></td>
         <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso">openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:36</a></td>
-        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.mirrorlist">2.7GiB</a></td>
+        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso">openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 02:01</a></td>
+        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.mirrorlist">2.8GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:23</a></td>
-        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">121 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">121 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:23</a></td>
-        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./openSUSE-MicroOS-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso">openSUSE-Tumbleweed-DVD-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:47</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.mirrorlist">29-Nov-2026 02:03</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.mirrorlist">4.3GiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:24</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 11:55</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.mirrorlist">124 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:24</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 11:55</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:47</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.mirrorlist">4.3GiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 02:03</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.mirrorlist">4.3GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:24</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">124 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 11:55</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">124 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:24</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 11:55</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso">openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:18</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.mirrorlist">29-Nov-2026 00:01</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:20</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.mirrorlist">131 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:20</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:18</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">1.2GiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 00:01</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:20</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">131 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">131 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:20</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso">openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:19</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.mirrorlist">29-Nov-2026 00:02</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:20</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.mirrorlist">129 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:20</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:19</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">1.2GiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 00:02</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:20</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">129 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">129 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:20</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso">openSUSE-Tumbleweed-NET-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:34</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.mirrorlist">400MiB</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.mirrorlist">29-Nov-2026 00:38</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.mirrorlist">402MiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:25</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 11:56</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.mirrorlist">124 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:25</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 11:56</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:34</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.mirrorlist">400MiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 00:38</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.mirrorlist">402MiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:25</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">124 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 11:56</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">124 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:25</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 11:56</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso">openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:15</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.mirrorlist">858MiB</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.mirrorlist">28-Nov-2026 23:58</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.mirrorlist">867MiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:21</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.mirrorlist">130 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:21</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:15</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.mirrorlist">858MiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.mirrorlist">28-Nov-2026 23:58</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.mirrorlist">867MiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:21</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">130 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">130 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:21</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso">openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.mirrorlist">11-Nov-2026 20:19</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.mirrorlist">29-Nov-2026 00:01</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256">openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.mirrorlist">12-Nov-2026 11:21</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.mirrorlist">130 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc">openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">12-Nov-2026 11:21</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">11-Nov-2026 20:19</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.mirrorlist">1.2GiB</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">29-Nov-2026 00:01</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.mirrorlist">1.2GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">12-Nov-2026 11:21</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.mirrorlist">130 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.mirrorlist">130 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc</a></td>
-        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">12-Nov-2026 11:21</a></td>
-        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261111-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc">openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc</a></td>
+        <td class="mtime"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">30-Nov-2026 12:12</a></td>
+        <td class="size"><a href="./openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261128-Media.iso.sha256.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./README.FIRST">README.FIRST</a></td>
-        <td class="mtime"><a href="./README.FIRST.mirrorlist">12-Nov-2026 11:25</a></td>
+        <td class="mtime"><a href="./README.FIRST.mirrorlist">30-Nov-2026 12:12</a></td>
         <td class="size"><a href="./README.FIRST.mirrorlist">340 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso">TW-offline-installer-x86_64-Snapshot20261111.install.iso</a></td>
-        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.mirrorlist">11-Nov-2026 20:28</a></td>
-        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.mirrorlist">4.5GiB</a></td>
+        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso">TW-offline-installer-x86_64-Snapshot20261128.install.iso</a></td>
+        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.mirrorlist">29-Nov-2026 03:04</a></td>
+        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.mirrorlist">4.5GiB</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512">TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512</a></td>
-        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.mirrorlist">12-Nov-2026 11:23</a></td>
-        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.mirrorlist">187 Byte</a></td>
+        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512">TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512</a></td>
+        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.mirrorlist">187 Byte</a></td>
       </tr>
       <tr>
-        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.asc">TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.asc</a></td>
-        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.asc.mirrorlist">12-Nov-2026 11:23</a></td>
-        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261111.install.iso.sha512.asc.mirrorlist">827 Byte</a></td>
+        <td  class="name"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.asc">TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.asc</a></td>
+        <td class="mtime"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.asc.mirrorlist">30-Nov-2026 11:53</a></td>
+        <td class="size"><a href="./TW-offline-installer-x86_64-Snapshot20261128.install.iso.sha512.asc.mirrorlist">827 Byte</a></td>
       </tr>
       <tr>
         <td  class="name"><a href="./TW-offline-installer-x86_64.iso">TW-offline-installer-x86_64.iso</a></td>
-        <td class="mtime"><a href="./TW-offline-installer-x86_64.iso.mirrorlist">11-Nov-2026 20:28</a></td>
+        <td class="mtime"><a href="./TW-offline-installer-x86_64.iso.mirrorlist">29-Nov-2026 03:04</a></td>
         <td class="size"><a href="./TW-offline-installer-x86_64.iso.mirrorlist">4.5GiB</a></td>
       </tr>
     </tbody>

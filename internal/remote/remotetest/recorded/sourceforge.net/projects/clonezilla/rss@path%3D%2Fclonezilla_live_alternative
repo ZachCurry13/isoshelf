@@ -4,9 +4,29 @@
     <title>Clonezilla</title>
     <link>https://sourceforge.net</link>
     <description><![CDATA[Files from Clonezilla Clonezilla is a partition and disk imaging/cloning program similar to True Image®. It saves and restores only used blocks in hard drive. Two types of Clonezilla are available, Clonezilla live and Clonezilla SE (Server Edition). ]]></description>
-    <pubDate>Fri, 13 Nov 2026 16:11:09 UT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 18:26:48 UT</pubDate>
     <managingEditor>noreply@sourceforge.net (SourceForge.net)</managingEditor>
     <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <item>
+      <title><![CDATA[/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.zip]]></title>
+      <link>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.zip/download</link>
+      <guid>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.zip/download</guid>
+      <pubDate>Thu, 26 Nov 2026 01:39:01 UT</pubDate>
+      <description><![CDATA[/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.zip]]></description>
+      <files:sf-file-id xmlns:files="https://sourceforge.net/api/files.rdf#">69385943</files:sf-file-id>
+      <files:extra-info xmlns:files="https://sourceforge.net/api/files.rdf#">Zip archive data</files:extra-info>
+      <media:content xmlns:media="http://video.search.yahoo.com/mrss/" type="application/zip; charset=binary" url="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.zip/download" filesize="618452594"><media:hash algo="md5">5393cadbe5e7cb5655d51cb699952aa7</media:hash></media:content>
+    </item>
+    <item>
+      <title><![CDATA[/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.iso]]></title>
+      <link>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.iso/download</link>
+      <guid>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.iso/download</guid>
+      <pubDate>Thu, 26 Nov 2026 01:38:46 UT</pubDate>
+      <description><![CDATA[/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.iso]]></description>
+      <files:sf-file-id xmlns:files="https://sourceforge.net/api/files.rdf#">69385735</files:sf-file-id>
+      <files:extra-info xmlns:files="https://sourceforge.net/api/files.rdf#">ISO 9660 CD-ROM filesystem data (DOS/MBR boot sector) &#39;20261126-stonking-amd64&#39; (bootable)</files:extra-info>
+      <media:content xmlns:media="http://video.search.yahoo.com/mrss/" type="application/x-iso9660-image; charset=binary" url="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20261126-stonking/clonezilla-live-20261126-stonking-amd64.iso/download" filesize="630194176"><media:hash algo="md5">ded844100fc12055c627352d4b99328f</media:hash></media:content>
+    </item>
     <item>
       <title><![CDATA[/clonezilla_live_alternative/20260913-resolute/clonezilla-live-20260913-resolute-amd64.zip]]></title>
       <link>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260913-resolute/clonezilla-live-20260913-resolute-amd64.zip/download</link>
@@ -46,25 +66,5 @@
       <files:sf-file-id xmlns:files="https://sourceforge.net/api/files.rdf#">64847705</files:sf-file-id>
       <files:extra-info xmlns:files="https://sourceforge.net/api/files.rdf#">ISO 9660 CD-ROM filesystem data (DOS/MBR boot sector) &#39;20260705-resolute-amd64&#39; (bootable)</files:extra-info>
       <media:content xmlns:media="http://video.search.yahoo.com/mrss/" type="application/x-iso9660-image; charset=binary" url="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260705-resolute/clonezilla-live-20260705-resolute-amd64.iso/download" filesize="572522496"><media:hash algo="md5">294f5643699c9446d2cf40996399f574</media:hash></media:content>
-    </item>
-    <item>
-      <title><![CDATA[/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.zip]]></title>
-      <link>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.zip/download</link>
-      <guid>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.zip/download</guid>
-      <pubDate>Mon, 25 May 2026 13:23:30 UT</pubDate>
-      <description><![CDATA[/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.zip]]></description>
-      <files:sf-file-id xmlns:files="https://sourceforge.net/api/files.rdf#">63875434</files:sf-file-id>
-      <files:extra-info xmlns:files="https://sourceforge.net/api/files.rdf#">Zip archive data</files:extra-info>
-      <media:content xmlns:media="http://video.search.yahoo.com/mrss/" type="application/zip; charset=binary" url="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.zip/download" filesize="561570807"><media:hash algo="md5">2a0a6773bfcb1857fc1a58a0c81a74e8</media:hash></media:content>
-    </item>
-    <item>
-      <title><![CDATA[/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.iso]]></title>
-      <link>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.iso/download</link>
-      <guid>https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.iso/download</guid>
-      <pubDate>Mon, 25 May 2026 13:23:16 UT</pubDate>
-      <description><![CDATA[/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.iso]]></description>
-      <files:sf-file-id xmlns:files="https://sourceforge.net/api/files.rdf#">63875431</files:sf-file-id>
-      <files:extra-info xmlns:files="https://sourceforge.net/api/files.rdf#">ISO 9660 CD-ROM filesystem data (DOS/MBR boot sector) &#39;20260525-resolute-amd64&#39; (bootable)</files:extra-info>
-      <media:content xmlns:media="http://video.search.yahoo.com/mrss/" type="application/x-iso9660-image; charset=binary" url="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative/20260525-resolute/clonezilla-live-20260525-resolute-amd64.iso/download" filesize="572522496"><media:hash algo="md5">a6e3e66fbb631b0a6280a1e2590a69f0</media:hash></media:content>
     </item>
     </channel></rss>

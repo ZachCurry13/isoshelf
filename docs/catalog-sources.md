@@ -109,40 +109,38 @@ works from the top, up to three a week, takes each name off when it's added,
 and moves ruled-out ones to "Ruled out" with the reason.
 
 1. antiX
-2. KDE neon
-3. Garuda Linux (its build server's folders didn't list on 2026-09-18)
-4. MiniOS
-5. TUXEDO OS
-6. Puppy Linux
-7. AerynOS
-8. PCLinuxOS
-9. SparkyLinux
-10. ZimaOS
-11. Devuan
-12. Mageia
-13. Linux Lite
-14. Solus
-15. pearOS
-16. ChromeOS Flex (Google's own installer; probably link only)
-17. Exton
-18. CentOS Stream
-19. HackerOS
-20. Linuxfx
-21. KDE Linux
-22. Linux Mint MATE
-23. openSUSE Leap
-24. Manjaro KDE and GNOME
-25. Bazzite's KDE, desktop and NVIDIA variants
-26. Aurora
-27. Bluefin
-28. OPNsense
-29. Talos Linux
-30. Proxmox Datacenter Manager
-31. LibreELEC
-32. DietPi
-33. Umbrel
-34. Memtest86+
-35. ShredOS
+2. MiniOS
+3. TUXEDO OS
+4. Puppy Linux
+5. AerynOS
+6. PCLinuxOS
+7. SparkyLinux
+8. ZimaOS
+9. Devuan
+10. Mageia
+11. Linux Lite
+12. Solus
+13. pearOS
+14. ChromeOS Flex (Google's own installer; probably link only)
+15. Exton
+16. CentOS Stream
+17. HackerOS
+18. Linuxfx
+19. KDE Linux
+20. Linux Mint MATE
+21. openSUSE Leap
+22. Manjaro KDE and GNOME
+23. Bazzite's KDE, desktop and NVIDIA variants
+24. Aurora
+25. Bluefin
+26. OPNsense
+27. Talos Linux
+28. Proxmox Datacenter Manager
+29. LibreELEC
+30. DietPi
+31. Umbrel
+32. Memtest86+
+33. ShredOS
 
 ### Manual entries to look at again
 
@@ -175,7 +173,12 @@ discontinued.
 
 ### Ruled out
 
-Nothing yet.
+- **Garuda Linux** (2026-11-30): its build server lists folders now
+  (`iso.builds.garudalinux.org/iso/<edition>/`, a `.sha256` beside each ISO),
+  but the folders hold builds newer than the one the project's own `latest.iso`
+  points to (260819 against 261129 and 261130 for dr460nized), so the newest
+  folder may not be a release. Needs the maintainer's word on which one counts.
+- **KDE neon**: added as update-check only, see below.
 
 ### Added 2026-10-05, check-only for now
 
@@ -361,3 +364,9 @@ included), server and homelab, boards (the Raspberry Pi and other
 single-board computers), security and privacy, rescue and tools, Windows, and
 other. An image written to a Pi's card belongs under boards even when what it
 runs is a server, because that's how people look for it.
+
+### Added 2026-11-30, check-only
+- **KDE neon (User edition)**: dated folders under
+  `files.kde.org/neon/images/desk/user/`, each with a `.sha256sum`, but that
+  host redirects every file to a mirror, so no checksum can be read from the
+  project's own site. The folder listing gives the version.

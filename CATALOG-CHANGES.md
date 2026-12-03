@@ -9,6 +9,19 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-11-30
+
+### Added
+- **KDE neon (User edition)** (revision 2026113001), update-check only. The
+  newest build is read from KDE's own folder listing. It isn't downloadable
+  because files.kde.org sends every download, its checksum file included, to a
+  mirror, and checksums must come from the project's own site.
+
+### Changed
+- Routine refresh: the live check found no problems; the recorded answers moved
+  on to the newest CachyOS, Clonezilla, Bazzite, AnduinOS, openSUSE
+  Tumbleweed, Pop!_OS and Raspberry Pi OS builds.
+
 ## 2026-11-13
 
 ### Added

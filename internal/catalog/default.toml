@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026111302 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026113001 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -2222,3 +2222,25 @@ regex = 'biglinux_(?P<version>\d{4}-\d{2}-\d{2})_k72\.iso'
 base = "https://iso.biglinux.com.br/"
 file = 'biglinux_{version}_k72\.iso'
 manifest = "biglinux_{version}_k72.iso.md5"
+
+[[entry]]
+id = "kde-neon-user"
+name = "KDE neon (User edition)"
+arch = "x86_64"
+# Builds are named by date and time, like neon-user-desk-20261025-1825.iso.
+match = 'neon-user-desk-(?P<version>\d{8}-\d{4})\.iso'
+samples = ["neon-user-desk-20261025-1825.iso"]
+page = "https://neon.kde.org/download"
+category = "desktop"
+family = "kde-neon"
+icon = "kde"
+icon_color = "#1D99F3"
+site = "https://neon.kde.org/"
+forum = "https://discuss.kde.org/"
+
+[entry.source]
+type = "listing"
+# Update-check only: files.kde.org sends every download, checksum file included,
+# to a mirror, and checksums must come from the project's own site.
+url = "https://files.kde.org/neon/images/desk/user/"
+regex = 'href="(?P<version>\d{8}-\d{4})/"'
