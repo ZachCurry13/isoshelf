@@ -108,39 +108,44 @@ checked on the project's own site before it goes in. The weekly catalog job
 works from the top, up to three a week, takes each name off when it's added,
 and moves ruled-out ones to "Ruled out" with the reason.
 
-1. antiX
-2. MiniOS
-3. TUXEDO OS
-4. Puppy Linux
-5. AerynOS
-6. PCLinuxOS
-7. SparkyLinux
-8. ZimaOS
-9. Devuan
-10. Mageia
-11. Linux Lite
-12. Solus
-13. pearOS
-14. ChromeOS Flex (Google's own installer; probably link only)
-15. Exton
-16. CentOS Stream
-17. HackerOS
-18. Linuxfx
-19. KDE Linux
-20. Linux Mint MATE
-21. openSUSE Leap
-22. Manjaro KDE and GNOME
-23. Bazzite's KDE, desktop and NVIDIA variants
-24. Aurora
-25. Bluefin
-26. OPNsense
-27. Talos Linux
-28. Proxmox Datacenter Manager
-29. LibreELEC
-30. DietPi
-31. Umbrel
-32. Memtest86+
-33. ShredOS
+1. Garuda Linux - decided 2026-12-03: the build that the project's own `latest.iso`
+   link points to counts as the release, never a newer folder on the build
+   server (those can be test builds). Version and file from where that link
+   points, checksum from the `.sha256` beside it on `iso.builds.garudalinux.org`.
+   If the catalog can't follow that link, leave it out and say so.
+2. antiX
+3. MiniOS
+4. TUXEDO OS
+5. Puppy Linux
+6. AerynOS
+7. PCLinuxOS
+8. SparkyLinux
+9. ZimaOS
+10. Devuan
+11. Mageia
+12. Linux Lite
+13. Solus
+14. pearOS
+15. ChromeOS Flex (Google's own installer; probably link only)
+16. Exton
+17. CentOS Stream
+18. HackerOS
+19. Linuxfx
+20. KDE Linux
+21. Linux Mint MATE
+22. openSUSE Leap
+23. Manjaro KDE and GNOME
+24. Bazzite's KDE, desktop and NVIDIA variants
+25. Aurora
+26. Bluefin
+27. OPNsense
+28. Talos Linux
+29. Proxmox Datacenter Manager
+30. LibreELEC
+31. DietPi
+32. Umbrel
+33. Memtest86+
+34. ShredOS
 
 ### Manual entries to look at again
 
@@ -173,11 +178,6 @@ discontinued.
 
 ### Ruled out
 
-- **Garuda Linux** (2026-11-30): its build server lists folders now
-  (`iso.builds.garudalinux.org/iso/<edition>/`, a `.sha256` beside each ISO),
-  but the folders hold builds newer than the one the project's own `latest.iso`
-  points to (260819 against 261129 and 261130 for dr460nized), so the newest
-  folder may not be a release. Needs the maintainer's word on which one counts.
 - **KDE neon**: added as update-check only, see below.
 
 ### Added 2026-10-05, check-only for now
