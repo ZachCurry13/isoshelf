@@ -39,10 +39,13 @@ jobs:
           docker run --rm --entrypoint sh isoshelf:ci -c '
             for how in "-bios /usr/share/OVMF/OVMF.fd" \
                        "-drive if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE.fd"; do
-              timeout 15 qemu-system-x86_64 -m 256 -display none -nic none -accel tcg $how
-              code=$?
-              echo "$how: exit $code"
-              [ $code = 124 ] || [ $code = 143 ] || exit 1
+              qemu-system-x86_64 -m 256 -display none -nic none -accel tcg $how &
+              pid=$!
+              sleep 12
+              kill -0 $pid 2>/dev/null || { echo "$how: QEMU stopped"; exit 1; }
+              echo "$how: still running"
+              kill $pid
+              wait $pid || true
             done'
 
   test:
