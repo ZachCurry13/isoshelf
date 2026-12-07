@@ -31,6 +31,19 @@ func (s *Server) startUpdate(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	// The page sends "keep" when the replace switch is off. It asks instead
+	// for images whose filename never changes, where keeping both is
+	// impossible, and that answer is the one to follow.
+	removal := update.Removal(req.Removal)
+	if removal != update.Keep && removal != update.MoveAside && removal != update.DeleteNow {
+		writeError(w, http.StatusBadRequest, "Say what to do with the old file.")
+		return
+	}
+	// An older version has no torrent; the newest one may (torrentsend.go).
+	if req.Version == "" && s.updateByTorrent(w, r, req.Entry, removal) {
+		return
+	}
+
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	entry := s.cat.Entry(req.Entry)
@@ -43,15 +56,6 @@ func (s *Server) startUpdate(w http.ResponseWriter, r *http.Request) {
 		return
 	case s.queuedLocked(entry.ID):
 		writeError(w, http.StatusConflict, entry.Name+" is already in the downloads.")
-		return
-	}
-
-	// The page sends "keep" when the replace switch is off. It asks instead
-	// for images whose filename never changes, where keeping both is
-	// impossible, and that answer is the one to follow.
-	removal := update.Removal(req.Removal)
-	if removal != update.Keep && removal != update.MoveAside && removal != update.DeleteNow {
-		writeError(w, http.StatusBadRequest, "Say what to do with the old file.")
 		return
 	}
 

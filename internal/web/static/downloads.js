@@ -127,11 +127,18 @@ function openDock() {
   $("dock-toggle").focus();
 }
 
+// askForDownload asks for an image's newest file. Settings may have it go to
+// qBittorrent instead of the downloads, which the answer says.
+async function askForDownload(entry, removal) {
+  const answer = await api("POST", "/api/update", { entry, removal });
+  if (answer.sent) flashNotice(`Sent ${answer.sent} to qBittorrent. It will be copied in when it finishes.`);
+}
+
 // queueDownload adds an image to the downloads. It starts at once when
 // nothing else is downloading.
 async function queueDownload(entry, removal) {
   try {
-    await api("POST", "/api/update", { entry, removal });
+    await askForDownload(entry, removal);
   } catch (err) {
     showNotice(err.message, true);
   }

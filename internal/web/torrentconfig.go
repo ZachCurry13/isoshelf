@@ -21,6 +21,8 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		Mode      string `json:"mode"`
 		TheirPath string `json:"their_path"`
 		OurPath   string `json:"our_path"`
+		// Use is "always" to add and update by torrent where there is one.
+		Use string `json:"use"`
 	}
 	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
 		writeError(w, http.StatusBadRequest, "That request wasn't understood. Reload the page and try again.")
@@ -50,7 +52,7 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		st.Torrent = settings.Torrent{
 			Address: address, User: strings.TrimSpace(req.User), Password: password,
 			Tag: settings.CleanTorrentTag(req.Tag), Mode: settings.CleanTorrentMode(req.Mode),
-			TheirPath: their, OurPath: our,
+			TheirPath: their, OurPath: our, Always: req.Use == "always",
 		}
 	})
 	s.mu.Lock()
