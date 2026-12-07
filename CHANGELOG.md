@@ -6,6 +6,17 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.22.0] - 2026-12-07
+
+### Add and update by torrent
+- **A choice in the qBittorrent settings:** *Use the torrent when there is
+  one*. Adding and updating then send the project's own torrent to
+  qBittorrent instead of downloading, and the finished file is copied in and
+  checked as before, doing with the old file what you chose. It is off unless
+  you turn it on. Images without a torrent, older versions and automatic
+  updates still download directly. If qBittorrent can't be reached, isoshelf
+  says so rather than downloading some other way.
+
 ## [v0.21.0] - 2026-12-07
 
 ### The test screen is a window you can work around
