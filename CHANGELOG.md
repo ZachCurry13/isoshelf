@@ -21,6 +21,11 @@ last number rises for improvements to what it already does, like v0.3.3.
   app's config. QEMU removes the file as soon as it has made it: the room comes
   back when the test ends, however it ends, and nothing piles up. A `.iso` is
   read-only and writes nothing; a `.img` can write at most its own size.
+- **Tidied to the design rules (Primer).** The test screen has a close button
+  (it hides the screen; the test keeps running) and shorter buttons, *Stop
+  test* the one that ends it. The qBittorrent form has short labels above
+  each box, with *Save* last. Sets say *Save as set*, *Save set* and *Delete
+  set*, with a labeled name box. The style guide page shows the new pieces.
 - **Not tried:** a graphical live system, where the mouse shows. The keyboard
   was tried in the firmware's menus, and the tap's position checked.
 

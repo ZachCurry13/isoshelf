@@ -103,7 +103,7 @@ And the rest:
   isoshelf copies the file in, checks it against the project's checksum, and
   if you chose, removes the torrent from qBittorrent. Nothing from a tracker.
 - **Sets.** Keep this folder's images as a named set ("Lab kit") and fill any
-  other folder from it later: Settings, This folder, *Keep as set*, then pick
+  other folder from it later: Settings, This folder, *Save as set*, then pick
   the set under *Fill from*. A set holds only the names of the images; each
   file still comes from its project's own site and is checked as any download is.
 - **Test boot.** Try an image before it goes on a USB stick: a button starts

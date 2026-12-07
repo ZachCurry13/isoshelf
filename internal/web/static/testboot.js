@@ -29,15 +29,16 @@ async function testBoot(item) {
     return;
   }
   const inPage = tb.mode === "browser";
-  const buttons = [{ label: "Start the test", value: "bios", primary: true }];
-  if (tb.uefi) buttons.push({ label: "Start as a newer computer (UEFI)", value: "uefi" });
+  const buttons = [{ label: "Start test", value: "bios", primary: true }];
+  if (tb.uefi) buttons.push({ label: "Start with UEFI", value: "uefi" });
   buttons.push({ label: "Cancel", value: null });
   const how = await ask(
     `Test boot ${baseName(item.path)}?`,
     (inPage
       ? "The image starts in a pretend computer on this server, with 2 GB of memory and no network, and its screen appears in this page. "
       : "A window opens and the image starts in a pretend computer with 2 GB of memory and no network. ") +
-    "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you close it.",
+    "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you stop it." +
+    (tb.uefi ? " Start with UEFI to start it the way a newer computer would." : ""),
     buttons);
   if (!how) return;
   try {
@@ -128,15 +129,15 @@ function typingBox(box) {
 // testBootButton is the button for an image, on its row and in its details.
 // It is always there for an image a virtual computer could start: where it
 // can't run it says why when pressed, rather than leaving people to wonder.
-// While this image is under test it becomes "Show the screen" when the screen
-// is in the page, or "Close the test" when the test has a window of its own.
+// While this image is under test it becomes "Show screen" when the screen is
+// in the page, or "Stop test" when the test has a window of its own.
 function testBootButton(item, small) {
   if (!testBootable(item)) return null;
   const cls = small ? "btn small" : "btn";
   if (state.test_boot.running === item.path) {
     return state.test_boot.mode === "browser"
-      ? el("button", { type: "button", class: cls, onclick: () => openScreen(item) }, "Show the screen")
-      : el("button", { type: "button", class: cls, onclick: stopTestBoot }, "Close the test");
+      ? el("button", { type: "button", class: cls, onclick: () => openScreen(item) }, "Show screen")
+      : el("button", { type: "button", class: cls, onclick: stopTestBoot }, "Stop test");
   }
   return el("button", {
     type: "button", class: cls, disabled: scanning() || !!state.test_boot.running,

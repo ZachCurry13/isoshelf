@@ -177,3 +177,15 @@ nobody reading this is told the page is more finished than it is:
   SearchInput does in a toolbar; the Sort menu has a visible label.
 - **Reset and Check now in Settings are actions, not settings**, so they are not
   a second save model; every setting saves at once and says so aloud.
+
+## Added since the audit (checked 2026-12-07, v0.20.2)
+
+The test screen dialog, the Test boot buttons and confirm, the qBittorrent
+form and the Sets dialogs were built without being checked. Fixed to C5, C13,
+C15, C17 and P8: a close button on the screen dialog, short unpunctuated
+button labels, short field labels above each box with the primary button last,
+and a labeled name box. The screen dialog and the form are in the style guide.
+Still open: no `aria-invalid` on the qBittorrent fields (C17; errors show as a
+notice), and the Test boot confirm's title is a file name, longer than C15's
+five words.
+
