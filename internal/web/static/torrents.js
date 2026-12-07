@@ -60,22 +60,23 @@ function torrentControl() {
       type: "password", autocomplete: "new-password", placeholder: t.has_password ? "Saved. Leave blank to keep it" : "Password",
     }),
     tag: input("Tag for torrents isoshelf sends", t.tag, { placeholder: "isoshelf" }),
-    our_path: input("Where isoshelf finds qBittorrent's finished files", t.our_path, { placeholder: "Empty if it is the same path" }),
+    our_path: input("Finished files folder", t.our_path, { placeholder: "Empty if it is the same path" }),
   };
   fields.mode = el("select", { "aria-label": "When a torrent has finished" },
     el("option", { value: "seed", selected: t.mode !== "move" || undefined }, "Copy it in and keep seeding"),
     el("option", { value: "move", selected: t.mode === "move" || undefined }, "Copy it in, then remove it from qBittorrent"));
-  const row = (label, control) => el("label", { class: "field-row" }, el("span", { class: "muted" }, label), control);
+  const row = (label, control, caption) => el("label", { class: "field-row" },
+    el("span", { class: "field-label" }, label), control, caption ? el("span", { class: "muted" }, caption) : null);
   const box = el("div", { class: "torrent-form" });
   box.append(
     row("Address", fields.address), row("Username", fields.user), row("Password", fields.password),
-    row("Tag", fields.tag), row("When it has finished", fields.mode),
-    row("Where isoshelf finds qBittorrent's finished files", fields.our_path),
-    el("div", { class: "muted" }, "isoshelf has to be able to open that folder itself: on a NAS in a container, add it to the container. " +
-      "Leave it empty if both use the same path."),
-    el("div", { class: "setting-controls" },
-      el("button", { type: "button", class: "btn small primary", onclick: () => saveTorrent(box, fields) }, "Save"),
-      el("button", { type: "button", class: "btn small", disabled: !t.address, onclick: testTorrent }, "Test the connection")));
+    row("Tag", fields.tag, "Marks the torrents isoshelf adds"),
+    row("When finished", fields.mode),
+    row("Finished files folder", fields.our_path,
+      "The folder as isoshelf opens it, if that path differs from qBittorrent's. In a container, add the folder to the container."),
+    el("div", { class: "setting-controls form-actions" },
+      el("button", { type: "button", class: "btn small", disabled: !t.address, onclick: testTorrent }, "Test connection"),
+      el("button", { type: "button", class: "btn small primary", onclick: () => saveTorrent(box, fields) }, "Save")));
   return box;
 }
 

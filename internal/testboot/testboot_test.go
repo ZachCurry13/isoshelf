@@ -62,7 +62,7 @@ func TestStartRunsTheProgramWithoutAShellAndStops(t *testing.T) {
 	if got := Find(); got != fake {
 		t.Fatalf("Find() = %q, want %q", got, fake)
 	}
-	s, err := Start(fake, filepath.Join(dir, "x.iso"), false)
+	s, err := Start(fake, filepath.Join(dir, "x.iso"), false, "")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -86,7 +86,7 @@ func TestStartRunsTheProgramWithoutAShellAndStops(t *testing.T) {
 }
 
 func TestStartWithoutQEMUSaysSo(t *testing.T) {
-	if _, err := Start("", "/x.iso", false); !errors.Is(err, ErrNoQEMU) {
+	if _, err := Start("", "/x.iso", false, ""); !errors.Is(err, ErrNoQEMU) {
 		t.Errorf("got %v", err)
 	}
 }
@@ -118,5 +118,28 @@ func TestFirmwareIsAttachedTheWayItsKindNeeds(t *testing.T) {
 	half, _ := Args(image, "/usr/share/OVMF/OVMF_CODE.fd")
 	if slices.Contains(half, "-bios") || !slices.Contains(half, "if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE.fd") {
 		t.Errorf("half a firmware: %v", half)
+	}
+}
+
+// The virtual computer gets a tablet, so the pointer lands where it is put,
+// and QEMU is told where to keep what a test writes.
+func TestTheTestComputerHasATabletAndWritesWhereItIsTold(t *testing.T) {
+	args, _ := Args(filepath.Join(t.TempDir(), "a.iso"), "")
+	if !slices.Contains(args, "usb-tablet") {
+		t.Errorf("no tablet: %v", args)
+	}
+	if runtime.GOOS == "windows" {
+		return // the stand-in below is a shell script
+	}
+	dir, tmp := t.TempDir(), t.TempDir()
+	fake, log := filepath.Join(dir, "qemu-system-x86_64"), filepath.Join(dir, "env")
+	os.WriteFile(fake, []byte("#!/bin/sh\nprintf %s \"$TMPDIR\" > "+log+"\n"), 0o755)
+	s, err := Start(fake, filepath.Join(dir, "x.iso"), false, tmp)
+	if err != nil {
+		t.Fatal(err)
+	}
+	<-s.Done()
+	if got, _ := os.ReadFile(log); string(got) != tmp {
+		t.Errorf("TMPDIR = %q, want %q", got, tmp)
 	}
 }

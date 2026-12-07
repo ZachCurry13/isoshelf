@@ -40,18 +40,22 @@ type Session struct {
 }
 
 // Start runs QEMU on image (absolute path), without a shell, and returns at
-// once. The test ends when its window is closed or Stop is called.
-func Start(qemu, image string, uefi bool) (*Session, error) {
-	return start(qemu, image, uefi, "")
+// once. The test ends when its window is closed or Stop is called. tmp, when
+// set, is the folder QEMU keeps its throwaway layer in: whatever a disk image
+// writes during the test goes there instead of over the image. QEMU unlinks
+// that file as soon as it has made it, so the room is given back when the test
+// ends however it ends, and nothing is left behind to pile up.
+func Start(qemu, image string, uefi bool, tmp string) (*Session, error) {
+	return start(qemu, image, uefi, "", tmp)
 }
 
 // StartHeadless runs QEMU with no window of its own: the screen is at the VNC
 // address (see ArgsWith) for as long as it runs.
-func StartHeadless(qemu, image string, uefi bool, vnc string) (*Session, error) {
-	return start(qemu, image, uefi, vnc)
+func StartHeadless(qemu, image string, uefi bool, vnc, tmp string) (*Session, error) {
+	return start(qemu, image, uefi, vnc, tmp)
 }
 
-func start(qemu, image string, uefi bool, vnc string) (*Session, error) {
+func start(qemu, image string, uefi bool, vnc, tmp string) (*Session, error) {
 	if qemu == "" {
 		return nil, ErrNoQEMU
 	}
@@ -66,6 +70,9 @@ func start(qemu, image string, uefi bool, vnc string) (*Session, error) {
 		return nil, err
 	}
 	cmd := exec.Command(qemu, args...)
+	if tmp != "" {
+		cmd.Env = append(cmd.Environ(), "TMPDIR="+tmp)
+	}
 	said := &tail{}
 	cmd.Stderr = said
 	if err := cmd.Start(); err != nil {

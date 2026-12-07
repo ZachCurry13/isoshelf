@@ -41,7 +41,7 @@ func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session
 		sock := filepath.Join(dir, "screen.sock")
 		addr, vnc = screenAddr{"unix", sock}, "unix:"+sock
 	}
-	session, err := testboot.StartHeadless(findQEMU(), image, uefi, vnc)
+	session, err := testboot.StartHeadless(findQEMU(), image, uefi, vnc, s.testScratch())
 	if err != nil {
 		os.RemoveAll(dir)
 		return nil, err
@@ -81,4 +81,18 @@ func whyStopped(said string) string {
 		}
 	}
 	return strings.Join(keep, "\n")
+}
+
+// testScratch is where a running test keeps what it writes: beside isoshelf's
+// own settings, which on a NAS is the config folder, usually on the faster
+// drive. "" (the system's temporary folder) when there is nowhere else.
+func (s *Server) testScratch() string {
+	if s.cfg.Dirs.Config == "" {
+		return ""
+	}
+	dir := filepath.Join(s.cfg.Dirs.Config, "test-boot")
+	if err := os.MkdirAll(dir, 0o700); err != nil {
+		return ""
+	}
+	return dir
 }

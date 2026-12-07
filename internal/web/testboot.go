@@ -103,7 +103,7 @@ func (s *Server) startTestBoot(w http.ResponseWriter, r *http.Request) {
 	if s.cfg.AnyHost {
 		session, err = s.startHeadlessLocked(full, req.UEFI)
 	} else {
-		session, err = testboot.Start(findQEMU(), full, req.UEFI)
+		session, err = testboot.Start(findQEMU(), full, req.UEFI, s.testScratch())
 	}
 	if err != nil {
 		writeError(w, http.StatusConflict, "Couldn't start the test ("+err.Error()+").")

@@ -29,15 +29,16 @@ async function testBoot(item) {
     return;
   }
   const inPage = tb.mode === "browser";
-  const buttons = [{ label: "Start the test", value: "bios", primary: true }];
-  if (tb.uefi) buttons.push({ label: "Start as a newer computer (UEFI)", value: "uefi" });
+  const buttons = [{ label: "Start test", value: "bios", primary: true }];
+  if (tb.uefi) buttons.push({ label: "Start with UEFI", value: "uefi" });
   buttons.push({ label: "Cancel", value: null });
   const how = await ask(
     `Test boot ${baseName(item.path)}?`,
     (inPage
       ? "The image starts in a pretend computer on this server, with 2 GB of memory and no network, and its screen appears in this page. "
       : "A window opens and the image starts in a pretend computer with 2 GB of memory and no network. ") +
-    "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you close it.",
+    "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you stop it." +
+    (tb.uefi ? " Start with UEFI to start it the way a newer computer would." : ""),
     buttons);
   if (!how) return;
   try {
@@ -68,9 +69,9 @@ async function openScreen(item) {
     if (dialog.open) dialog.close();
   };
   $("screen-hide").onclick = finish;
-  canvas.addEventListener("focus", () => { status.textContent = "Typing and the mouse go to the test computer now. Press Tab to leave it."; });
-  canvas.addEventListener("blur", () => { status.textContent = "Click the screen to type in it."; });
   $("screen-stop").onclick = async () => { finish(); await stopTestBoot(); };
+  typingBox($("screen-type"));
+  $("screen-keyboard").onclick = () => $("screen-type").focus();
   dialog.addEventListener("close", () => { if (viewer) { viewer.stop(); viewer = null; } }, { once: true });
   dialog.showModal();
   status.textContent = "Starting the screen…";
@@ -104,18 +105,39 @@ async function stopTestBoot() {
   await refresh();
 }
 
+// typingBox turns an ordinary text box into the way to type into the test
+// computer: focusing it is what brings up a phone's keyboard. What is written
+// is passed on and the box stays empty.
+function typingBox(box) {
+  const special = new Set(["Enter", "Backspace", "Tab", "Escape", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowDown", "Delete"]);
+  box.value = "";
+  box.onkeydown = (e) => {
+    if (!viewer || !special.has(e.key)) return;
+    e.preventDefault();
+    viewer.press(KEYSYMS[e.key]);
+  };
+  box.oninput = (e) => {
+    if (viewer) {
+      if (e.inputType === "deleteContentBackward") viewer.press(KEYSYMS.Backspace);
+      else if (e.inputType === "insertLineBreak" || e.inputType === "insertParagraph") viewer.press(KEYSYMS.Enter);
+      else viewer.type(box.value);
+    }
+    box.value = "";
+  };
+}
+
 // testBootButton is the button for an image, on its row and in its details.
 // It is always there for an image a virtual computer could start: where it
 // can't run it says why when pressed, rather than leaving people to wonder.
-// While this image is under test it becomes "Show the screen" when the screen
-// is in the page, or "Close the test" when the test has a window of its own.
+// While this image is under test it becomes "Show screen" when the screen is
+// in the page, or "Stop test" when the test has a window of its own.
 function testBootButton(item, small) {
   if (!testBootable(item)) return null;
   const cls = small ? "btn small" : "btn";
   if (state.test_boot.running === item.path) {
     return state.test_boot.mode === "browser"
-      ? el("button", { type: "button", class: cls, onclick: () => openScreen(item) }, "Show the screen")
-      : el("button", { type: "button", class: cls, onclick: stopTestBoot }, "Close the test");
+      ? el("button", { type: "button", class: cls, onclick: () => openScreen(item) }, "Show screen")
+      : el("button", { type: "button", class: cls, onclick: stopTestBoot }, "Stop test");
   }
   return el("button", {
     type: "button", class: cls, disabled: scanning() || !!state.test_boot.running,

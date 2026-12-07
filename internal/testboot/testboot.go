@@ -107,6 +107,9 @@ func ArgsWith(image, firmware, vnc string) ([]string, error) {
 	args := []string{
 		"-name", "isoshelf test: " + strings.ReplaceAll(filepath.Base(image), ",", " "),
 		"-m", "2048", "-smp", "2", "-cpu", "max", "-nic", "none",
+		// A tablet says where the pointer is, which is what a screen seen from
+		// somewhere else needs; a plain mouse only says how far it moved.
+		"-usb", "-device", "usb-tablet",
 		"-drive", drive,
 	}
 	if strings.EqualFold(filepath.Ext(image), ".iso") {
