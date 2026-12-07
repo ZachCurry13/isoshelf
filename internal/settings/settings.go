@@ -108,6 +108,17 @@ type Settings struct {
 	// AutoUpdateLast is when isoshelf last updated the images by itself, so
 	// a restart doesn't start another one straight away.
 	AutoUpdateLast time.Time `json:"auto_update_last,omitzero"`
+	// AutoUpdateWindow limits when the automatic update may start: "1-6" is
+	// from 1:00 to 6:00. Empty is any time. It never holds back an update
+	// somebody starts by hand.
+	AutoUpdateWindow string `json:"auto_update_window,omitempty"`
+	// NoticeURL is where isoshelf posts a short message when its scheduled
+	// check finds updates. Empty is off. It is an address the user chose, so
+	// it is never shown in logs or sent anywhere else.
+	NoticeURL string `json:"notice_url,omitempty"`
+	// AutoRename makes bootable, by itself, the files that only need
+	// renaming. Off unless turned on: it changes names in somebody's folder.
+	AutoRename bool `json:"auto_rename,omitempty"`
 	// ArchiveAfter is how many days a file waits in the archive before
 	// isoshelf deletes it: 7, 30, 90, or 0 for never.
 	//

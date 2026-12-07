@@ -110,6 +110,10 @@ And the rest:
   its checksum and where it came from, and `isoshelf recheck FOLDER` reads
   every hashed image again and names any whose content changed while its size
   and date didn't.
+- **Quiet options for a NAS.** Automatic updates can be limited to hours of the
+  day, a short message (ntfy.sh, or any address that takes a plain-text post)
+  can say when updates are found, and files that only need a new name can be
+  renamed by themselves. All three are off until switched on.
 - **Missing images come back in one click.** *Restore* if the file is still
   in the archive, *Download again* if isoshelf can fetch it, or its download
   page if not. Removed one on purpose? *Stop expecting it*.

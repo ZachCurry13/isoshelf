@@ -363,6 +363,11 @@ alone is not an update.
     public round-ups, not a rating), and `icon` + `icon_color` (a Simple Icons
     name and brand color).
   - `caution`: one line of fact worth knowing before using the image
+  - `credentials`: the login a live image documents for itself, as an inline
+    table: `user`, `password`, `note` (at least one) and `source`, an https page
+    of the project's own site, shown beside it so it can be checked. Never
+    guessed or read from anywhere but the project's documentation. A catalog
+    that uses it can't be read by a copy older than v0.16.0.
     (support ended on a date, an unofficial modification, a preview that
     expires), at most 200 characters. The page shows a â  beside the name,
     with the same mark for anything the online check finds is end of life,

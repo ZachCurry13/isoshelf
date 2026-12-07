@@ -82,10 +82,17 @@ func (s *Server) inBackground(f func()) {
 // autoUpdateIfDue starts a run if one is owed and nothing is in the way.
 func (s *Server) autoUpdateIfDue() {
 	saved := s.loadSettings()
-	if !settings.On(saved.AutoUpdate) || saved.AutoUpdate == nil {
+	updating := settings.On(saved.AutoUpdate) && saved.AutoUpdate != nil
+	telling := settings.CleanNoticeURL(saved.NoticeURL) != ""
+	if !updating && !telling {
 		return
 	}
 	now := s.cfg.Now()
+	// Outside its hours the schedule waits; an update somebody starts by
+	// hand never does.
+	if !settings.InWindow(saved.AutoUpdateWindow, now) {
+		return
+	}
 	last := s.lastAutoUpdate()
 	if !last.IsZero() && now.Sub(last) < saved.Every()+s.autoOffset {
 		return
@@ -105,7 +112,7 @@ func (s *Server) autoUpdateIfDue() {
 	s.mu.Lock()
 	// A fresh check first. The queue is filled when that scan ends, from
 	// what it found - see scanrun.go.
-	s.autoQueue = true
+	s.autoQueue, s.autoNotify = updating, telling
 	s.startScanLocked(askAgain)
 	s.mu.Unlock()
 }

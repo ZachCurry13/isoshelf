@@ -49,6 +49,8 @@ type ItemJSON struct {
 	Placed bool `json:"placed,omitempty"`
 	// BootCheck is why the file looks unlikely to boot, when it does.
 	BootCheck string `json:"boot_check,omitempty"`
+	// Credentials is the login the project documents for the image.
+	Credentials *catalog.Credentials `json:"credentials,omitempty"`
 	// Caution is something worth knowing before using the image.
 	Caution string `json:"caution,omitempty"`
 	// Find says where to find the file on the download page, with the newest
@@ -116,7 +118,7 @@ func (r *Report) JSON() ReportJSON {
 		}
 		if e := it.Entry; e != nil {
 			j.Entry, j.Arch, j.Page, j.Updates = e.ID, e.Arch, e.Page, e.Updates()
-			j.Category, j.Family, j.Caution = e.Category, e.Family, e.Caution
+			j.Category, j.Family, j.Caution, j.Credentials = e.Category, e.Family, e.Caution, e.Credentials
 			j.Fixable = it.Status == NotBootable && it.Path != "" && (e.Fixup == "extract" || strings.HasPrefix(e.Fixup, "rename:"))
 			if e.Find != "" {
 				newest := it.Latest

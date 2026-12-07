@@ -58,6 +58,13 @@ type settingsRequest struct {
 	// AutoUpdateEvery how often.
 	AutoUpdate      *bool  `json:"auto_update"`
 	AutoUpdateEvery string `json:"auto_update_every"`
+	// AutoUpdateWindow is the hours the automatic update may start in ("1-6",
+	// or "" for any time), NoticeURL where to post a message when the
+	// scheduled check finds updates, AutoRename whether files that only need
+	// renaming are renamed by themselves.
+	AutoUpdateWindow *string `json:"auto_update_window"`
+	NoticeURL        *string `json:"notice_url"`
+	AutoRename       *bool   `json:"auto_rename"`
 	// ArchiveAfter is how many days a file waits in the archive before
 	// isoshelf deletes it, or 0 for never. A pointer, because 0 is a real
 	// answer here - it is how the timer is turned off - and the zero value
@@ -144,6 +151,15 @@ func (req settingsRequest) applyTo(current *settings.Settings) {
 	}
 	if req.AutoUpdateEvery != "" {
 		current.AutoUpdateEvery = settings.CleanEvery(req.AutoUpdateEvery)
+	}
+	if req.AutoUpdateWindow != nil {
+		current.AutoUpdateWindow = settings.CleanWindow(*req.AutoUpdateWindow)
+	}
+	if req.NoticeURL != nil {
+		current.NoticeURL = settings.CleanNoticeURL(*req.NoticeURL)
+	}
+	if req.AutoRename != nil {
+		current.AutoRename = *req.AutoRename
 	}
 	if req.ArchiveAfter != nil {
 		current.ArchiveAfter = cleanArchiveAfter(*req.ArchiveAfter)

@@ -48,7 +48,7 @@ in `docs/archive.md`.
     but moving every rule onto it nudges a hundred of them by a pixel or two, so it
     waits until somebody wants to change the density of the page.
 
-   **Not started, and not startable from these sessions.** Filling it means
+   **The field and the display are built (v0.16.0); the data is not.** Filling it means
    reading each project's own documentation, and every such site tested from
    here is refused by the egress proxy (see CLAUDE.md). This belongs to the
    weekly catalog job, which runs where the network works. Build the field

@@ -320,8 +320,8 @@ Earlier releases, v0.9.2 back to the start, are written up in
   lines are split when next changed.
 
 - **v0.16.0 (on branch `test-boot-and-more`):** Test boot (QEMU, local only),
-  the unlikely-to-boot note, Save record, and `isoshelf recheck`. Not built,
-  and waiting on a decision: a download time window, a webhook notice,
-  automatic fix-up, Sets and `.zip`/`.7z`, the default-logins field, and the
-  catalog's signing keys. "Keep the newest two versions" already exists as
-  Review and clear on older versions.
+  the unlikely-to-boot note, Save record, `isoshelf recheck`, update hours,
+  the update notice, Make bootable by itself (rename only), and the catalog's
+  credentials field. Not built: Sets, `.zip`/`.7z`, the catalog's signing keys,
+  and the credentials data itself (it comes from the weekly catalog task).
+  "Keep the newest two versions" already exists as Review and clear.

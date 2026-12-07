@@ -54,6 +54,13 @@ type stateJSON struct {
 	// AutoUpdateEvery how often.
 	AutoUpdate      bool   `json:"auto_update"`
 	AutoUpdateEvery string `json:"auto_update_every"`
+	// AutoUpdateWindow, NoticeURL and AutoRename are what Settings shows for
+	// the hours, the notice and renaming by itself.
+	AutoUpdateWindow string `json:"auto_update_window"`
+	NoticeURL        string `json:"notice_url"`
+	// NoticeError is why the last notice wasn't delivered, when it wasn't.
+	NoticeError string `json:"notice_error,omitempty"`
+	AutoRename  bool   `json:"auto_rename"`
 	// AskAutoUpdate is set in a container until somebody has said whether
 	// the images should update by themselves (v0.7.0): an app on a NAS is
 	// left running for months, and nobody finds a switch they weren't told
@@ -155,39 +162,43 @@ func (s *Server) warningsLocked() []string {
 func (s *Server) stateLocked(recent []rememberedJSON, room space.Usage) stateJSON {
 	saved := s.loadSettings()
 	out := stateJSON{
-		Version:         s.cfg.Version,
-		ReleaseNotes:    releaseNotes(s.cfg.Version),
-		System:          s.systemLocked(),
-		Portable:        s.cfg.Dirs.Portable,
-		Server:          s.cfg.AnyHost,
-		TestBoot:        s.testBootLocked(),
-		Target:          s.target,
-		Error:           s.lastErr,
-		Warnings:        nonNil(s.warningsLocked()),
-		Tracks:          map[string]state.Track{},
-		UsualSet:        []string{},
-		Pinned:          []string{},
-		Recent:          recent,
-		Bookmarks:       nonNil(saved.Bookmarks),
-		OldFiles:        saved.OldFiles,
-		AutoCheck:       settings.On(saved.AutoCheck),
-		AppUpdateCheck:  settings.On(saved.AppUpdateCheck),
-		AllowDownloads:  saved.AllowDownloads != nil && *saved.AllowDownloads,
-		AutoUpdate:      saved.AutoUpdate != nil && *saved.AutoUpdate,
-		AutoUpdateEvery: settings.CleanEvery(saved.AutoUpdateEvery),
-		AskAutoUpdate:   s.cfg.SelfUpdate.Container && saved.AutoUpdate == nil,
-		ArchiveAfter:    cleanArchiveAfter(saved.ArchiveAfter),
-		DownloadLimit:   settings.CleanDownloadLimit(saved.DownloadLimit),
-		Appearance:      saved.Appearance,
-		ConfigDir:       s.cfg.Dirs.Config,
-		Records:         s.recordsLocked(saved),
-		SelfUpdate:      s.selfUpdateLocked(),
-		Peer:            s.peerInfo(saved),
-		Removed:         s.removedInfo(s.target),
-		Catalog:         s.catalogStatusLocked(),
-		ReportURL:       "https://github.com/" + appupdate.Repo + "/issues/new",
-		AppUpdate:       s.notice,
-		Downloads:       s.downloadsLocked(),
+		Version:          s.cfg.Version,
+		ReleaseNotes:     releaseNotes(s.cfg.Version),
+		System:           s.systemLocked(),
+		Portable:         s.cfg.Dirs.Portable,
+		Server:           s.cfg.AnyHost,
+		TestBoot:         s.testBootLocked(),
+		Target:           s.target,
+		Error:            s.lastErr,
+		Warnings:         nonNil(s.warningsLocked()),
+		Tracks:           map[string]state.Track{},
+		UsualSet:         []string{},
+		Pinned:           []string{},
+		Recent:           recent,
+		Bookmarks:        nonNil(saved.Bookmarks),
+		OldFiles:         saved.OldFiles,
+		AutoCheck:        settings.On(saved.AutoCheck),
+		AppUpdateCheck:   settings.On(saved.AppUpdateCheck),
+		AllowDownloads:   saved.AllowDownloads != nil && *saved.AllowDownloads,
+		AutoUpdate:       saved.AutoUpdate != nil && *saved.AutoUpdate,
+		AutoUpdateEvery:  settings.CleanEvery(saved.AutoUpdateEvery),
+		AutoUpdateWindow: settings.CleanWindow(saved.AutoUpdateWindow),
+		NoticeURL:        settings.CleanNoticeURL(saved.NoticeURL),
+		NoticeError:      s.noticeErr,
+		AutoRename:       saved.AutoRename,
+		AskAutoUpdate:    s.cfg.SelfUpdate.Container && saved.AutoUpdate == nil,
+		ArchiveAfter:     cleanArchiveAfter(saved.ArchiveAfter),
+		DownloadLimit:    settings.CleanDownloadLimit(saved.DownloadLimit),
+		Appearance:       saved.Appearance,
+		ConfigDir:        s.cfg.Dirs.Config,
+		Records:          s.recordsLocked(saved),
+		SelfUpdate:       s.selfUpdateLocked(),
+		Peer:             s.peerInfo(saved),
+		Removed:          s.removedInfo(s.target),
+		Catalog:          s.catalogStatusLocked(),
+		ReportURL:        "https://github.com/" + appupdate.Repo + "/issues/new",
+		AppUpdate:        s.notice,
+		Downloads:        s.downloadsLocked(),
 	}
 	if room.Known() {
 		out.Space = &spaceJSON{Free: room.Free, Total: room.Total}

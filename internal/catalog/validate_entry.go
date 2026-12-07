@@ -1,6 +1,7 @@
 package catalog
 
 import (
+	"net/url"
 	"slices"
 	"strings"
 )
@@ -99,6 +100,19 @@ func (ec entryCheck) checkExtras(hashes map[string]string) {
 		ec.problem("caution", "must be one line")
 	case len(c) > maxCaution:
 		ec.problem("caution", "is %d characters; keep it under %d, one plain sentence", len(c), maxCaution)
+	}
+	if c := e.Credentials; c != nil {
+		switch u, err := url.Parse(c.Source); {
+		case c.User == "" && c.Password == "" && c.Note == "":
+			ec.problem("credentials", "says nothing: give a user, a password or a note, or remove it")
+		case err != nil || u.Scheme != "https" || u.Host == "":
+			ec.problem("credentials.source", "%q must be an https:// page of the project's own site", c.Source)
+		}
+		for name, v := range map[string]string{"user": c.User, "password": c.Password, "note": c.Note} {
+			if strings.ContainsAny(v, "\r\n") || len(v) > 100 {
+				ec.problem("credentials."+name, "must be one line of at most 100 characters")
+			}
+		}
 	}
 	// Where to find a file is read beside a link, so it stays a line or two.
 	switch f := e.Find; {

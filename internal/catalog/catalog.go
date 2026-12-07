@@ -101,6 +101,13 @@ type Entry struct {
 	// a preview that expires. It is shown as a mark, never as a block; people
 	// keep old images on purpose, for a VM or an old PC.
 	Caution string `toml:"caution"`
+	// Credentials are the login a live image documents for itself (the user
+	// "demo" with the password "demo"), read from the project's own
+	// documentation and shown with where they were read (v0.16.0, item 19).
+	// A project that doesn't document one has none here: a password isoshelf
+	// guessed at is worse than none. A catalog that uses this field can't be
+	// read by a copy older than v0.16.0, so the built-in one waits.
+	Credentials *Credentials `toml:"credentials" json:"credentials,omitempty"`
 	// Find says where to find the file on the download page, for an image
 	// fetched by hand (v0.8.3, #58): "The 32-bit ISO is MX-{version}_386.iso,
 	// in the Xfce folder." {version} stands for the newest version when the
@@ -235,4 +242,16 @@ func (e *Entry) Updates() string {
 		return UpdatesDownload
 	}
 	return UpdatesCheckOnly
+}
+
+// Credentials is a live image's documented login. Source is the page of the
+// project's own site it was read from, so a reader can check it rather than
+// trust it.
+type Credentials struct {
+	User     string `toml:"user" json:"user,omitempty"`
+	Password string `toml:"password" json:"password,omitempty"`
+	// Note covers what a user and password can't: "no password", "sudo
+	// without one", "asked on first boot".
+	Note   string `toml:"note" json:"note,omitempty"`
+	Source string `toml:"source" json:"source"`
 }

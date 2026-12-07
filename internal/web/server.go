@@ -98,6 +98,11 @@ type Server struct {
 	// finishes its findings go straight into the download queue. autoNote is
 	// the line the page shows about what it did.
 	autoQueue bool
+	// autoNotify marks the same scan as one whose result is posted to the
+	// notice address, whether or not it also updates.
+	autoNotify bool
+	// noticeErr is why the last notice wasn't delivered, for Settings.
+	noticeErr string
 	// autoOffset is added to the schedule, a different amount in each
 	// isoshelf, so copies that started together don't all ask the same
 	// servers in the same minute every day (#59).
