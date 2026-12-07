@@ -6,6 +6,20 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.20.1] - 2026-12-07
+
+### Test boot as a newer computer (UEFI) works in the container
+- **Fixed: "QEMU stopped at once ... could not load PC BIOS"** when starting a
+  test with UEFI on a NAS (#134). The container has two kinds of firmware
+  file, and isoshelf picked the one that is only half of a pair. It now takes
+  the complete one, and attaches a half the right way where that is all there
+  is. CI now starts QEMU with the image's own firmware on every change.
+- The error shown when QEMU stops no longer starts with its notes about there
+  being no KVM: it carries on without it (only slower), so they hid the line
+  that mattered.
+- The switch in Settings no longer says QEMU "has to be installed here", which
+  read as an error when nothing was wrong.
+
 ## [v0.20.0] - 2026-12-08
 
 ### Test boot on a NAS or server, shown in your browser

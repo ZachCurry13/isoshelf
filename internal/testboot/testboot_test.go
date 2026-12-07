@@ -106,3 +106,17 @@ func TestAHeadlessTestHasNoWindowAndNoConsole(t *testing.T) {
 		t.Errorf("a test with a window was given a display setting: %v", plain)
 	}
 }
+
+// A CODE firmware file is half of a pair: loading it as a BIOS fails with
+// "could not load PC BIOS" (#134), so it goes in as a flash chip.
+func TestFirmwareIsAttachedTheWayItsKindNeeds(t *testing.T) {
+	image := filepath.Join(t.TempDir(), "a.iso")
+	whole, _ := Args(image, "/usr/share/OVMF/OVMF.fd")
+	if !slices.Contains(whole, "-bios") {
+		t.Errorf("a complete firmware: %v", whole)
+	}
+	half, _ := Args(image, "/usr/share/OVMF/OVMF_CODE.fd")
+	if slices.Contains(half, "-bios") || !slices.Contains(half, "if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE.fd") {
+		t.Errorf("half a firmware: %v", half)
+	}
+}
