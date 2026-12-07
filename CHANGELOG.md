@@ -25,6 +25,11 @@ last number rises for improvements to what it already does, like v0.3.3.
   checksums only from the project's own site.
 - **Working through them.** The weekly catalog job now tries to make two of
   the check-only images downloadable each week, before adding new ones.
+- **The page no longer scrolls behind a menu or panel.** Reaching the end of
+  the details panel, a dialog's list, the folder chooser or the downloads
+  list used to carry on scrolling the page underneath. Each keeps its scroll
+  to itself now, and the page stays put while a dialog is open. Checked from
+  the page's styles; the wheel itself was not tried.
 - **Not built:** starting the test on a NAS and showing its screen in your
   browser. That is a bigger piece of work, planned for a later release.
 
