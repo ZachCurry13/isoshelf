@@ -108,15 +108,13 @@ in this order, and writes down in "Ruled out" what stopped it for any it
 can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
-1. Tails (`tails-amd64`)
-2. TrueNAS (`truenas-scale`)
-3. NixOS (`nixos-graphical`)
-4. Kali (`kali-live-amd64`)
-5. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-6. Clonezilla (`clonezilla-alternative`)
-7. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-8. PikaOS (`pikaos-kde`, `pikaos-other`)
-9. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+1. NixOS (`nixos-graphical`)
+2. Kali (`kali-live-amd64`)
+3. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
+4. Clonezilla (`clonezilla-alternative`)
+5. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+6. PikaOS (`pikaos-kde`, `pikaos-other`)
+7. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
 ## Torrents (not in the built-in catalog yet)
 
@@ -138,44 +136,36 @@ checked on the project's own site before it goes in. The weekly catalog job
 works from the top, up to three a week, takes each name off when it's added,
 and moves ruled-out ones to "Ruled out" with the reason.
 
-1. Garuda Linux - decided 2026-12-03: the build that the project's own `latest.iso`
-   link points to counts as the release, never a newer folder on the build
-   server (those can be test builds). Version and file from where that link
-   points, checksum from the `.sha256` beside it on `iso.builds.garudalinux.org`.
-   If the catalog can't follow that link, leave it out and say so.
-2. antiX
-3. MiniOS
-4. TUXEDO OS
-5. Puppy Linux
-6. AerynOS
-7. PCLinuxOS
-8. SparkyLinux
-9. ZimaOS
-10. Devuan
-11. Mageia
-12. Linux Lite
-13. Solus
-14. pearOS
-15. ChromeOS Flex (Google's own installer; probably link only)
-16. Exton
-17. CentOS Stream
-18. HackerOS
-19. Linuxfx
-20. KDE Linux
-21. Linux Mint MATE
-22. openSUSE Leap
-23. Manjaro KDE and GNOME
-24. Bazzite's KDE, desktop and NVIDIA variants
-25. Aurora
-26. Bluefin
-27. OPNsense
-28. Talos Linux
-29. Proxmox Datacenter Manager
-30. LibreELEC
-31. DietPi
-32. Umbrel
-33. Memtest86+
-34. ShredOS
+1. Puppy Linux
+2. AerynOS
+3. PCLinuxOS
+4. SparkyLinux
+5. ZimaOS
+6. Devuan
+7. Mageia
+8. Linux Lite
+9. Solus
+10. pearOS
+11. ChromeOS Flex (Google's own installer; probably link only)
+12. Exton
+13. CentOS Stream
+14. HackerOS
+15. Linuxfx
+16. KDE Linux
+17. Linux Mint MATE
+18. openSUSE Leap
+19. Manjaro KDE and GNOME
+20. Bazzite's KDE, desktop and NVIDIA variants
+21. Aurora
+22. Bluefin
+23. OPNsense
+24. Talos Linux
+25. Proxmox Datacenter Manager
+26. LibreELEC
+27. DietPi
+28. Umbrel
+29. Memtest86+
+30. ShredOS
 
 ### Manual entries to look at again
 
@@ -188,19 +178,18 @@ project publishes a checksum there; otherwise it stays manual and the reason
 goes in "Manual entries" above. One of these a week, before the wish list,
 most likely first:
 
-1. EndeavourOS
-2. Zorin OS Core
-3. EasyOS (the release folders are named by codename; a listing that says
+1. Zorin OS Core
+2. EasyOS (the release folders are named by codename; a listing that says
    which is newest would do)
-4. Q4OS install CD (32-bit)
-5. HexOS installer
-6. NiceHash OS
-7. FydeOS for PC
-8. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
+3. Q4OS install CD (32-bit)
+4. HexOS installer
+5. NiceHash OS
+6. FydeOS for PC
+7. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
    would let a known hash say which version a file is)
-9. AtlasOS (archival ISO)
-10. Batocera (32-bit x86, archival)
-11. Tiny Core Linux, all three (http and MD5 only when last checked)
+8. AtlasOS (archival ISO)
+9. Batocera (32-bit x86, archival)
+10. Tiny Core Linux, all three (http and MD5 only when last checked)
 
 Not these: Windows 10, 11 and 11 Insider Preview stay links - isoshelf never
 automates a vendor's download flow - and Pop!_OS 22.04 Raspberry Pi is
@@ -209,6 +198,18 @@ discontinued.
 ### Ruled out
 
 - **KDE neon**: added as update-check only, see below.
+- **Garuda Linux** (2026-12-07): the project's `latest.iso` and
+  `latest.iso.sha256` are redirects to a dated folder, and the folder listings
+  also hold newer builds that may be tests. A catalog entry has to use final
+  addresses (the recorded tests can't replay a redirect), so it can't follow
+  the link. It would take a change in isoshelf.
+- **Tails** as a download (2026-12-07): the checksum is on tails.net, but only
+  inside `latest.json`, which isoshelf can't read. It would take a change in
+  isoshelf.
+- **TrueNAS** as a download (2026-12-07): `download.truenas.com` has a
+  `.sha256` beside each ISO, but the folder carries a codename
+  (`TrueNAS-SCALE-Goldeye`) the catalog can't work out from the version, and
+  writing one in would hide the next release.
 
 ### Added 2026-10-05, check-only for now
 
@@ -232,7 +233,7 @@ discontinued.
 - **elementary OS**: link only. The download addresses on elementary.io carry
   a time-limited token in the path, and no checksum file was found at a stable
   address, so there is nothing safe to download or version-check.
-- **antiX**, looked at and still on the wish list: the project's download page
+- **antiX** (added 2026-12-07, below), looked at and left on the wish list then: the project's download page
   lists only third-party mirrors (and SourceForge), no address of its own, so
   for now it can only be a link.
 - **Clonezilla** (`clonezilla-stable`): `free.nchc.org.tw` stopped answering
@@ -400,3 +401,15 @@ runs is a server, because that's how people look for it.
   `files.kde.org/neon/images/desk/user/`, each with a `.sha256sum`, but that
   host redirects every file to a mirror, so no checksum can be read from the
   project's own site. The folder listing gives the version.
+
+## Added 2026-12-07
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Nobara (Desktop) | listing of `nobaraproject.org/download.html` | `{file}.sha256sum` | Replaced Official, GNOME and KDE (December 2026), which are now link-only and unlisted so existing files stay recognized. |
+| antiX (full, 64-bit) | listing of `antixlinux.com/download/` | the SHA-256 lines on that same page | The image comes from `ftp.gwdg.de`, one of the mirrors the page lists. If the page's layout changes, the weekly check will fail for it. |
+| MiniOS (Standard) | github `minios-linux/minios-live` | asset digest | The file name carries the Debian codename it is built on. |
+| TUXEDO OS | listing of `os.tuxedocomputers.com` | `checksums/{file}.sha256` | Versions are build dates. `TUXEDO-OS_current.iso` stays unrecognized on purpose. |
+
+- **EndeavourOS**, looked at again 2026-12-07: images, checksums and
+  signatures are still only on mirrors, so it stays link-only.

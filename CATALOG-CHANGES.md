@@ -9,6 +9,25 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-12-07
+
+### Added
+- **antiX** (full, 64-bit), **MiniOS** (Standard) and **TUXEDO OS**
+  (revision 2026120701), all downloadable. antiX is checked against the
+  SHA-256 printed on its own download page, TUXEDO OS against the checksum
+  file on its own server, MiniOS against the digest GitHub publishes for its
+  release.
+- **Nobara (Desktop)**, Nobara's new single image.
+
+### Changed
+- **Nobara (Official), (GNOME) and (KDE)**: Nobara's download page no longer
+  offers them; one Desktop image replaces all three, and the desktop is chosen
+  in the installer. A copy you already have is still recognized, with a note
+  saying so, but there is nothing to download for it and it is no longer
+  listed under Add images.
+- Routine refresh of the recorded answers (Alpine 3.25, Parrot 7.5, Omarchy
+  4.6, Bazzite, openSUSE Tumbleweed and Raspberry Pi OS builds among them).
+
 ## 2026-11-30
 
 ### Added

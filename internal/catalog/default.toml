@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026113001 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120701 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -1902,12 +1902,13 @@ file = 'omarchy-{version}-x86\.iso'
 manifest = "omarchy-{version}-x86.iso.sha256"
 
 [[entry]]
-id = "nobara-official"
-name = "Nobara (Official, KDE)"
+# One image since December 2026 for what were Official, GNOME and KDE.
+id = "nobara-desktop"
+name = "Nobara (Desktop)"
 arch = "x86_64"
-match = 'Nobara-\d+-Official-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
-samples = ["Nobara-44-Official-2026-09-02.iso"]
-size = 7629307904
+match = 'Nobara-\d+-Desktop-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Nobara-44-Desktop-2026-12-04.iso"]
+size = 8310761472
 page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
@@ -1919,12 +1920,95 @@ popular = true
 # comes from the download page, which names each one.
 type = "listing"
 url = "https://nobaraproject.org/download.html"
-regex = 'Nobara-\d+-Official-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+regex = 'Nobara-\d+-Desktop-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
 
 [entry.artifact]
 base = "https://nobara-images.nobaraproject.org/"
-file = 'Nobara-\d+-Official-{version}\.iso'
+file = 'Nobara-\d+-Desktop-{version}\.iso'
 manifest = "{file}.sha256sum"
+
+[[entry]]
+id = "antix-full-x64"
+name = "antiX (full, 64-bit)"
+arch = "x86_64"
+match = 'antiX-(?P<version>\d+(?:\.\d+)?)_x64-full\.iso'
+samples = ["antiX-26.1_x64-full.iso"]
+size = 2452619264
+page = "https://antixlinux.com/download/"
+category = "desktop"
+family = "antix"
+icon = "disc"
+site = "https://antixlinux.com/"
+
+[entry.source]
+type = "listing"
+url = "https://antixlinux.com/download/"
+regex = 'antiX-(?P<version>\d+(?:\.\d+)?)_x64-full\.iso'
+
+[entry.artifact]
+# The checksums are printed on antiX's own download page; the image comes from
+# one of the mirrors that page lists.
+base = "https://ftp.gwdg.de/pub/linux/mx/iso/ANTIX/Final/antiX-{version}/"
+file = 'antiX-{version}_x64-full\.iso'
+manifest = "https://antixlinux.com/download/"
+
+[[entry]]
+id = "minios-standard"
+name = "MiniOS (Standard)"
+arch = "x86_64"
+match = 'minios-[a-z]+-xfce-standard-amd64-(?P<version>\d+\.\d+\.\d+)\.iso'
+samples = ["minios-trixie-xfce-standard-amd64-6.0.2.iso"]
+size = 854011904
+page = "https://github.com/minios-linux/minios-live/releases"
+category = "desktop"
+family = "minios"
+icon = "disc"
+site = "https://minios.dev/"
+
+[entry.source]
+type = "github"
+repo = "minios-linux/minios-live"
+tag = 'v(?P<version>\d+\.\d+\.\d+)'
+asset = 'minios-[a-z]+-xfce-standard-amd64-\d+\.\d+\.\d+\.iso'
+
+[[entry]]
+id = "tuxedo-os"
+name = "TUXEDO OS"
+arch = "x86_64"
+match = 'TUXEDO-OS-(?P<version>\d{12})\.iso'
+samples = ["TUXEDO-OS-202610191505.iso"]
+size = 5006731264
+page = "https://os.tuxedocomputers.com/"
+category = "desktop"
+family = "tuxedo-os"
+icon = "disc"
+site = "https://www.tuxedocomputers.com/os"
+
+[entry.source]
+type = "listing"
+url = "https://os.tuxedocomputers.com/"
+regex = 'TUXEDO-OS-(?P<version>\d{12})\.iso'
+
+[entry.artifact]
+base = "https://os.tuxedocomputers.com/"
+file = 'TUXEDO-OS-{version}\.iso'
+manifest = "checksums/{file}.sha256"
+
+[[entry]]
+id = "nobara-official"
+name = "Nobara (Official, KDE)"
+arch = "x86_64"
+match = 'Nobara-\d+-Official-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Nobara-44-Official-2026-09-02.iso"]
+page = "https://nobaraproject.org/download.html"
+category = "gaming"
+family = "nobara"
+site = "https://nobaraproject.org/"
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
+
+[entry.source]
+type = "manual"
 
 [[entry]]
 id = "nobara-gnome"
@@ -1932,21 +2016,15 @@ name = "Nobara (GNOME)"
 arch = "x86_64"
 match = 'Nobara-\d+-GNOME-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
 samples = ["Nobara-44-GNOME-2026-09-02.iso"]
-size = 7004375040
 page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
 site = "https://nobaraproject.org/"
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
 
 [entry.source]
-type = "listing"
-url = "https://nobaraproject.org/download.html"
-regex = 'Nobara-\d+-GNOME-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
-
-[entry.artifact]
-base = "https://nobara-images.nobaraproject.org/"
-file = 'Nobara-\d+-GNOME-{version}\.iso'
-manifest = "{file}.sha256sum"
+type = "manual"
 
 [[entry]]
 id = "nobara-kde"
@@ -1954,21 +2032,15 @@ name = "Nobara (KDE)"
 arch = "x86_64"
 match = 'Nobara-\d+-KDE-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
 samples = ["Nobara-44-KDE-2026-10-13.iso"]
-size = 7594487808
 page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
 site = "https://nobaraproject.org/"
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
 
 [entry.source]
-type = "listing"
-url = "https://nobaraproject.org/download.html"
-regex = 'Nobara-\d+-KDE-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
-
-[entry.artifact]
-base = "https://nobara-images.nobaraproject.org/"
-file = 'Nobara-\d+-KDE-{version}\.iso'
-manifest = "{file}.sha256sum"
+type = "manual"
 
 [[entry]]
 id = "nobara-steam-handheld"
