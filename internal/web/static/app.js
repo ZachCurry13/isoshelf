@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
   $("dock-stop").addEventListener("click", stopDownloads);
   $("dock-clear").addEventListener("click", clearFinished);
   document.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape" || document.querySelector("dialog[open]")) return;
+    if (e.key !== "Escape" || document.querySelector("dialog:modal")) return;
     // A menu sits on top of everything else, so it goes first - otherwise
     // Escape closed the panel underneath and left the menu hanging over it.
     if (document.querySelector("details.menu[open]")) {

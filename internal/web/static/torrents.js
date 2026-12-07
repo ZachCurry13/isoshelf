@@ -37,6 +37,13 @@ async function saveTorrent(box, fields) {
     flashNotice(body.address ? "qBittorrent saved." : "qBittorrent is off.");
     render();
   } catch (err) {
+    // The one field isoshelf can name as wrong is marked, and cleared as
+    // soon as it is typed in again.
+    if (/address/i.test(err.message)) {
+      fields.address.setAttribute("aria-invalid", "true");
+      fields.address.oninput = () => fields.address.removeAttribute("aria-invalid");
+      fields.address.focus();
+    }
     showNotice(err.message, true);
   }
 }

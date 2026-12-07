@@ -56,6 +56,7 @@
 <script src="/static/older.js" defer></script>
 <script src="/static/bootable.js" defer></script>
 <script src="/static/rfb.js" defer></script>
+<script src="/static/screenwindow.js" defer></script>
 <script src="/static/testboot.js" defer></script>
 <script src="/static/duplicates.js" defer></script>
 <script src="/static/folders.js" defer></script>
@@ -371,10 +372,11 @@
   <div class="drop-sign">Drop to add to this folder</div>
 </div>
 
-<!-- The screen of a Test boot that runs on a server (testboot.js, rfb.js). -->
-<dialog id="screen" class="ask screen" aria-labelledby="screen-title">
+<!-- The screen of a Test boot that runs on a server: a window that floats over
+     the page without blocking it (testboot.js, screenwindow.js, rfb.js). -->
+<dialog id="screen" class="screen" aria-labelledby="screen-title">
   <div class="ask-form">
-    <div class="ask-head"><h1 id="screen-title">Test boot</h1><button type="button" id="screen-hide" class="btn small icon dialog-close" aria-label="Hide the screen" data-tooltip="Hide, the test keeps running" data-tooltip-end><svg class="octicon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="/static/octicons.svg#x-16"/></svg></button></div>
+    <div class="ask-head" id="screen-bar"><h1 id="screen-title">Test boot</h1><button type="button" class="btn small" id="screen-min">Minimize</button><button type="button" id="screen-hide" class="btn small icon dialog-close" aria-label="Hide the screen" data-tooltip="Hide, the test keeps running" data-tooltip-end><svg class="octicon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="/static/octicons.svg#x-16"/></svg></button></div>
     <p id="screen-status" role="status"></p>
     <div class="screen-wrap"><canvas id="screen-canvas" tabindex="0" aria-label="The test computer's screen. Click it to type and use the mouse in it."></canvas></div>
     <div class="ask-buttons">

@@ -43,3 +43,5 @@
 .guide .bar-62 { width: 62%; }
 .guide .bar-35 { width: 35%; }
 .guide-pad { padding: var(--sp-16); display: grid; gap: var(--sp-16); }
+/* The test screen floats in the app; here it sits in the page. */
+.demo .screen { position: static; height: 360px; width: 100%; }

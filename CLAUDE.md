@@ -22,7 +22,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
   (the downloads bar), `notices.js`, `actions.js`, `catalog.js` (Add images),
   `identify.js` (What is this?), `missing.js` (getting a missing image back),
   `origin.js` (where a file came from, and Check it), `fromserver.js`
-  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list), `rfb.js` (the screen viewer for a test on a server), `testboot.js` (Test boot: trying an image in QEMU),
+  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list), `rfb.js` (the screen viewer for a test on a server), `screenwindow.js` (the floating test window: move, resize, minimize), `testboot.js` (Test boot: trying an image in QEMU),
   `duplicates.js` (copies of one image),
   `folders.js`, `drivelist.js` (saving a folder's list, and filling a folder from one), `sets.js` (named sets of images), `thisfolder.js` (the This folder group in Settings),
   `archive.js`, `settings.js` (the panel), `settinglist.js`, `updatesettings.js` (what each

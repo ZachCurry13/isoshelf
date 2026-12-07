@@ -17,8 +17,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   change onto the folder's records rather than saving over them. Keeps a
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
-- **Catalog:** 98 entries (68 downloadable, 12 update-check only, 18 link only),
-  revision `2026113001`. Checked live every Monday by
+- **Catalog:** 99 entries (66 downloadable, 12 update-check only, 21 link only),
+  revision `2026120702`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in
   `docs/catalog-sources.md` and opens one pull request is a scheduled task
@@ -319,6 +319,7 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
+- **v0.21.0:** the test screen floats (move, resize, minimize); Nobara Desktop.
 - **v0.20.2:** Test boot has a tablet (the mouse works), touch and a phone
   keyboard, and keeps what a test writes in `test-boot` in the config folder.
 - **v0.20.0 (on branch `test-boot-in-browser`):** Test boot on a server: QEMU

@@ -124,3 +124,7 @@ input[type="search"], input[type="text"], input[type="password"], input[type="ur
 /* A setting with an on/off switch: what it controls on the left, the switch on the right. */
 .switch-row { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-12); }
 .switch-label { min-width: 0; overflow-wrap: anywhere; }
+
+/* A field isoshelf can say is wrong (Primer: never by color alone; the notice
+   says what is wrong). */
+input[aria-invalid="true"] { border-color: var(--danger-fg); }

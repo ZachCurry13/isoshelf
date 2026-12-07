@@ -11,6 +11,11 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Changed: Nobara
+Nobara now publishes one **Desktop** image, which is added. The Official (KDE),
+GNOME and KDE editions are no longer on its download page, so they are links
+only now, with a note saying so; files you already have are still recognized.
+
 ### Added: official torrents
 Ubuntu Desktop, Ubuntu Server, Kubuntu, Xubuntu, Debian netinst and Debian live
 (GNOME and KDE) now name the torrent their project publishes, so isoshelf can

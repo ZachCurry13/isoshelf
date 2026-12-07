@@ -185,7 +185,9 @@ form and the Sets dialogs were built without being checked. Fixed to C5, C13,
 C15, C17 and P8: a close button on the screen dialog, short unpunctuated
 button labels, short field labels above each box with the primary button last,
 and a labeled name box. The screen dialog and the form are in the style guide.
-Still open: no `aria-invalid` on the qBittorrent fields (C17; errors show as a
-notice), and the Test boot confirm's title is a file name, longer than C15's
-five words.
+Then closed: the qBittorrent address is marked `aria-invalid` when it is what
+was refused, and the Test boot confirm is titled "Start test boot" with the
+file named in its text. The test screen became a floating, non-blocking window
+(move, resize, minimize); Primer has no component for that, so it follows
+Dialog's header and button rules.
 
