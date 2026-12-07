@@ -28,8 +28,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   limit dies at once, so the next hour is the retry (2026-11-16's single run
   failed that way). It last did the work on 2026-11-03.
 - **Catalog growth (2026-12-07):** batch one of up to 100 more images, 20 of
-  them, is on branch `catalog-batch-1` with a pull request, not merged until
-  the maintainer says so. Left out and why: `docs/catalog-sources.md`.
+  them, is in (merged on the maintainer's OK). What was left out and why:
+  `docs/catalog-sources.md`.
 - **GitHub:** public; open issues #6 and #7 are the
   roadmap (#1, isoshelf update, #2, older versions with a hold, #3, make bootable, #5, OpenPGP signatures, #10, the phone layout, #54, the simpler shelf, #55, missing
   images, #56, dismissing an update, #57, duplicates, #58, where to find
