@@ -15,7 +15,7 @@
 }
 .ask::backdrop { background: var(--backdrop); }
 .ask-form { display: flex; flex-direction: column; max-height: inherit; padding: var(--sp-20); }
-.ask-body { overflow-y: auto; min-height: 0; }
+.ask-body { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
 .ask-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-8); margin-bottom: var(--sp-8); }
 .ask h1 { margin: 0; font-size: var(--text-large); font-weight: 600; }
 .ask p { margin: 0 0 var(--sp-16); color: var(--muted); overflow-wrap: anywhere; }
@@ -28,7 +28,7 @@
 
 /* The checklist, shared by "update all" and "review older versions". */
 .pick { width: min(620px, calc(100vw - 32px)); }
-.pick-body { overflow-y: auto; padding: var(--sp-4) var(--sp-20) var(--sp-12); }
+.pick-body { overflow-y: auto; overscroll-behavior: contain; padding: var(--sp-4) var(--sp-20) var(--sp-12); }
 .pick-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-4); }
 .pick-item {
   display: flex; align-items: center; gap: var(--sp-8);
@@ -67,3 +67,10 @@
   .ask-form, .picker-form { height: 100%; max-height: none; }
   .ask-body { flex: 1 1 auto; }
 }
+
+/* Behind an open dialog the page stays put: without this the wheel scrolls the
+   page under the dialog once the dialog's own list reaches its end, or when
+   there is nothing in it to scroll. The gutter keeps the page from shifting
+   sideways when its scrollbar goes. */
+html { scrollbar-gutter: stable; }
+html:has(dialog[open]) { overflow: hidden; }

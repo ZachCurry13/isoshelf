@@ -6,6 +6,33 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.18.0] - 2026-12-07
+
+### Test boot is easy to find, and no more silent gaps where Update should be
+- **A Test boot button on every image's row**, not only at the bottom of its
+  details. Before this it was easy to miss.
+- **It is never just missing.** On an isoshelf that is open to a network (a NAS
+  or server) the button used to be hidden with no word. It is shown now, and
+  pressing it says why it can't run there (the test window would open on the
+  server, where nobody is watching) and what to do instead: save the image on
+  your own computer and start it in QEMU or VirtualBox. Without QEMU installed
+  it says so and where to get it.
+- **No more gap where Update should be.** An image isoshelf can see but won't
+  download now has a *Download page* button on its row, says why in its
+  details (the project publishes no checksum on its own site to check a
+  download against, or its download has to be done by hand), and a *Can't be
+  downloaded here* filter lists them all. isoshelf's rule is unchanged:
+  checksums only from the project's own site.
+- **Working through them.** The weekly catalog job now tries to make two of
+  the check-only images downloadable each week, before adding new ones.
+- **The page no longer scrolls behind a menu or panel.** Reaching the end of
+  the details panel, a dialog's list, the folder chooser or the downloads
+  list used to carry on scrolling the page underneath. Each keeps its scroll
+  to itself now, and the page stays put while a dialog is open. Checked from
+  the page's styles; the wheel itself was not tried.
+- **Not built:** starting the test on a NAS and showing its screen in your
+  browser. That is a bigger piece of work, planned for a later release.
+
 ## [v0.17.0] - 2026-12-07
 
 ### Sets, and zip files

@@ -78,6 +78,12 @@ function renderRow(item) {
       title: `Download ${item.latest || "the newest version"} and put it in this folder`,
       onclick: () => updateItem(item),
     }, "Update"), true));
+  } else if (cantDownload(item) && item.page && item.status === "update available" && !isDismissed(item)) {
+    // No Update button: say where to get it instead of leaving a gap.
+    actions.push(el("a", {
+      class: "btn small", href: item.page, target: "_blank", rel: "noopener noreferrer", "data-rowfocus": "action",
+      "aria-label": `Open ${item.name}'s download page`,
+    }, "Download page"));
   } else if (item.fixable) {
     actions.push(bootableButton(item, true));
   } else if (item.status === "missing" && item.entry) {
@@ -100,6 +106,7 @@ function renderRow(item) {
       "data-tooltip": "Save on this computer", "aria-label": `Download ${item.path}`,
     }, icon("download-16")));
   }
+  actions.push(testBootButton(item, true));
   actions.push(el("button", {
     type: "button", class: "btn small", "data-rowfocus": "details", "aria-label": `Everything about ${item.name}`,
     title: "Links, settings and everything else about this image",

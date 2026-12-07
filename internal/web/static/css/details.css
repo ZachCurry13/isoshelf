@@ -15,7 +15,7 @@
 .details-title { display: flex; gap: var(--sp-8); align-items: flex-start; flex: 1; min-width: 0; }
 .details-head h2 { margin: 0; font-size: var(--text-large); overflow-wrap: break-word; }
 .details-head .muted { font-size: var(--text-small); }
-.details-body { padding: var(--sp-8) var(--sp-16) var(--sp-20); overflow-y: auto; }
+.details-body { padding: var(--sp-8) var(--sp-16) var(--sp-20); overflow-y: auto; overscroll-behavior: contain; }
 .detail-row { padding: var(--sp-12) 0; border-bottom: 1px solid var(--border); }
 .detail-label {
   font-size: var(--text-small); font-weight: 600;

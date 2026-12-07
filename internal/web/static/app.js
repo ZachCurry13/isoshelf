@@ -47,7 +47,7 @@ let lastScan;
 const view = {
   sort: "attention",
   desc: false,
-  show: { updates: false, favorites: false, older: false, caution: false },
+  show: { updates: false, manual: false, favorites: false, older: false, caution: false },
   kinds: [],
   arches: [],
   status: "",

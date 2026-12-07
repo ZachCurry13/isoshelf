@@ -20,7 +20,7 @@
 .picker-path { display: flex; gap: var(--sp-8); padding: var(--sp-8) var(--sp-20) var(--sp-12); }
 .picker-path input { flex: 1; font-family: var(--mono); font-size: var(--text-small); }
 .picker-body { display: flex; min-height: 300px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); overflow: hidden; }
-.picker-roots { width: 220px; flex: none; border-right: 1px solid var(--border); padding: var(--sp-8); overflow-y: auto; background: var(--surface-2); }
+.picker-roots { width: 220px; flex: none; border-right: 1px solid var(--border); padding: var(--sp-8); overflow-y: auto; overscroll-behavior: contain; background: var(--surface-2); }
 .picker-roots h3 { font-size: var(--text-small); color: var(--muted); margin: var(--sp-12) var(--sp-8) var(--sp-4); }
 .picker-roots button, .picker-list button {
   font: inherit; display: block; width: 100%; text-align: left;
@@ -47,7 +47,7 @@
   .remembered-row .remembered-forget { opacity: 1; }
 }
 
-.picker-list { flex: 1; overflow-y: auto; padding: var(--sp-8); }
+.picker-list { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: var(--sp-8); }
 .picker-list ul { list-style: none; margin: 0; padding: 0; }
 .picker-list button::before { content: "📁"; margin-right: var(--sp-8); }
 .picker-error { color: var(--bad-fg); padding: var(--sp-8); }

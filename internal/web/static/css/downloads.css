@@ -27,7 +27,7 @@ html:has(> body.has-dock) { scroll-padding-bottom: calc(var(--dock-height, var(-
 .dock-run .bar { flex: 1 1 80px; min-width: 60px; }
 #dock-waiting { flex: none; font-size: var(--text-small); }
 .dock-panel {
-  max-height: min(55vh, 520px); overflow-y: auto;
+  max-height: min(55vh, 520px); overflow-y: auto; overscroll-behavior: contain;
   border-bottom: 1px solid var(--border);
   background: var(--surface-2);
 }
