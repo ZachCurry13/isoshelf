@@ -4,6 +4,7 @@ import (
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
+	"encoding/json"
 	"io"
 	"net/http"
 	"net/http/httptest"
@@ -58,7 +59,10 @@ func (q *qb) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		q.added, q.tags = r.Form.Get("urls"), r.Form.Get("tags")
 		w.Write([]byte("Ok."))
 	case "/api/v2/torrents/info":
-		w.Write([]byte(`[{"hash":"` + strings.Repeat("c", 40) + `","name":"example-2.iso","progress":1,"state":"stalledUP","content_path":"` + q.file + `","size":10,"tags":"` + q.tags + `"}]`))
+		json.NewEncoder(w).Encode([]map[string]any{{
+			"hash": strings.Repeat("c", 40), "name": "example-2.iso", "progress": 1, "state": "stalledUP",
+			"content_path": q.file, "size": 10, "tags": q.tags,
+		}})
 	case "/api/v2/torrents/addTags":
 		q.tags += "," + r.Form.Get("tags")
 		w.Write([]byte("Ok."))
