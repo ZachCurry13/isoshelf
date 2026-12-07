@@ -318,3 +318,10 @@ Earlier releases, v0.9.2 back to the start, are written up in
   Split by job (v0.15.3): 11 of the 14 largest files. Left as they are: state.go,
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
+
+- **v0.16.0 (on branch `test-boot-and-more`):** Test boot (QEMU, local only),
+  the unlikely-to-boot note, Save record, and `isoshelf recheck`. Not built,
+  and waiting on a decision: a download time window, a webhook notice,
+  automatic fix-up, Sets and `.zip`/`.7z`, the default-logins field, and the
+  catalog's signing keys. "Keep the newest two versions" already exists as
+  Review and clear on older versions.

@@ -53,6 +53,7 @@ function renderDetails() {
     el("div", { class: "muted" }, statusHelp(item.status)),
     item.note ? el("div", { class: "note" }, item.note) : null,
     cautionOf(item) ? el("div", { class: "note" }, icon("alert-16"), ` ${cautionOf(item)}`) : null,
+    item.boot_check ? el("div", { class: "note" }, icon("alert-16"), ` ${item.boot_check}`) : null,
   ]));
 
   if (item.path) {
@@ -114,6 +115,7 @@ function renderDetails() {
     }, "What is this?"));
   }
   buttons.push(bootableButton(item, false));
+  buttons.push(testBootButton(item));
   if (item.path && item.assigned) {
     buttons.push(el("button", {
       type: "button", class: "btn", disabled: scanning(),

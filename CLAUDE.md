@@ -7,6 +7,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
 - `internal/catalog`: catalog format and `default.toml`, the list of known images
 - `internal/{source,resolve,verify,fetch,update}`: latest version → exact file and checksum → download → place
 - `internal/{scan,sniff,state,inventory,check,identify}`: read a folder, keep its records, work out statuses
+- `internal/testboot`: starts an image in QEMU for Test boot; changes nothing
 - `internal/upload`: places a file dragged onto the page or picked from the user's own computer
 - `internal/{catupdate,usercat}`: the catalog refreshing itself from this repository; images the user named themselves
 - `internal/{settings,appdir,drives,space,lastcheck,version}`: this computer's choices; where isoshelf keeps its own files; drive names; room left; the last answer from each project; comparing versions
@@ -19,7 +20,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
   (the downloads bar), `notices.js`, `actions.js`, `catalog.js` (Add images),
   `identify.js` (What is this?), `missing.js` (getting a missing image back),
   `origin.js` (where a file came from, and Check it), `fromserver.js`
-  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list),
+  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list), `testboot.js` (Test boot: trying an image in QEMU),
   `duplicates.js` (copies of one image),
   `folders.js`, `drivelist.js` (saving a folder's list, and filling a folder from one), `thisfolder.js` (the This folder group in Settings),
   `archive.js`, `settings.js` (the panel), `settinglist.js`, `updatesettings.js` (what each

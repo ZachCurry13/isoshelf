@@ -6,6 +6,33 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.16.0] - 2026-12-06
+
+### Test boot, and checks that only read
+- **Test boot.** A button in an image's details starts it in QEMU, a free
+  program that pretends to be a computer, so you can see it come up before it
+  goes on a USB stick. The window opens on the computer isoshelf runs on. The
+  image is attached read-only (a disk image as a throwaway copy), the test has
+  2 GB of memory and no network, and closing the window throws everything
+  away. It works for `.iso`, `.img` and `.raw` files, optionally the way a
+  newer computer starts (UEFI) when QEMU's firmware is found. isoshelf never
+  installs QEMU. The button isn't offered when isoshelf is open to a network,
+  because the window would open on a screen nobody is looking at.
+- **Unlikely to boot.** A file that is empty, or an `.iso` that doesn't start
+  like a CD image (a download that stopped early, or an error page saved under
+  the image's name), now says so in its details.
+- **Save record.** Settings, This folder, saves a spreadsheet of every image:
+  version, size, checksum, where it came from and what proved it.
+- **`isoshelf recheck FOLDER`.** Reads every image isoshelf has a hash for and
+  names any whose content differs while its size and date are the same, the
+  mark of a failing stick or a bad copy. It only reads; a file changed on
+  purpose is skipped.
+- **Not tried:** Test boot was run on Linux only. On Windows QEMU is looked
+  for in Program Files and uses its own accelerator with a slower fallback; that
+  path has not been run. Whether an image really boots is for you to see in
+  the window; isoshelf only starts it. After updating, try Test boot on an
+  image you know boots.
+
 ## [v0.15.3] - 2026-12-03
 
 ### Upkeep: smaller source files

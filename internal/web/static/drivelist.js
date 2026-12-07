@@ -9,7 +9,8 @@
 const DRIVE_LIST_SETTING = {
   name: "Drive list",
   hint: "This folder's list of images is kept on this computer too, so if the drive is lost, isoshelf can fetch them all again. " +
-    "Save the list to keep a copy somewhere else as well, or fill this folder from another folder's list: a new drive, or a bigger one.",
+    "Save the list to keep a copy somewhere else as well, or fill this folder from another folder's list: a new drive, or a bigger one. " +
+    "Save record is a spreadsheet of what is here and what proved each image, to keep or to show.",
   words: "drive list backup rebuild restore lost wiped reformatted new bigger drive move copy export import fill",
   available: () => state && state.target,
   control: () => driveListControl(),
@@ -23,6 +24,7 @@ function driveListControl() {
   const file = el("input", { type: "file", accept: ".toml,text/plain", hidden: true, onchange: () => fillFromFile(file) });
   return el("div", { class: "setting-controls" },
     el("a", { class: "btn small", href: "/api/list", download: "" }, "Save list"),
+    el("a", { class: "btn small", href: "/api/record.csv", download: "" }, "Save record"),
     el("div", { class: "version-set" }, from,
       el("button", {
         type: "button", class: "btn small", disabled: cantSwitch(),

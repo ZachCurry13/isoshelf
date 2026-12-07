@@ -98,6 +98,18 @@ And the rest:
   (`.img.xz`, `.iso.gz`) is unpacked beside it. isoshelf checks the file's
   content agrees first, keeps the original until the result is complete, and
   then archives or keeps it, as you choose.
+- **Test boot.** Try an image before it goes on a USB stick: a button starts
+  it in QEMU, a free program that pretends to be a computer, in a window on
+  the computer isoshelf runs on. The file is never written to, the test has
+  no network, and whatever happens in it is thrown away when the window
+  closes. isoshelf doesn't install QEMU; it says where to get it if it's
+  missing, and the button isn't offered when isoshelf is open to a network.
+- **Checks that only read.** A file that looks unlikely to boot (empty, or an
+  `.iso` that doesn't start like a CD image) says so in its details. *Save
+  record* in Settings, This folder, writes a spreadsheet of every image with
+  its checksum and where it came from, and `isoshelf recheck FOLDER` reads
+  every hashed image again and names any whose content changed while its size
+  and date didn't.
 - **Missing images come back in one click.** *Restore* if the file is still
   in the archive, *Download again* if isoshelf can fetch it, or its download
   page if not. Removed one on purpose? *Stop expecting it*.

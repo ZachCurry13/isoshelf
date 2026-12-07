@@ -24,8 +24,11 @@ type stateJSON struct {
 	// a container, anything somebody opens from another machine. The page
 	// uses it to name the browser tab, because somebody running one on their
 	// desktop and one on their NAS has two tabs called the same thing.
-	Server bool   `json:"server"`
-	Target string `json:"target"`
+	Server bool `json:"server"`
+	// TestBoot says whether an image can be tried in QEMU from here, and
+	// which one is running.
+	TestBoot testBootJSON `json:"test_boot"`
+	Target   string       `json:"target"`
 	// Pinned lists the folder's pinned files, by path.
 	Pinned    []string               `json:"pinned"`
 	Profile   string                 `json:"profile"`
@@ -157,6 +160,7 @@ func (s *Server) stateLocked(recent []rememberedJSON, room space.Usage) stateJSO
 		System:          s.systemLocked(),
 		Portable:        s.cfg.Dirs.Portable,
 		Server:          s.cfg.AnyHost,
+		TestBoot:        s.testBootLocked(),
 		Target:          s.target,
 		Error:           s.lastErr,
 		Warnings:        nonNil(s.warningsLocked()),

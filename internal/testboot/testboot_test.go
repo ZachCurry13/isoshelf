@@ -1,0 +1,92 @@
+package testboot
+
+import (
+	"errors"
+	"os"
+	"path/filepath"
+	"runtime"
+	"slices"
+	"strings"
+	"testing"
+	"time"
+)
+
+func TestArgsAttachACDReadOnlyAndADiskAsACopy(t *testing.T) {
+	dir := t.TempDir()
+	iso, _ := Args(filepath.Join(dir, "a.iso"), "")
+	if !slices.Contains(iso, "file="+filepath.Join(dir, "a.iso")+",media=cdrom,readonly=on") {
+		t.Errorf("a CD image isn't attached read-only: %v", iso)
+	}
+	img, _ := Args(filepath.Join(dir, "a.img"), "")
+	if !slices.Contains(img, "file="+filepath.Join(dir, "a.img")+",format=raw,snapshot=on") {
+		t.Errorf("a disk image isn't attached as a throwaway copy: %v", img)
+	}
+	if !slices.Contains(iso, "none") {
+		t.Errorf("the test computer has a network: %v", iso)
+	}
+}
+
+func TestACommaInTheNameDoesNotStartAnotherOption(t *testing.T) {
+	args, err := Args(filepath.Join(t.TempDir(), "a,b,readonly=off.iso"), "")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, a := range args {
+		if strings.HasPrefix(a, "file=") && !strings.Contains(a, "a,,b,,readonly=off.iso,media=cdrom") {
+			t.Errorf("commas aren't doubled: %s", a)
+		}
+	}
+}
+
+func TestArgsRefuseWhatCannotBeStarted(t *testing.T) {
+	abs := t.TempDir()
+	for name, want := range map[string]error{"a.iso.xz": ErrUnpack, "a.zip": ErrUnpack, "a.exe": ErrKind} {
+		if _, err := Args(filepath.Join(abs, name), ""); !errors.Is(err, want) {
+			t.Errorf("%s: got %v, want %v", name, err, want)
+		}
+	}
+	if _, err := Args("a.iso", ""); err == nil {
+		t.Error("a relative path was accepted")
+	}
+}
+
+func TestStartRunsTheProgramWithoutAShellAndStops(t *testing.T) {
+	if runtime.GOOS == "windows" {
+		t.Skip("uses a shell script as the stand-in for QEMU")
+	}
+	dir := t.TempDir()
+	fake := filepath.Join(dir, "qemu-system-x86_64")
+	log := filepath.Join(dir, "args")
+	os.WriteFile(fake, []byte("#!/bin/sh\nprintf '%s\\n' \"$@\" > "+log+"\nexec sleep 30\n"), 0o755)
+	t.Setenv("PATH", dir)
+	if got := Find(); got != fake {
+		t.Fatalf("Find() = %q, want %q", got, fake)
+	}
+	s, err := Start(fake, filepath.Join(dir, "x.iso"), false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !s.Running() {
+		t.Error("not running right after Start")
+	}
+	for i := 0; i < 50; i++ {
+		if b, _ := os.ReadFile(log); strings.Contains(string(b), "x.iso") {
+			break
+		}
+		time.Sleep(20 * time.Millisecond)
+	}
+	s.Stop()
+	if s.Running() {
+		t.Error("still running after Stop")
+	}
+	s.Stop() // a second Stop is harmless
+	if b, _ := os.ReadFile(log); !strings.Contains(string(b), "media=cdrom") {
+		t.Errorf("the program wasn't given the image: %q", b)
+	}
+}
+
+func TestStartWithoutQEMUSaysSo(t *testing.T) {
+	if _, err := Start("", "/x.iso", false); !errors.Is(err, ErrNoQEMU) {
+		t.Errorf("got %v", err)
+	}
+}
