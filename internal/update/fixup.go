@@ -35,8 +35,10 @@ type Fix struct {
 	To   string `json:"to"`
 	// Size is how big the result will be, or 0 when the file doesn't say.
 	Size int64 `json:"size,omitempty"`
-	// format is the compressor, for an extract.
+	// format is the compressor, for an extract; member the name of the one
+	// file to take out of a zip.
 	format sniff.Kind
+	member string
 }
 
 // ErrNoFix means the catalog names no fix-up for the file, or the file's
@@ -68,19 +70,26 @@ func PlanFix(target, rel string, e *catalog.Entry) (*Fix, error) {
 		}
 		fix.Kind, fix.To = "rename", dir+strings.TrimSuffix(name, path.Ext(name))+ext
 	case e.Fixup == "extract":
+		var inner string
 		switch info.Kind {
 		case sniff.XZ, sniff.Gzip:
-		case sniff.Zip, sniff.SevenZip:
+			inner = strings.TrimSuffix(name, path.Ext(name))
+			fix.Size = unpackedSize(full, info.Kind)
+		case sniff.Zip:
+			m, err := zipMember(full)
+			if err != nil {
+				return nil, fmt.Errorf("%w: %s is a zip archive and %v", ErrNoFix, name, err)
+			}
+			inner, fix.member, fix.Size = path.Base(strings.ReplaceAll(m.Name, `\`, "/")), m.Name, int64(m.UncompressedSize64)
+		case sniff.SevenZip:
 			return nil, fmt.Errorf("%w: %s is a %s archive, which isoshelf can't unpack yet. Unpack it with your own tools.", ErrNoFix, name, info.Kind)
 		default:
 			return nil, fmt.Errorf("%w: %s isn't compressed (it looks like %s), so there is nothing to unpack", ErrNoFix, name, info.Kind)
 		}
-		inner := strings.TrimSuffix(name, path.Ext(name))
 		if !isImageName(inner) {
 			return nil, fmt.Errorf("%w: what's inside %s wouldn't be an image file (%s)", ErrNoFix, name, inner)
 		}
 		fix.Kind, fix.To, fix.format = "extract", dir+inner, info.Kind
-		fix.Size = unpackedSize(full, info.Kind)
 	default:
 		return nil, fmt.Errorf("%w: isoshelf can't do %q yet", ErrNoFix, e.Fixup)
 	}

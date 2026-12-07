@@ -6,6 +6,25 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.17.0] - 2026-12-07
+
+### Sets, and zip files
+- **Sets.** Settings, This folder, *Keep as set* remembers which images the
+  open folder has under a name you choose, and *Fill from* can then fill any
+  other folder from it, through the same preview as a drive's list: nothing is
+  downloaded until you've seen and ticked it. A set holds only the images'
+  names; every file still comes from its project's own site and is checked as
+  any download is. Deleting a set touches no image anywhere. A folder-level
+  Reset keeps your sets.
+- **Make bootable unpacks a `.zip` that holds exactly one image.** Only that
+  file is taken out, under its own plain name, so a zip can't write anywhere
+  else; a zip with several images, or none, is left alone and says why. `.7z`
+  is still not unpacked.
+- **Not built:** the catalog's signing keys and the documented-login data,
+  which come from each project's own site through the weekly catalog task.
+- **Not tried:** unpacking a zip that is several gigabytes; the tests use small
+  ones. Fill from a set was checked in the page with a real folder.
+
 ## [v0.16.0] - 2026-12-06
 
 ### Test boot, schedule options, and checks that only read

@@ -88,8 +88,8 @@ project, not affiliated with Ventoy.
   ([#5](https://github.com/ZachCurry13/isoshelf/issues/5), v0.14.0; not the
   deprecated `x/crypto/openpgp`), which brings `cloudflare/circl`,
   `x/crypto` and `x/sys`.
-- Accepted for when they are built, not in `go.mod` yet: should a catalog image ever be published as a `.zip` or `.7z`, stdlib
-  `archive/zip` and `github.com/bodgit/sevenzip` (none is today).
+- `.zip` is unpacked with stdlib `archive/zip` (v0.17.0). Accepted for when it is built, not in `go.mod` yet: `.7z` with
+  `github.com/bodgit/sevenzip` (no catalog image is published as one).
 - Catalog: TOML, regexes in single-quoted literal strings. Parsed with
   `github.com/pelletier/go-toml/v2` in strict mode, so a misspelled key is an
   error with a line number.
@@ -332,9 +332,10 @@ alone is not an update.
   page, `bootable.js`: a rename happens at once, an extract runs through the
   downloads with its progress. The unpacked file's origin is `extract`, and
   the page says its checksum was the compressed file's rather than claiming
-  a check of its own. **Still to do:** convert (bin/cue to iso), `.zip` and
-  `.7z`, and applying a fix-up to a download by itself, which runs against
-  "every fix is asked for" and wants deciding first.
+  a check of its own. **Still to do:** convert (bin/cue to iso), `.7z`, and
+  unpacking by itself (renaming by itself is a setting, off by default, since
+  v0.16.0; a `.zip` that holds exactly one image is unpacked since v0.17.0),
+  which runs against "every fix is asked for" and wants deciding first.
 
 ## Catalog
 
@@ -1051,7 +1052,7 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
   update for a while or for good), `older.js` (installing an older version,
   and the hold), `bootable.js` (Make bootable), `testboot.js` (Test boot), `duplicates.js` (copies of one image),
   `folders.js` (the chooser), `drivelist.js` (a folder's list, saved and
-  filled from), `thisfolder.js` (This folder in Settings), `archive.js`, `settings.js` (the Settings
+  filled from), `sets.js` (named sets of images), `thisfolder.js` (This folder in Settings), `archive.js`, `settings.js` (the Settings
   panel), `settinglist.js` and `updatesettings.js` (what each setting is), `access.js` (sign-in and
   sharing), `records.js` (where a folder's records live), `upload.js`
   (dragging a file onto the page, or picking one), `selfupdate.js` (isoshelf

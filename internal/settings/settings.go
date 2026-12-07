@@ -151,6 +151,10 @@ type Settings struct {
 	AppUpdateCheck *bool `json:"app_update_check,omitempty"`
 	// Appearance is how the page looks.
 	Appearance Appearance `json:"appearance,omitzero"`
+	// Sets are named groups of images, by catalog id, that fill any folder:
+	// "rescue kit", "everything for the lab". Made by the user, so Reset
+	// leaves them be.
+	Sets map[string][]string `json:"sets,omitempty"`
 }
 
 // Reset returns the settings with every choice back at its default. What is
@@ -162,6 +166,7 @@ func (s Settings) Reset() Settings {
 		Target:        s.Target,
 		Bookmarks:     s.Bookmarks,
 		FolderRecords: s.FolderRecords,
+		Sets:          s.Sets,
 	}
 }
 

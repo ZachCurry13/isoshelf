@@ -319,9 +319,13 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
-- **v0.16.0 (on branch `test-boot-and-more`):** Test boot (QEMU, local only),
+- **v0.17.0 (on branch `sets-and-zip`):** Sets (named lists of images in
+  Settings that fill any folder) and `.zip` unpacking for an archive that
+  holds exactly one image. Still not built: `.7z`, convert, and the catalog's
+  signing keys and logins data (they come from the weekly catalog task).
+- **v0.16.0:** Test boot (QEMU, local only),
   the unlikely-to-boot note, Save record, `isoshelf recheck`, update hours,
   the update notice, Make bootable by itself (rename only), and the catalog's
-  credentials field. Not built: Sets, `.zip`/`.7z`, the catalog's signing keys,
-  and the credentials data itself (it comes from the weekly catalog task).
+  credentials field. Not built then: the catalog's signing keys and the credentials data (they
+  come from the weekly catalog task).
   "Keep the newest two versions" already exists as Review and clear.

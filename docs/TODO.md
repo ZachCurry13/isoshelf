@@ -77,9 +77,9 @@ browser's "came from the internet" mark.
 **After those:** any time a real USB drive is to hand, [#7], trying the
 portable zip on one.
 
-On what [#11] and [#12] left: *Sets* (2026-09-21, a named list several
-drives follow) isn't built; the drive list file is the piece it would rest
-on. A rebuild from a server's own record of what it served
+On what [#11] and [#12] left: *Sets* are built (v0.17.0: a named list kept in
+Settings that fills any folder); what is not is one list several drives
+*follow*, staying in step. A rebuild from a server's own record of what it served
 (`internal/web/served.go`) isn't either: the mirror on this computer and
 the list file cover the cases in both issues.
 
@@ -92,10 +92,11 @@ re-record. Debian (`SHA256SUMS.sign`), Ubuntu (`SHA256SUMS.gpg`), Fedora
 (clearsigned `CHECKSUM`), Kali and Linux Mint are the obvious first ones.
 The weekly catalog task can do it; nothing in isoshelf needs changing.
 
-On what [#3] left: Make bootable does rename and extract, by hand. Convert
-(bin/cue), `.zip`/`.7z`, and applying the catalog's `fixup` to a download by
-itself are not built; the last runs against "every fix-up is asked for" in
-`docs/design.md`, so it is the maintainer's call before anyone builds it.
+On what [#3] left: Make bootable does rename and extract (a `.zip` that holds
+exactly one image too, v0.17.0), by hand, and renames by itself when Settings
+says so. Convert (bin/cue), `.7z` (it needs a new library) and unpacking by
+itself are not built; unpacking by itself runs against "every fix-up is asked
+for" in `docs/design.md`, so it is the maintainer's call before anyone builds it.
 
 ## Releasing
 
@@ -205,7 +206,7 @@ Then:
 - **The page is one script per part**, not one script. `app.js` was 2,544
   lines until v0.3.1; it is now `icons.js`, `jumpnav.js`, `app.js` (state, asking, wiring), `format.js`, `render.js`,
   `images.js`, `filters.js`, `logotile.js`, `menus.js`, `imagerow.js`, `blankslate.js`, `summary.js`, `details.js`, `checklist.js`, `downloads.js`, `dockitems.js`, `dockkeys.js`, `dockprogress.js`, `notices.js`,
-  `actions.js`, `catalog.js`, `identify.js`, `missing.js`, `origin.js`, `fromserver.js`, `dismiss.js`, `older.js`, `bootable.js`, `testboot.js`, `duplicates.js`, `folders.js`, `drivelist.js`, `thisfolder.js`,
+  `actions.js`, `catalog.js`, `identify.js`, `missing.js`, `origin.js`, `fromserver.js`, `dismiss.js`, `older.js`, `bootable.js`, `testboot.js`, `duplicates.js`, `folders.js`, `drivelist.js`, `sets.js`, `thisfolder.js`,
   `archive.js`, `settings.js`, `settinglist.js`, `updatesettings.js`, `access.js`, `records.js`,
   `upload.js`, `report.js`, `selfupdate.js`, `history.js` and `system.js`. Read the one you
   need. A new one goes in `index.html`, in `scripts` in

@@ -1,6 +1,7 @@
 package update
 
 import (
+	"archive/zip"
 	"bufio"
 	"compress/gzip"
 	"context"
@@ -12,6 +13,7 @@ import (
 	"os"
 	"path"
 	"path/filepath"
+	"slices"
 	"time"
 
 	"github.com/ulikunitz/xz"
@@ -59,6 +61,25 @@ func ApplyFix(ctx context.Context, target string, fix *Fix, original Removal, st
 		if r, err = xz.NewReader(bufio.NewReaderSize(src, 1<<20)); err != nil {
 			return err
 		}
+	case sniff.Zip:
+		info, err := src.Stat()
+		if err != nil {
+			return err
+		}
+		zr, err := zip.NewReader(src, info.Size())
+		if err != nil {
+			return err
+		}
+		i := slices.IndexFunc(zr.File, func(f *zip.File) bool { return f.Name == fix.member })
+		if i < 0 {
+			return fmt.Errorf("%s no longer holds %s. Scan the folder and try again.", path.Base(fix.From), fix.member)
+		}
+		rc, err := zr.File[i].Open()
+		if err != nil {
+			return err
+		}
+		defer rc.Close()
+		r = rc
 	default:
 		return fmt.Errorf("update: can't unpack %s", fix.format)
 	}

@@ -227,6 +227,8 @@ func New(cfg Config) *Server {
 	mux.HandleFunc("POST /api/fixup", s.doFix)
 	mux.HandleFunc("GET /api/list", s.saveList)
 	mux.HandleFunc("GET /api/record.csv", s.saveInventory)
+	mux.HandleFunc("POST /api/sets", s.saveSet)
+	mux.HandleFunc("POST /api/sets/delete", s.deleteSet)
 	mux.HandleFunc("POST /api/fill/plan", s.planFill)
 	mux.HandleFunc("POST /api/fill", s.fill)
 	mux.HandleFunc("POST /api/pin", s.setPin)
