@@ -6,9 +6,9 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
-## [v0.17.1] - 2026-12-07
+## [v0.18.0] - 2026-12-07
 
-### Test boot is easy to find, and says why when it can't run
+### Test boot is easy to find, and no more silent gaps where Update should be
 - **A Test boot button on every image's row**, not only at the bottom of its
   details. Before this it was easy to miss.
 - **It is never just missing.** On an isoshelf that is open to a network (a NAS
@@ -17,6 +17,14 @@ last number rises for improvements to what it already does, like v0.3.3.
   server, where nobody is watching) and what to do instead: save the image on
   your own computer and start it in QEMU or VirtualBox. Without QEMU installed
   it says so and where to get it.
+- **No more gap where Update should be.** An image isoshelf can see but won't
+  download now has a *Download page* button on its row, says why in its
+  details (the project publishes no checksum on its own site to check a
+  download against, or its download has to be done by hand), and a *Can't be
+  downloaded here* filter lists them all. isoshelf's rule is unchanged:
+  checksums only from the project's own site.
+- **Working through them.** The weekly catalog job now tries to make two of
+  the check-only images downloadable each week, before adding new ones.
 - **Not built:** starting the test on a NAS and showing its screen in your
   browser. That is a bigger piece of work, planned for a later release.
 

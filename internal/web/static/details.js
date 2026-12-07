@@ -54,6 +54,7 @@ function renderDetails() {
     item.note ? el("div", { class: "note" }, item.note) : null,
     cautionOf(item) ? el("div", { class: "note" }, icon("alert-16"), ` ${cautionOf(item)}`) : null,
     item.boot_check ? el("div", { class: "note" }, icon("alert-16"), ` ${item.boot_check}`) : null,
+    cantDownload(item) ? el("div", { class: "muted" }, noDownloadWhy(item)) : null,
   ]));
 
   if (item.path) {

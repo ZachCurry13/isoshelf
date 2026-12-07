@@ -99,6 +99,25 @@ No usable update source. Download pages:
 - `Windows.iso`, the Media Creation Tool's default name, stays unrecognized on
   purpose: it could be Windows 10 or 11.
 
+## Check-only images to make downloadable
+
+isoshelf shows these as "update available" but has no Update button, because
+the catalog has no checksum for them from the project's own HTTPS site. The
+weekly catalog job works on up to two of them a week, before the wish list,
+in this order, and writes down in "Ruled out" what stopped it for any it
+can't (never a checksum from a mirror, a forum or a third party). When one is
+done it becomes a downloadable entry and comes off this list.
+
+1. Tails (`tails-amd64`)
+2. TrueNAS (`truenas-scale`)
+3. NixOS (`nixos-graphical`)
+4. Kali (`kali-live-amd64`)
+5. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
+6. Clonezilla (`clonezilla-alternative`)
+7. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+8. PikaOS (`pikaos-kde`, `pikaos-other`)
+9. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+
 ## Wish list
 
 Still to look at, in order. First the gaps in DistroWatch's 12-month top 50

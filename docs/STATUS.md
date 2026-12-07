@@ -319,8 +319,10 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
-- **v0.17.1:** Test boot on every row, and an explanation instead of a missing
-  button on a network install. Next for it: the test shown in the browser,
+- **v0.18.0:** Test boot on every row, and an explanation instead of a missing
+  button on a network install; a Download page button, a reason and a "Can't be
+  downloaded here" filter for the 30 images isoshelf can't fetch (the weekly
+  task now works through the 12 check-only ones). Next for it: the test shown in the browser,
   running on the server (a plan to agree first).
 - **v0.17.0:** Sets (named lists of images in
   Settings that fill any folder) and `.zip` unpacking for an archive that

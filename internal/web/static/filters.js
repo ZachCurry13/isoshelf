@@ -55,11 +55,29 @@ function archBadge(arch, always) {
 
 const SHOW = [
   ["updates", "Updates available"],
+  ["manual", "Can't be downloaded here"],
   ["duplicates", "Possible duplicates"],
   ["favorites", "Favorites"],
   ["older", "Older versions"],
   ["caution", "Has a caution"],
 ];
+
+// cantDownload says isoshelf can see or link to this image but won't fetch it:
+// there is no checksum on the project's own site to check a download against,
+// or its download has to be done by hand.
+function cantDownload(item) {
+  return Boolean(item.entry) && Boolean(item.updates) && item.updates !== "download";
+}
+
+// noDownloadWhy says why there is no Update button, in words.
+function noDownloadWhy(item) {
+  return item.updates === "manual"
+    ? "isoshelf only links to this one: the project doesn't publish what isoshelf needs to check a download " +
+      "(a checksum on its own site), or its download page has to be used by hand."
+    : "isoshelf can see the newest version, but the project doesn't publish a checksum on its own site " +
+      "that a download could be checked against, so isoshelf won't fetch it. Get it from the project's " +
+      "page, then put the file in this folder (or add it from your computer) and isoshelf will recognize it.";
+}
 
 // renderFilters fills the Filter menu with what this folder actually holds,
 // and shows every filter that is on as a chip above the list.
@@ -78,6 +96,7 @@ function renderFilters() {
   box.append(...[
     group("Show", SHOW.filter(([key]) => {
       if (key === "updates") return has((it) => it.status === "update available" && !isDismissed(it));
+      if (key === "manual") return has(cantDownload);
       if (key === "favorites") return has((it) => it.entry && (state.tracks[it.entry] || {}).starred);
       if (key === "older") return has(isOlder);
       if (key === "duplicates") return has(isDuplicate);
@@ -199,6 +218,7 @@ function shown(item) {
     (!view.kinds.length || view.kinds.includes(item.category || "other")) &&
     (!view.arches.length || view.arches.includes(item.arch)) &&
     (!view.show.updates || (item.status === "update available" && !isDismissed(item))) &&
+    (!view.show.manual || cantDownload(item)) &&
     (!view.show.favorites || starred) &&
     (!view.show.older || isOlder(item)) &&
     (!view.show.duplicates || isDuplicate(item)) &&
