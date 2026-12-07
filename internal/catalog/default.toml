@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026113001 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120701 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -40,6 +40,7 @@ channel = "lts"
 base = "https://releases.ubuntu.com/{cycle}/"
 file = 'ubuntu-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
 manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
 
 [[entry]]
 id = "linuxmint-cinnamon"
@@ -92,6 +93,7 @@ channel = "latest"
 base = "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/"
 file = 'debian-{cycle}\.\d+\.\d+-amd64-netinst\.iso'
 manifest = "SHA256SUMS"
+torrent = "../bt-cd/{file}.torrent"
 
 [[entry]]
 id = "debian-12-i386-dvd"
@@ -422,6 +424,7 @@ channel = "lts"
 base = "https://releases.ubuntu.com/{cycle}/"
 file = 'ubuntu-{cycle}(?:\.\d+)*-live-server-amd64\.iso'
 manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
 
 [[entry]]
 id = "proxmox-ve"
@@ -1409,6 +1412,7 @@ channel = "lts"
 base = "https://cdimage.ubuntu.com/kubuntu/releases/{cycle}/release/"
 file = 'kubuntu-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
 manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
 
 [[entry]]
 id = "xubuntu-lts"
@@ -1434,6 +1438,7 @@ channel = "lts"
 base = "https://cdimage.ubuntu.com/xubuntu/releases/{cycle}/release/"
 file = 'xubuntu-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
 manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
 
 [[entry]]
 id = "linuxmint-xfce"
@@ -1511,6 +1516,7 @@ channel = "latest"
 base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
 file = 'debian-live-{cycle}\.\d+\.\d+-amd64-gnome\.iso' # endoflife says 13.7, the files say 13.7.0
 manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
 
 [[entry]]
 id = "debian-live-kde"
@@ -1536,6 +1542,7 @@ channel = "latest"
 base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
 file = 'debian-live-{cycle}\.\d+\.\d+-amd64-kde\.iso'
 manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
 
 [[entry]]
 id = "fedora-workstation"

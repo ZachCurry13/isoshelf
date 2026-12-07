@@ -118,16 +118,15 @@ done it becomes a downloadable entry and comes off this list.
 8. PikaOS (`pikaos-kde`, `pikaos-other`)
 9. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
-## Torrents (not in the built-in catalog yet)
+## Torrents
 
 `artifact.torrent` names the project's own `.torrent` for an image (relative
-to `artifact.base`, or https), and isoshelf can send it to qBittorrent
-(v0.19.0). A copy older than v0.19.0 refuses a catalog that uses the field, so
-the weekly job must **not add it to the built-in catalog** until the maintainer
-says those copies no longer matter. Only a torrent published on the project's
-own HTTPS site ever goes in, never a tracker or an index of torrents, and it
-never replaces the checksum: the image still needs a checksum from the
-project's own site.
+to `artifact.base`, or https), and isoshelf can send it to qBittorrent. The
+maintainer decided on 2026-12-07 to use it in the built-in catalog, knowing
+that a copy older than v0.19.0 refuses such a catalog and keeps the one it
+has. Add it to a new entry whenever the project publishes a torrent on its own
+HTTPS site, never from a tracker or an index of torrents. It never replaces the
+checksum: the image still needs a checksum from the project's own site.
 
 ## Wish list
 
