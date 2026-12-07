@@ -6,6 +6,21 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.21.0] - 2026-12-07
+
+### The test screen is a window you can work around
+- **Move, resize and minimize it.** The screen of a test on a server no longer
+  takes over the page: drag it by its title bar, size it from its corner, or
+  press *Minimize* and keep using isoshelf while the test boots. On a phone it
+  fills the screen or shrinks to a bar. *Close* still only hides it, and *Stop
+  test* ends it.
+- The Test boot confirm is titled *Start test boot*, and a refused qBittorrent
+  address is marked in its box.
+- The catalog gains **Nobara Desktop**; Nobara's Official, GNOME and KDE
+  editions are links now, with a note, because Nobara stopped publishing them.
+- **Not tried:** a real finger drag, and a long boot while using the page on a
+  NAS.
+
 ## [v0.20.2] - 2026-12-07
 
 ### Test boot: the keyboard and mouse, and where it writes

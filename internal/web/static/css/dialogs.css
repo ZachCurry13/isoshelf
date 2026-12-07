@@ -73,15 +73,38 @@
    there is nothing in it to scroll. The gutter keeps the page from shifting
    sideways when its scrollbar goes. */
 html { scrollbar-gutter: stable; }
-html:has(dialog[open]) { overflow: hidden; }
+html:has(dialog:modal) { overflow: hidden; }
 
-/* The screen of a test boot: as wide as the window allows, and the picture
-   keeps its own shape however wide that is. */
-@media (min-width: 768px) {
-  .screen { width: min(1100px, calc(100vw - 32px)); max-height: calc(100vh - 32px); }
+/* The screen of a test boot: a window that floats over the page and doesn't
+   block it. It can be moved by its title bar, resized from its corner and
+   minimized to the title bar; the picture keeps its own shape whatever the
+   size. screenwindow.js does the moving. */
+.screen {
+  position: fixed; right: var(--sp-16); bottom: var(--sp-64); left: auto; top: auto; margin: 0; z-index: 40;
+  width: min(640px, calc(100vw - 32px)); height: min(500px, calc(100vh - 120px));
+  min-width: min(320px, calc(100vw - 32px)); min-height: 240px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px);
+  padding: 0; overflow: hidden; resize: both;
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  background: var(--surface); color: var(--text); box-shadow: var(--shadow-dialog);
 }
-.screen-wrap { overflow: auto; overscroll-behavior: contain; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); }
-.screen-wrap canvas { display: block; max-width: 100%; height: auto; margin: 0 auto; cursor: default; touch-action: none; }
+.screen[open] { display: flex; flex-direction: column; }
+.screen .ask-form { flex: 1; min-height: 0; padding: var(--sp-12); }
+.screen .ask-head { cursor: move; touch-action: none; user-select: none; align-items: center; margin-bottom: var(--sp-8); }
+.screen .ask-head h1 { flex: 1; min-width: 0; margin: 0; font-size: var(--text-medium); font-weight: 600; overflow-wrap: anywhere; }
+.screen p { margin: 0 0 var(--sp-8); color: var(--muted); font-size: var(--text-small); }
+.screen-wrap { flex: 1; min-height: 0; overflow: hidden; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); }
+.screen-wrap canvas { display: block; width: 100%; height: 100%; object-fit: contain; cursor: default; touch-action: none; }
+.screen-wrap canvas:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.screen .ask-buttons { padding-top: var(--sp-8); }
+.screen.min { height: auto !important; min-height: 0; resize: none; width: min(360px, calc(100vw - 32px)) !important; }
+.screen.min .ask-head { margin-bottom: 0; }
+.screen.min p, .screen.min .screen-wrap, .screen.min .ask-buttons { display: none; }
+@media (max-width: 767px) {
+  /* On a phone it fills the screen or shrinks to a bar: nothing to drag. */
+  .screen { left: 0 !important; top: 0 !important; right: 0; bottom: 0; width: 100vw !important; height: 100dvh !important; max-width: 100vw; max-height: 100dvh; border: none; border-radius: 0; resize: none; }
+  .screen .ask-head { cursor: default; }
+  .screen.min { top: auto !important; bottom: var(--sp-64) !important; height: auto !important; left: var(--sp-8) !important; width: calc(100vw - 16px) !important; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+}
 /* There to bring up a phone's keyboard, not to be read. */
 .screen-type { width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; resize: none; }
 .screen-wrap canvas:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }

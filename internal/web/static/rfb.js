@@ -181,9 +181,15 @@ class Viewer {
   }
 
   pointer(e, wheel) {
+    // The picture is fitted inside the canvas's box keeping its shape, so
+    // there may be bands beside or above it; the position is read from where
+    // the picture actually is.
     const box = this.canvas.getBoundingClientRect();
-    const x = Math.max(0, Math.min(this.w - 1, Math.round((e.clientX - box.left) * this.w / box.width)));
-    const y = Math.max(0, Math.min(this.h - 1, Math.round((e.clientY - box.top) * this.h / box.height)));
+    const scale = Math.min(box.width / this.w, box.height / this.h) || 1;
+    const left = box.left + (box.width - this.w * scale) / 2;
+    const top = box.top + (box.height - this.h * scale) / 2;
+    const x = Math.max(0, Math.min(this.w - 1, Math.round((e.clientX - left) / scale)));
+    const y = Math.max(0, Math.min(this.h - 1, Math.round((e.clientY - top) / scale)));
     const send = (mask) => {
       const m = new DataView(new ArrayBuffer(6));
       m.setUint8(0, 5);

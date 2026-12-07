@@ -410,7 +410,7 @@ alone is not an update.
   sample filename matches exactly one entry. Every problem is reported at once.
 - Scope: the sample drive is only an example. The default catalog should cover
   common and trending images (desktop, server/homelab, rescue tools), so users
-  can add images that aren't on their target yet. It has 98 entries: the
+  can add images that aren't on their target yet. It has 99 entries: the
   sample drive, the maintainer's Proxmox folder, the images people ask for
   first, and what people are talking about. Anything worth knowing goes in,
   even when isoshelf can't download it: an entry with only a page link still
@@ -1050,7 +1050,7 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
   `origin.js` (where each file came from, and Check it), `fromserver.js`
   (copying from your server in Add images), `dismiss.js` (dismissing an
   update for a while or for good), `older.js` (installing an older version,
-  and the hold), `bootable.js` (Make bootable), `rfb.js` (the screen viewer for a test on a server), `testboot.js` (Test boot), `duplicates.js` (copies of one image),
+  and the hold), `bootable.js` (Make bootable), `rfb.js` (the screen viewer for a test on a server), `screenwindow.js` (the floating test window: move, resize, minimize), `testboot.js` (Test boot), `duplicates.js` (copies of one image),
   `folders.js` (the chooser), `drivelist.js` (a folder's list, saved and
   filled from), `sets.js` (named sets of images), `thisfolder.js` (This folder in Settings), `archive.js`, `settings.js` (the Settings
   panel), `settinglist.js` and `updatesettings.js` (what each setting is), `access.js` (sign-in and

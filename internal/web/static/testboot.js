@@ -33,10 +33,10 @@ async function testBoot(item) {
   if (tb.uefi) buttons.push({ label: "Start with UEFI", value: "uefi" });
   buttons.push({ label: "Cancel", value: null });
   const how = await ask(
-    `Test boot ${baseName(item.path)}?`,
-    (inPage
-      ? "The image starts in a pretend computer on this server, with 2 GB of memory and no network, and its screen appears in this page. "
-      : "A window opens and the image starts in a pretend computer with 2 GB of memory and no network. ") +
+    "Start test boot",
+    `${baseName(item.path)}: ` + (inPage
+      ? "the image starts in a pretend computer on this server, with 2 GB of memory and no network, and its screen appears in this page. "
+      : "a window opens and the image starts in a pretend computer with 2 GB of memory and no network. ") +
     "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you stop it." +
     (tb.uefi ? " Start with UEFI to start it the way a newer computer would." : ""),
     buttons);
@@ -59,6 +59,10 @@ let viewer = null;
 // a moment to be ready, so a connection that fails before it has started is
 // tried again a few times.
 async function openScreen(item) {
+  if (viewer) { // already showing: bring it back rather than start another
+    $("screen").classList.remove("min");
+    return;
+  }
   const dialog = $("screen");
   const status = $("screen-status");
   const canvas = $("screen-canvas");
@@ -73,7 +77,9 @@ async function openScreen(item) {
   typingBox($("screen-type"));
   $("screen-keyboard").onclick = () => $("screen-type").focus();
   dialog.addEventListener("close", () => { if (viewer) { viewer.stop(); viewer = null; } }, { once: true });
-  dialog.showModal();
+  // show(), not showModal(): the page behind stays usable.
+  if (!dialog.open) dialog.show();
+  floatScreen(dialog, $("screen-bar"), $("screen-min"));
   status.textContent = "Starting the screen…";
   const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/api/testboot/screen`;
   for (let attempt = 1; dialog.open && attempt <= 6; attempt++) {
