@@ -151,6 +151,11 @@ type Settings struct {
 	AppUpdateCheck *bool `json:"app_update_check,omitempty"`
 	// Appearance is how the page looks.
 	Appearance Appearance `json:"appearance,omitzero"`
+	// TestBootOnServer lets Test boot run on a server (a NAS, a container),
+	// with the screen shown in the browser. Off unless turned on: it starts a
+	// virtual computer on the server, using memory and processor time, and
+	// shows its screen to everyone who can sign in.
+	TestBootOnServer bool `json:"test_boot_on_server,omitempty"`
 	// Torrent is the hand-off to a qBittorrent on another machine.
 	Torrent Torrent `json:"torrent,omitzero"`
 	// Sets are named groups of images, by catalog id, that fill any folder:

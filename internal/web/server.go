@@ -130,6 +130,9 @@ type Server struct {
 	// boot is the test boot in its window right now, if any (testboot.go).
 	boot     *testboot.Session
 	bootPath string
+	// bootScreen is where the running test's screen is offered, on this
+	// machine only (testboot.go).
+	bootScreen screenAddr
 	// runJob downloads one queued image. Tests replace it.
 	runJob   func(context.Context, *job) (note string, err error)
 	lastErr  string
@@ -229,6 +232,7 @@ func New(cfg Config) *Server {
 	mux.HandleFunc("GET /api/versions", s.getVersions)
 	mux.HandleFunc("POST /api/testboot", s.startTestBoot)
 	mux.HandleFunc("POST /api/testboot/stop", s.stopTestBoot)
+	mux.HandleFunc("GET /api/testboot/screen", s.screen)
 	mux.HandleFunc("POST /api/fixup/plan", s.planFix)
 	mux.HandleFunc("POST /api/fixup", s.doFix)
 	mux.HandleFunc("GET /api/list", s.saveList)

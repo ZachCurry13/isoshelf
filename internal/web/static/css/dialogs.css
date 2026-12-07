@@ -74,3 +74,10 @@
    sideways when its scrollbar goes. */
 html { scrollbar-gutter: stable; }
 html:has(dialog[open]) { overflow: hidden; }
+
+/* The screen of a test boot: as wide as the window allows, and the picture
+   keeps its own shape however wide that is. */
+.screen { width: min(1100px, calc(100vw - 32px)); max-height: calc(100vh - 32px); }
+.screen-wrap { overflow: auto; overscroll-behavior: contain; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); }
+.screen-wrap canvas { display: block; max-width: 100%; height: auto; margin: 0 auto; cursor: default; }
+.screen-wrap canvas:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }

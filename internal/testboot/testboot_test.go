@@ -90,3 +90,19 @@ func TestStartWithoutQEMUSaysSo(t *testing.T) {
 		t.Errorf("got %v", err)
 	}
 }
+
+func TestAHeadlessTestHasNoWindowAndNoConsole(t *testing.T) {
+	args, err := ArgsWith(filepath.Join(t.TempDir(), "a.iso"), "", "unix:/run/x,y/vnc.sock")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, want := range []string{"none", "unix:/run/x,,y/vnc.sock"} {
+		if !slices.Contains(args, want) {
+			t.Errorf("%q missing from %v", want, args)
+		}
+	}
+	plain, _ := Args(filepath.Join(t.TempDir(), "a.iso"), "")
+	if slices.Contains(plain, "-vnc") || slices.Contains(plain, "-display") {
+		t.Errorf("a test with a window was given a display setting: %v", plain)
+	}
+}

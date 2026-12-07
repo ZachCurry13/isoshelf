@@ -49,6 +49,13 @@ const autoUpdateTick = 15 * time.Minute
 // test that waits for a real clock is a test nobody runs.
 func (s *Server) Run(ctx context.Context) {
 	s.watchForUpdates(ctx)
+	// A test boot is a program of its own: it stops with isoshelf, not after.
+	s.mu.Lock()
+	b := s.boot
+	s.mu.Unlock()
+	if b != nil {
+		b.Stop()
+	}
 }
 
 // watchForUpdates runs until ctx ends, updating the images when the schedule

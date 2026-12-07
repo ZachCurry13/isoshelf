@@ -65,6 +65,8 @@ type settingsRequest struct {
 	AutoUpdateWindow *string `json:"auto_update_window"`
 	NoticeURL        *string `json:"notice_url"`
 	AutoRename       *bool   `json:"auto_rename"`
+	// TestBootOnServer lets Test boot run on this server.
+	TestBootOnServer *bool `json:"test_boot_on_server"`
 	// ArchiveAfter is how many days a file waits in the archive before
 	// isoshelf deletes it, or 0 for never. A pointer, because 0 is a real
 	// answer here - it is how the timer is turned off - and the zero value
@@ -157,6 +159,9 @@ func (req settingsRequest) applyTo(current *settings.Settings) {
 	}
 	if req.NoticeURL != nil {
 		current.NoticeURL = settings.CleanNoticeURL(*req.NoticeURL)
+	}
+	if req.TestBootOnServer != nil {
+		current.TestBootOnServer = *req.TestBootOnServer
 	}
 	if req.AutoRename != nil {
 		current.AutoRename = *req.AutoRename

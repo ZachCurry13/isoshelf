@@ -1,0 +1,72 @@
+package web
+
+import (
+	"errors"
+	"fmt"
+	"net"
+	"os"
+	"path/filepath"
+	"runtime"
+	"strings"
+	"time"
+
+	"github.com/ZachCurry13/isoshelf/internal/testboot"
+)
+
+// maxServerTest is how long a test on a server may run before it is stopped.
+const maxServerTest = 2 * time.Hour
+
+// startHeadlessLocked starts a test with no window, its screen on a socket
+// only this machine can reach (a private folder, on Windows a port on
+// 127.0.0.1), and waits until the screen is there. The folder goes when the
+// test ends. s.mu must be held.
+func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session, error) {
+	dir, err := os.MkdirTemp("", "isoshelf-screen-")
+	if err != nil {
+		return nil, err
+	}
+	var addr screenAddr
+	var vnc string
+	if runtime.GOOS == "windows" {
+		l, err := net.Listen("tcp", "127.0.0.1:0")
+		if err != nil {
+			os.RemoveAll(dir)
+			return nil, err
+		}
+		port := l.Addr().(*net.TCPAddr).Port
+		l.Close()
+		addr = screenAddr{"tcp", fmt.Sprintf("127.0.0.1:%d", port)}
+		vnc = fmt.Sprintf("127.0.0.1:%d", port-5900)
+	} else {
+		sock := filepath.Join(dir, "screen.sock")
+		addr, vnc = screenAddr{"unix", sock}, "unix:"+sock
+	}
+	session, err := testboot.StartHeadless(findQEMU(), image, uefi, vnc)
+	if err != nil {
+		os.RemoveAll(dir)
+		return nil, err
+	}
+	go func() {
+		<-session.Done()
+		os.RemoveAll(dir)
+	}()
+	// A test somebody forgot about would hold two gigabytes of this server's
+	// memory for ever.
+	time.AfterFunc(maxServerTest, session.Stop)
+	deadline := time.Now().Add(8 * time.Second)
+	for time.Now().Before(deadline) {
+		select {
+		case <-session.Done():
+			return nil, errors.New("QEMU stopped at once: " + strings.TrimSpace(session.Said()))
+		default:
+		}
+		if c, err := net.Dial(addr.network, addr.address); err == nil {
+			c.Close()
+			s.bootScreen = addr
+			return session, nil
+		}
+		time.Sleep(50 * time.Millisecond)
+	}
+	session.Stop()
+	return nil, errors.New("the screen didn't come up")
+}

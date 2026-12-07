@@ -108,10 +108,11 @@ And the rest:
   file still comes from its project's own site and is checked as any download is.
 - **Test boot.** Try an image before it goes on a USB stick: a button starts
   it in QEMU, a free program that pretends to be a computer, in a window on
-  the computer isoshelf runs on. The file is never written to, the test has
+  the computer isoshelf runs on. On a NAS or server (switched on in Settings)
+  the screen appears in the page instead, with the keyboard and mouse. The file is never written to, the test has
   no network, and whatever happens in it is thrown away when the window
   closes. isoshelf doesn't install QEMU; it says where to get it if it's
-  missing, and the button isn't offered when isoshelf is open to a network.
+  missing. The container image already has it.
 - **Checks that only read.** A file that looks unlikely to boot (empty, or an
   `.iso` that doesn't start like a CD image) says so in its details. *Save
   record* in Settings, This folder, writes a spreadsheet of every image with

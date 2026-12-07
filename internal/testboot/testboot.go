@@ -58,6 +58,7 @@ func Firmware(qemu string) string {
 		"/usr/share/edk2/x64/OVMF_CODE.fd",
 		"/usr/share/OVMF/OVMF_CODE_4M.fd",
 		"/usr/share/OVMF/OVMF_CODE.fd",
+		"/usr/share/OVMF/OVMF.fd",
 		"/usr/share/qemu/edk2-x86_64-code.fd",
 	}
 	if qemu != "" {
@@ -71,10 +72,19 @@ func Firmware(qemu string) string {
 	return ""
 }
 
-// Args is the argument list that starts image in a virtual computer. image
-// must be an absolute path to a file; firmware is empty for BIOS. A comma in
-// a QEMU option's value ends it, so one in a file name is doubled.
+// Args is the argument list that starts image in a virtual computer with its
+// own window. image must be an absolute path to a file; firmware is empty for
+// BIOS. A comma in a QEMU option's value ends it, so one in a file name is
+// doubled.
 func Args(image, firmware string) ([]string, error) {
+	return ArgsWith(image, firmware, "")
+}
+
+// ArgsWith is Args, and with a VNC address the virtual computer has no window
+// of its own: its screen is offered at that address instead ("unix:/path" for
+// a socket only this machine's isoshelf can reach, or "127.0.0.1:N" for a
+// port on this machine), which isoshelf then carries to a page in a browser.
+func ArgsWith(image, firmware, vnc string) ([]string, error) {
 	if !filepath.IsAbs(image) {
 		return nil, fmt.Errorf("testboot: %q is not an absolute path", image)
 	}
@@ -105,6 +115,11 @@ func Args(image, firmware string) ([]string, error) {
 	}
 	if firmware != "" {
 		args = append(args, "-bios", firmware)
+	}
+	if vnc != "" {
+		// No window, and no way in but the screen: the console that QEMU
+		// would otherwise open on its own is switched off.
+		args = append(args, "-display", "none", "-vnc", strings.ReplaceAll(vnc, ",", ",,"), "-monitor", "none", "-serial", "none", "-parallel", "none")
 	}
 	return args, nil
 }

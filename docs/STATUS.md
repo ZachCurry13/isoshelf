@@ -319,7 +319,11 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
-- **v0.19.0 (on branch `qbittorrent-handoff`):** send a project's official
+- **v0.20.0 (on branch `test-boot-in-browser`):** Test boot on a server: QEMU
+  headless, its screen over a WebSocket to a small viewer in the page
+  (`rfb.js`), behind a setting that is off by default. QEMU is in the container
+  image, and CI builds the image on every change.
+- **v0.19.0:** send a project's official
   torrent to qBittorrent, copy the finished file in through the usual checksum
   check, optionally remove the torrent. The catalog field `artifact.torrent`
   exists but the built-in catalog must not use it until copies older than
