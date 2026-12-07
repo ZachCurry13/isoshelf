@@ -51,7 +51,7 @@ func readStatic(t *testing.T, name string) string {
 // leaves just as blank a page as one in the older.
 var scripts = []string{
 	"icons.js", "jumpnav.js", "app.js", "format.js", "render.js", "images.js", "filters.js", "logotile.js", "menus.js", "imagerow.js", "summary.js", "details.js", "checklist.js", "downloads.js", "dockitems.js", "dockkeys.js", "dockprogress.js", "notices.js", "blankslate.js", "actions.js", "catalog.js", "identify.js", "missing.js", "origin.js", "fromserver.js", "dismiss.js", "older.js", "bootable.js", "testboot.js", "duplicates.js", "folders.js", "drivelist.js", "sets.js", "thisfolder.js", "archive.js", "settings.js",
-	"settinglist.js", "updatesettings.js", "access.js", "records.js", "upload.js", "report.js", "selfupdate.js", "history.js", "system.js",
+	"settinglist.js", "updatesettings.js", "access.js", "torrents.js", "records.js", "upload.js", "report.js", "selfupdate.js", "history.js", "system.js",
 }
 
 // There is no JavaScript engine in these tests, so the page scripts can't be

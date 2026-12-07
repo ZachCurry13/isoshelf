@@ -98,6 +98,10 @@ And the rest:
   (`.img.xz`, `.iso.gz`, or a `.zip` holding one image) is unpacked beside it. isoshelf checks the file's
   content agrees first, keeps the original until the result is complete, and
   then archives or keeps it, as you choose.
+- **Torrents, from the project.** An image whose project publishes an official
+  torrent can be sent to a qBittorrent on another computer; when it finishes,
+  isoshelf copies the file in, checks it against the project's checksum, and
+  if you chose, removes the torrent from qBittorrent. Nothing from a tracker.
 - **Sets.** Keep this folder's images as a named set ("Lab kit") and fill any
   other folder from it later: Settings, This folder, *Keep as set*, then pick
   the set under *Fill from*. A set holds only the names of the images; each

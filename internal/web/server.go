@@ -101,6 +101,12 @@ type Server struct {
 	// autoNotify marks the same scan as one whose result is posted to the
 	// notice address, whether or not it also updates.
 	autoNotify bool
+	// torrents are the ones sent to qBittorrent that are still going, and
+	// torrentActive whether any are being waited for; torrentErr why the last
+	// look failed (torrent.go).
+	torrents      []torrentJSON
+	torrentActive bool
+	torrentErr    string
 	// noticeErr is why the last notice wasn't delivered, for Settings.
 	noticeErr string
 	// autoOffset is added to the schedule, a different amount in each
@@ -228,6 +234,9 @@ func New(cfg Config) *Server {
 	mux.HandleFunc("GET /api/list", s.saveList)
 	mux.HandleFunc("GET /api/record.csv", s.saveInventory)
 	mux.HandleFunc("POST /api/sets", s.saveSet)
+	mux.HandleFunc("POST /api/torrent/send", s.sendTorrent)
+	mux.HandleFunc("POST /api/torrent/config", s.setTorrent)
+	mux.HandleFunc("POST /api/torrent/test", s.testTorrent)
 	mux.HandleFunc("POST /api/sets/delete", s.deleteSet)
 	mux.HandleFunc("POST /api/fill/plan", s.planFill)
 	mux.HandleFunc("POST /api/fill", s.fill)

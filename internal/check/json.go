@@ -56,6 +56,8 @@ type ItemJSON struct {
 	// Find says where to find the file on the download page, with the newest
 	// version filled in when it is known (v0.8.3).
 	Find string `json:"find,omitempty"`
+	// Torrent is true when the catalog names the project's own torrent for it.
+	Torrent bool `json:"torrent,omitempty"`
 	// Fixable marks a file that won't boot from here but that Make bootable
 	// can fix (#3): the catalog names a fix-up isoshelf knows how to do.
 	Fixable bool `json:"fixable,omitempty"`
@@ -119,6 +121,7 @@ func (r *Report) JSON() ReportJSON {
 		if e := it.Entry; e != nil {
 			j.Entry, j.Arch, j.Page, j.Updates = e.ID, e.Arch, e.Page, e.Updates()
 			j.Category, j.Family, j.Caution, j.Credentials = e.Category, e.Family, e.Caution, e.Credentials
+			j.Torrent = e.Artifact != nil && e.Artifact.Torrent != ""
 			j.Fixable = it.Status == NotBootable && it.Path != "" && (e.Fixup == "extract" || strings.HasPrefix(e.Fixup, "rename:"))
 			if e.Find != "" {
 				newest := it.Latest

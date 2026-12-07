@@ -6,6 +6,34 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.19.0] - 2026-12-08
+
+### Send a project's own torrent to qBittorrent
+- **Send to qBittorrent.** In an image's details, for an image whose project
+  publishes an official torrent: isoshelf hands the torrent to a qBittorrent
+  on another computer through its web page's API, tagged so isoshelf knows it.
+  Set it up in Settings, Other isoshelfs, *qBittorrent*: its address, login,
+  the tag, and the same folder as each machine sees it.
+- **When it finishes,** isoshelf copies the file into the folder through the
+  same check as any download: the checksum the project publishes must match,
+  and nothing is replaced until it does. It shows in the downloads bar.
+  *Copy it in and keep seeding* leaves the torrent in qBittorrent. *Copy it
+  in, then remove it from qBittorrent* removes that torrent and its files, but
+  only when the project's checksum matched, only for a torrent isoshelf
+  tagged, and only if you chose it. Seeding is up to qBittorrent.
+- **Only official torrents** from the project's own HTTPS site, never from a
+  tracker or an indexing site. A torrent doesn't replace a checksum: where
+  the project publishes none, the file is placed as unverified and nothing is
+  removed in qBittorrent.
+- **Not in the built-in catalog yet.** The catalog field is there
+  (`artifact.torrent`), but a copy older than this version refuses a catalog
+  that uses it, so the built-in one waits a release or two.
+- Password and URL boxes get the same look as the others.
+- **Not tried:** the real qBittorrent. It was tested against a stand-in for its
+  web API. qBittorrent's login is kept in the settings file in the clear,
+  the way the other isoshelf's login is. The downloads bar shows the copy, not
+  the torrent's own progress, which Settings lists instead.
+
 ## [v0.18.0] - 2026-12-07
 
 ### Test boot is easy to find, and no more silent gaps where Update should be

@@ -188,6 +188,12 @@ type Artifact struct {
 	// Mirrors are extra folders for the image bytes only. Checksums and
 	// signatures always come from Base.
 	Mirrors []string `toml:"mirrors"`
+	// Torrent is where the project publishes an official .torrent for this
+	// file, relative to Base or an https:// address, and may use {file} and
+	// {version}. It is a way to fetch the same file the checksum above
+	// checks, never a source of checksums. A catalog that uses it can't be
+	// read by a copy older than v0.19.0.
+	Torrent string `toml:"torrent"`
 
 	// signer is the key named by Key, read and checked against its
 	// fingerprints when the catalog loaded.
