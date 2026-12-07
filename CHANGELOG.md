@@ -17,6 +17,12 @@ last number rises for improvements to what it already does, like v0.3.3.
 - The error shown when QEMU stops no longer starts with its notes about there
   being no KVM: it carries on without it (only slower), so they hid the line
   that mattered.
+- **Fixed: qBittorrent 5.2 "didn't accept the username and password"** when
+  they were right. That version answers a login, and an added torrent, in a new
+  way; isoshelf reads both the old way and the new.
+- **qBittorrent needs one folder box, not two.** qBittorrent already says where
+  each finished torrent is, so isoshelf only asks where it finds that folder
+  itself, and only if the path differs.
 - The switch in Settings no longer says QEMU "has to be installed here", which
   read as an error when nothing was wrong.
 

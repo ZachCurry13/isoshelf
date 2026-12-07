@@ -40,6 +40,8 @@ type Torrent struct {
 	ContentPath string  `json:"content_path"`
 	Size        int64   `json:"size"`
 	Tags        string  `json:"tags"`
+	// SavePath is the folder it is saved in, as qBittorrent sees it.
+	SavePath string `json:"save_path"`
 }
 
 // HasTag says whether the torrent carries the tag.
@@ -112,12 +114,18 @@ func (c *Client) call(ctx context.Context, method, path string, form url.Values)
 			c.signedIn = false
 			continue
 		}
-		if status != http.StatusOK {
-			return nil, fmt.Errorf("qBittorrent answered %d", status)
+		// Any 2xx: qBittorrent 5.2 answers 204 where there is nothing to say.
+		if status < 200 || status > 299 {
+			return nil, &statusError{status}
 		}
 		return body, nil
 	}
 }
+
+// statusError is an answer that wasn't a success.
+type statusError struct{ status int }
+
+func (e *statusError) Error() string { return fmt.Sprintf("qBittorrent answered %d", e.status) }
 
 func (c *Client) send(ctx context.Context, method, path string, form url.Values) ([]byte, int, error) {
 	u := *c.base
@@ -157,8 +165,12 @@ func (c *Client) login(ctx context.Context) error {
 		return err
 	case status == http.StatusForbidden:
 		return errors.New("qBittorrent refused the sign-in too many times and has paused it; wait a while, or check the username and password")
-	case status != http.StatusOK || strings.TrimSpace(string(body)) != "Ok.":
+	// Up to 5.1 a good sign-in is "Ok." and a bad one "Fails.", both 200; from
+	// 5.2 a good one is 204 with nothing and a bad one 401.
+	case status == http.StatusUnauthorized || strings.TrimSpace(string(body)) == "Fails.":
 		return errors.New("qBittorrent didn't accept the username and password")
+	case status < 200 || status > 299:
+		return &statusError{status}
 	}
 	c.signedIn = true
 	return nil
@@ -177,13 +189,33 @@ func (c *Client) Add(ctx context.Context, address string, tags ...string) error 
 	body, err := c.call(ctx, http.MethodPost, "/api/v2/torrents/add", url.Values{
 		"urls": {address}, "tags": {strings.Join(tags, ",")},
 	})
+	var status *statusError
+	if errors.As(err, &status) && status.status == http.StatusConflict {
+		return errNotAdded // 5.2: nothing was added (already there, or no good)
+	}
 	if err != nil {
 		return err
 	}
-	if strings.TrimSpace(string(body)) != "Ok." {
-		return errors.New("qBittorrent didn't accept that torrent")
+	return added(body)
+}
+
+var errNotAdded = errors.New("qBittorrent didn't accept that torrent (it may already be in its list)")
+
+// added reads the answer to an add: "Ok." up to 5.1; from 5.2 a count of what
+// was added or is still being looked up.
+func added(body []byte) error {
+	text := strings.TrimSpace(string(body))
+	if text == "Ok." || text == "" {
+		return nil
 	}
-	return nil
+	var counts struct {
+		Success int `json:"success_count"`
+		Pending int `json:"pending_count"`
+	}
+	if json.Unmarshal(body, &counts) == nil && counts.Success+counts.Pending > 0 {
+		return nil
+	}
+	return errNotAdded
 }
 
 // Tagged lists the torrents that carry the tag.

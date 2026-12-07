@@ -34,16 +34,16 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	their, our := strings.TrimSpace(req.TheirPath), strings.TrimSpace(req.OurPath)
-	if (their == "") != (our == "") {
-		writeError(w, http.StatusBadRequest, "Give both folders, or neither: where qBittorrent sees the finished files, and where isoshelf sees the same folder.")
-		return
-	}
 	s.updateSettings(func(st *settings.Settings) {
 		password := req.Password
 		if password == "" {
 			password = st.Torrent.Password
 		}
 		if address == "" {
+			// A pair typed before v0.20.1 keeps working while its box is unchanged.
+			if their == "" && our != "" && our == st.Torrent.OurPath {
+				their = st.Torrent.TheirPath
+			}
 			st.Torrent = settings.Torrent{}
 			return
 		}

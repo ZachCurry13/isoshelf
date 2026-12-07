@@ -209,7 +209,7 @@ func (s *Server) queueTorrentLocked(cfg settings.Torrent, t qbit.Torrent) bool {
 	s.nextJob++
 	s.queue = append(s.queue, &job{
 		id: s.nextJob, target: s.target, entry: id, name: entry.Name, size: t.Size, removal: removal, old: old,
-		local: cfg.Map(t.ContentPath), localFrom: "qBittorrent", torrentHash: t.Hash,
+		local: cfg.Map(t.ContentPath, t.SavePath), localFrom: "qBittorrent", torrentHash: t.Hash,
 	})
 	s.startNextLocked()
 	return true

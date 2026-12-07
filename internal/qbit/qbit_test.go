@@ -110,3 +110,53 @@ func TestDoneNeedsEveryPieceAndNotStillWorking(t *testing.T) {
 		t.Error("99% counted as done")
 	}
 }
+
+// qBittorrent 5.2 changed its answers: a good sign-in is 204 with a cookie
+// under another name, a bad one 401, and an add says what it added.
+func TestQBittorrent52(t *testing.T) {
+	answer, status := `{"success_count":1,"pending_count":0}`, http.StatusOK
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		r.ParseForm()
+		switch r.URL.Path {
+		case "/api/v2/auth/login":
+			if r.Form.Get("password") != "secret" {
+				w.WriteHeader(http.StatusUnauthorized)
+				return
+			}
+			http.SetCookie(w, &http.Cookie{Name: "QBT_SID_8080", Value: "x", Path: "/"})
+			w.WriteHeader(http.StatusNoContent)
+		default:
+			if _, err := r.Cookie("QBT_SID_8080"); err != nil {
+				w.WriteHeader(http.StatusForbidden)
+				return
+			}
+			if r.URL.Path == "/api/v2/torrents/add" {
+				w.WriteHeader(status)
+				w.Write([]byte(answer))
+				return
+			}
+			w.WriteHeader(http.StatusNoContent)
+		}
+	}))
+	defer srv.Close()
+	ctx := context.Background()
+	c, _ := New(srv.URL, "me", "secret")
+	if err := c.Add(ctx, "https://example.org/x.torrent", "t"); err != nil {
+		t.Fatalf("add: %v", err)
+	}
+	if err := c.AddTag(ctx, strings.Repeat("a", 40), "t"); err != nil {
+		t.Errorf("a 204 answer was an error: %v", err)
+	}
+	answer, status = `{"success_count":0,"pending_count":1}`, http.StatusAccepted
+	if err := c.Add(ctx, "magnet:x", "t"); err != nil {
+		t.Errorf("still looking up: %v", err)
+	}
+	answer, status = "", http.StatusConflict
+	if err := c.Add(ctx, "magnet:x", "t"); err == nil || !strings.Contains(err.Error(), "didn't accept that torrent") {
+		t.Errorf("nothing added: %v", err)
+	}
+	bad, _ := New(srv.URL, "me", "wrong")
+	if _, err := bad.Version(ctx); err == nil || !strings.Contains(err.Error(), "username and password") {
+		t.Errorf("wrong password: %v", err)
+	}
+}
