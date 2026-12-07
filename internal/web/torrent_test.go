@@ -14,7 +14,6 @@ import (
 	"sync"
 	"testing"
 	"testing/fstest"
-	"time"
 
 	"github.com/ZachCurry13/isoshelf/internal/catalog"
 )
@@ -141,13 +140,9 @@ func TestATorrentIsSentCopiedInCheckedAndOnlyThenRemoved(t *testing.T) {
 			}
 
 			s.pullTorrents(context.Background())
-			deadline := time.Now().Add(5 * time.Second)
-			for time.Now().Before(deadline) {
-				if tags, _ := q.state(); strings.Contains(tags, "isoshelf-done") || strings.Contains(tags, "isoshelf-failed") {
-					break
-				}
-				time.Sleep(20 * time.Millisecond)
-			}
+			// Not just the tag: the copy and the scan after it still write into the
+			// folder, which Windows then refuses to clean up.
+			waitIdle(t, s)
 			tags, removed := q.state()
 			if got := strings.Contains(tags, "isoshelf-done"); got != tc.wantDone {
 				t.Errorf("done = %v, tags %q", got, tags)
