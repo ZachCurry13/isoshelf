@@ -10,19 +10,25 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Open Source &amp; Linux | AnduinOS</title>
-    <link rel="shortcut icon" href="/favicon.svg">
+    <title>Familiar &amp; Easy-to-Use Linux Desktop | AnduinOS</title>
+                <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.anduinos.com/#organization","name":"AIURSOFT LIMITED","alternateName":"Aiursoft","url":"https://www.aiursoft.com","logo":{"@type":"ImageObject","url":"https://www.anduinos.com/favicon-96x96.png","width":96,"height":96},"email":"mailto:leadership@aiursoft.com","sameAs":["https://github.com/AiursoftWeb/AnduinOS-2","https://github.com/AiursoftWeb/AnduinOSHome","https://discord.gg/YGBzvmyBrR","https://news.aiursoft.com"]},{"@type":"WebSite","@id":"https://www.anduinos.com/#website","name":"AnduinOS","url":"https://www.anduinos.com/","publisher":{"@id":"https://www.anduinos.com/#organization"}},{"@type":"SoftwareApplication","@id":"https://www.anduinos.com/#software","name":"AnduinOS","alternateName":"AnduinOS 2.0 (Resolute Raccoon)","description":"AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux \u2014 open-source, clean, and ready out of the box.","url":"https://www.anduinos.com/","downloadUrl":"https://cf.anduinos.com/AnduinOS-2.0.6-amd64.iso","fileSize":"2.40 GB","softwareVersion":"2.0.6","datePublished":"2026-06-30","releaseNotes":"https://www.anduinos.com/HistoryBuilds.html","applicationCategory":"OperatingSystem","operatingSystem":"Linux (x86_64, ARM64)","processorRequirements":"x86_64 (AMD64), ARM64","softwareRequirements":"Ubuntu 26.04 LTS base, Linux Kernel 7.0, GNOME 50","license":"https://www.gnu.org/licenses/gpl-3.0.html","isAccessibleForFree":true,"image":"https://www.anduinos.com/sc.webp","screenshot":"https://www.anduinos.com/sc.webp","author":{"@id":"https://www.anduinos.com/#organization"},"publisher":{"@id":"https://www.anduinos.com/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.anduinos.com/#download-links"}}]}</script>
+                <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it free to use AnduinOS?","acceptedAnswer":{"@type":"Answer","text":"Yes, AnduinOS is free to use. Our code is licensed under GPLv3 unless otherwise stated. Third-party components retain their respective licenses, which govern their use, modification, and redistribution. It\u0027s free and will always be free."}},{"@type":"Question","name":"What kind of applications can I run on AnduinOS?","acceptedAnswer":{"@type":"Answer","text":"AnduinOS is based on Ubuntu\u0027s package base. Most software that runs on Ubuntu also runs on AnduinOS. You can run a variety of applications, including Linux apps, web apps, and Windows apps via Wine. AnduinOS uses Flatpak (Flathub) for graphical apps alongside standard APT packages, so you can install software through the Software Center or familiar apt commands."}},{"@type":"Question","name":"How can I search for solutions to problems?","acceptedAnswer":{"@type":"Answer","text":"Start with the official AnduinOS documentation and GitHub Discussions for AnduinOS-specific features. Because AnduinOS is Ubuntu-based, most general Linux and APT troubleshooting guides for Ubuntu apply here as well."}},{"@type":"Question","name":"Is there any support included?","acceptedAnswer":{"@type":"Answer","text":"Community support is available via GitHub Discussions. Visit https://github.com/Anduin2017/AnduinOS/discussions to ask questions or share feedback."}},{"@type":"Question","name":"Who is behind AnduinOS?","acceptedAnswer":{"@type":"Answer","text":"AnduinOS is developed and maintained by AIURSOFT LIMITED, founded by Anduin."}},{"@type":"Question","name":"How can I contact the AnduinOS team?","acceptedAnswer":{"@type":"Answer","text":"Please contact us by email at leadership@aiursoft.com for any questions, or join our Discord channel at https://discord.gg/YGBzvmyBrR for community support."}}]}</script>
+        <link rel="icon" href="/favicon.ico" sizes="48x48">
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+        <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
     <link href="/node_modules/@aiursoft/uistack/dist/css/app.css" rel="stylesheet">
     
     <meta name="description"
-          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux.">
+          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux — open-source, clean, and ready out of the box.">
     <link rel="canonical" href="https://www.anduinos.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AnduinOS">
-    <meta property="og:title" content="Open Source &amp; Linux">
+    <meta property="og:title" content="Familiar &amp; Easy-to-Use Linux Desktop">
     <meta property="og:description"
-          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux.">
+          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux — open-source, clean, and ready out of the box.">
     <meta property="og:url" content="https://www.anduinos.com/">
     <meta property="og:image" content="https://www.anduinos.com/sc.webp">
     <meta property="og:image:secure_url" content="https://www.anduinos.com/sc.webp">
@@ -32,9 +38,9 @@
     <meta property="og:image:alt" content="AnduinOS Main screenshot">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Open Source &amp; Linux">
+    <meta name="twitter:title" content="Familiar &amp; Easy-to-Use Linux Desktop">
     <meta name="twitter:description"
-          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux.">
+          content="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux — open-source, clean, and ready out of the box.">
     <meta name="twitter:image" content="https://www.anduinos.com/sc.webp">
     <meta name="twitter:image:alt" content="AnduinOS Main screenshot">
 
@@ -124,7 +130,7 @@
                 <span class="badge badge-subtle-primary p-1">Open Source</span>
                 <span class="badge badge-subtle-primary p-1">Free</span>
                 <h1 id="main-slogan" class="my-4 text-white" style="font-size: 3rem;">
-                    <span class='text-primary'>AnduinOS</span> is Ubuntu's package base + <span class='text-primary'>Flatpak</span> app experience
+                    Today is the best day for you to switch to <span class='text-primary'>AnduinOS</span>
                 </h1>
                 <p class="text-lg text-white-50">AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux.</p>
 
@@ -203,8 +209,8 @@
                         <i data-lucide="chrome"></i>
                     </div>
                     <div class="flex-grow-1">
-                        <h4 class="mt-0">Ecological perfection</h4>
-                        <p class="fs-lg">AnduinOS is based on Ubuntu's package base. It's compatible with most of the apt packages from Ubuntu. It's a perfect combination of experience and ecology.</p>
+                        <h4 class="mt-0">Rich software ecosystem</h4>
+                        <p class="fs-lg">AnduinOS is built on Ubuntu's package base, staying compatible with standard APT packages and Flathub for a clean desktop experience backed by a mature software ecosystem.</p>
                     </div>
                 </div>
             </div>
@@ -277,7 +283,7 @@
                                         <span class="display-2">
                                             2.0
                                         </span><br/>
-                                        <span class="d-inline-flex gap-2 mt-2">
+                                        <span class="d-inline-flex flex-wrap justify-content-center gap-2 mt-2">
                                             <span class="badge bg-primary">LTS</span>
                                             <span class="badge bg-success">Recommended</span>
                                         </span>
@@ -317,12 +323,12 @@
                                         <h5>Stonking Stingray</h5>
                                         <span class="display-2">2.1</span><br/>
                                         <span class="d-inline-flex flex-wrap justify-content-center gap-2 mt-2">
-                                            <span class="badge bg-primary">Latest</span>
+                                            <span class="badge bg-secondary">Short-Term</span>
                                             <span class="badge bg-warning text-dark">For technical users</span>
                                         </span>
                                     </div>
 
-                                    <p class="text-muted">Try newer desktop and system components.</p>
+                                    <p class="text-muted small">Short-term preview with newer components.</p>
                                     <h6 class="mt-3">Includes:</h6>
                                     <ul class="list-unstyled">
                                         <li class="mb-2">Support till Jul 2027</li>
@@ -365,7 +371,7 @@
                                 class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">Usage</span>
                             <h2 class="h1 mb-3">With AnduinOS, you can do more</h2>
                             <p class="text-muted fs-lg">
-                                Everything you do on Ubuntu, you can do it on AnduinOS. You can use it as a daily operating system, a development environment, a server, or a learning tool. It's up to you.
+                                Everything you do on Ubuntu, you can do on AnduinOS. You can use it as a daily operating system, a development environment, a server, or a learning tool. It's up to you.
                             </p>
                         </div>
                     </div>
@@ -744,7 +750,7 @@
                         Your Entire PC.<br><span class="text-primary">In Your Pocket.</span>
                     </h2>
                     <p class="lead text-gray-400 fs-5">
-                        Burn our ultra-compact 2.42 GB ISO to any USB drive and carry a complete, modern Linux workstation on your keychain. Boot into a fully hardware-accelerated desktop in just 10 seconds.
+                        Write our compact 2.42 GB ISO to a USB drive and carry a complete, modern Linux workstation in your pocket. Boot straight into a live desktop with no installation required.
                     </p>
                     <div class="d-flex flex-wrap gap-2 mt-4">
                         <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2"><i class="fas fa-floppy-disk me-1"></i> Persistent on USB</span>
@@ -803,1070 +809,1070 @@
 
             <div class="app-wall-scroller">
                 <div class="app-wall-grid">
-                        <div class="app-icon-wrapper" data-name="aMule">
-                            <img src="/img/apps/amule.svg" alt="aMule" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Code::Blocks">
-                            <img src="/img/apps/codeblocks.svg" alt="Code::Blocks" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Blender">
-                            <img src="/img/apps/blender.svg" alt="Blender" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="D&#xE9;j&#xE0; Dup">
-                            <img src="/img/apps/deja-dup.svg" alt="D&#xE9;j&#xE0; Dup" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Krita">
-                            <img src="/img/apps/calligrakrita.svg" alt="Krita" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="OBS Studio">
-                            <img src="/img/apps/obs.svg" alt="OBS Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="pgAdmin">
-                            <img src="/img/apps/pgadmin.svg" alt="pgAdmin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="FreeTube">
-                            <img src="/img/apps/freetube.svg" alt="FreeTube" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Qt Creator">
-                            <img src="/img/apps/qtcreator.svg" alt="Qt Creator" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Meld">
-                            <img src="/img/apps/meld.svg" alt="Meld" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WhatsApp">
-                            <img src="/img/apps/whatsapp.svg" alt="WhatsApp" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jami">
-                            <img src="/img/apps/jami.svg" alt="Jami" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Vim">
-                            <img src="/img/apps/vim.svg" alt="Vim" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GNOME Boxes">
-                            <img src="/img/apps/gnome-boxes.svg" alt="GNOME Boxes" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Dolphin Emulator">
-                            <img src="/img/apps/dolphin-emu.svg" alt="Dolphin Emulator" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jupyter">
-                            <img src="/img/apps/jupyter.svg" alt="Jupyter" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Disk Usage Analyzer">
-                            <img src="/img/apps/baobab.svg" alt="Disk Usage Analyzer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Todoist">
-                            <img src="/img/apps/todoist.svg" alt="Todoist" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GnuCash">
-                            <img src="/img/apps/gnucash-icon.svg" alt="GnuCash" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Google Chrome">
-                            <img src="/img/apps/google-chrome.svg" alt="Google Chrome" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Anbox">
-                            <img src="/img/apps/anbox.svg" alt="Anbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VLC">
-                            <img src="/img/apps/vlc.svg" alt="VLC" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Aegisub">
-                            <img src="/img/apps/aegisub.svg" alt="Aegisub" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Visual Studio Code">
-                            <img src="/img/apps/visual-studio-code.svg" alt="Visual Studio Code" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DingTalk">
-                            <img src="/img/apps/dingtalk.svg" alt="DingTalk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Firefox">
-                            <img src="/img/apps/firefox.svg" alt="Firefox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="FileZilla">
-                            <img src="/img/apps/filezilla.svg" alt="FileZilla" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="XMind">
-                            <img src="/img/apps/xmind.svg" alt="XMind" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QQ Music">
-                            <img src="/img/apps/qqmusic.svg" alt="QQ Music" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Cheese">
-                            <img src="/img/apps/cheese.svg" alt="Cheese" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Clash Verge">
-                            <img src="/img/apps/clash-verge.svg" alt="Clash Verge" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Shotcut">
-                            <img src="/img/apps/shotcut.svg" alt="Shotcut" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GNS3">
-                            <img src="/img/apps/gns3.svg" alt="GNS3" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="IntelliJ IDEA">
-                            <img src="/img/apps/idea.svg" alt="IntelliJ IDEA" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Anki">
-                            <img src="/img/apps/anki.svg" alt="Anki" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Virt-Manager">
-                            <img src="/img/apps/virt-manager.svg" alt="Virt-Manager" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Beyond Compare">
-                            <img src="/img/apps/bcompare.svg" alt="Beyond Compare" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="digiKam">
-                            <img src="/img/apps/digikam.svg" alt="digiKam" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Sublime Text">
-                            <img src="/img/apps/sublime-text.svg" alt="Sublime Text" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="File Roller">
-                            <img src="/img/apps/file-roller.svg" alt="File Roller" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Figma">
-                            <img src="/img/apps/figma.svg" alt="Figma" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreCAD">
-                            <img src="/img/apps/librecad.svg" alt="LibreCAD" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Android Studio">
-                            <img src="/img/apps/android-studio.svg" alt="Android Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice">
-                            <img src="/img/apps/libreoffice.svg" alt="LibreOffice" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Thunderbird">
-                            <img src="/img/apps/thunderbird.svg" alt="Thunderbird" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Timeshift">
-                            <img src="/img/apps/timeshift.svg" alt="Timeshift" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Flameshot">
-                            <img src="/img/apps/flameshot.svg" alt="Flameshot" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Impress">
-                            <img src="/img/apps/libreoffice-impress.svg" alt="LibreOffice Impress" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Rider">
-                            <img src="/img/apps/rider.svg" alt="Rider" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QGIS">
-                            <img src="/img/apps/qgis.svg" alt="QGIS" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VMware Workstation">
-                            <img src="/img/apps/vmware-workstation.svg" alt="VMware Workstation" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Scribus">
-                            <img src="/img/apps/scribus.svg" alt="Scribus" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LocalSend">
-                            <img src="/img/apps/localsend.svg" alt="LocalSend" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="HandBrake">
-                            <img src="/img/apps/hb-icon.svg" alt="HandBrake" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="PyCharm">
-                            <img src="/img/apps/pycharm.svg" alt="PyCharm" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Docker">
-                            <img src="/img/apps/docker.svg" alt="Docker" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="bauh">
-                            <img src="/img/apps/bauh.svg" alt="bauh" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GParted">
-                            <img src="/img/apps/gparted.svg" alt="GParted" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Notion">
-                            <img src="/img/apps/notion.svg" alt="Notion" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="AnyDesk">
-                            <img src="/img/apps/anydesk.svg" alt="AnyDesk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Geany">
-                            <img src="/img/apps/geany.svg" alt="Geany" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Yuzu">
-                            <img src="/img/apps/yuzu.svg" alt="Yuzu" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WebStorm">
-                            <img src="/img/apps/webstorm.svg" alt="WebStorm" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Python">
-                            <img src="/img/apps/python.svg" alt="Python" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Dia">
-                            <img src="/img/apps/dia.svg" alt="Dia" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="7-Zip">
-                            <img src="/img/apps/7zip.svg" alt="7-Zip" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Logseq">
-                            <img src="/img/apps/logseq.svg" alt="Logseq" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="OpenShot">
-                            <img src="/img/apps/openshot.svg" alt="OpenShot" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="0 A.D.">
-                            <img src="/img/apps/0ad.svg" alt="0 A.D." loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Typora">
-                            <img src="/img/apps/typora.svg" alt="Typora" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Simplenote">
-                            <img src="/img/apps/simplenote.svg" alt="Simplenote" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Brave">
-                            <img src="/img/apps/brave.svg" alt="Brave" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MuseScore">
-                            <img src="/img/apps/musescore.svg" alt="MuseScore" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Discord">
-                            <img src="/img/apps/discord.svg" alt="Discord" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WPS Office">
-                            <img src="/img/apps/wps-office-kingsoft.svg" alt="WPS Office" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Zotero">
-                            <img src="/img/apps/zotero.svg" alt="Zotero" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="KeePassXC">
-                            <img src="/img/apps/keepassxc.svg" alt="KeePassXC" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Kdenlive">
-                            <img src="/img/apps/kdenlive.svg" alt="Kdenlive" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Fritzing">
-                            <img src="/img/apps/fritzing.svg" alt="Fritzing" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Opera">
-                            <img src="/img/apps/opera.svg" alt="Opera" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Joplin">
-                            <img src="/img/apps/joplin.svg" alt="Joplin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Insomnia">
-                            <img src="/img/apps/insomnia.svg" alt="Insomnia" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Deluge">
-                            <img src="/img/apps/deluge.svg" alt="Deluge" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Wireshark">
-                            <img src="/img/apps/wireshark.svg" alt="Wireshark" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Factorio">
-                            <img src="/img/apps/factorio.svg" alt="Factorio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Calc">
-                            <img src="/img/apps/libreoffice-calc.svg" alt="LibreOffice Calc" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="RetroArch">
-                            <img src="/img/apps/retroarch.svg" alt="RetroArch" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MPV">
-                            <img src="/img/apps/mpv.svg" alt="MPV" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Stacer">
-                            <img src="/img/apps/stacer.svg" alt="Stacer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DataGrip">
-                            <img src="/img/apps/datagrip.svg" alt="DataGrip" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jellyfin">
-                            <img src="/img/apps/jellyfin.svg" alt="Jellyfin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Syncthing-GTK">
-                            <img src="/img/apps/syncthing-gtk.svg" alt="Syncthing-GTK" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Heroic Games Launcher">
-                            <img src="/img/apps/heroic.svg" alt="Heroic Games Launcher" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Spotify">
-                            <img src="/img/apps/spotify-client.svg" alt="Spotify" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="BleachBit">
-                            <img src="/img/apps/bleachbit.svg" alt="BleachBit" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Emacs">
-                            <img src="/img/apps/emacs.svg" alt="Emacs" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Remmina">
-                            <img src="/img/apps/remmina.svg" alt="Remmina" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Rhythmbox">
-                            <img src="/img/apps/rhythmbox.svg" alt="Rhythmbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Arduino IDE">
-                            <img src="/img/apps/arduino.svg" alt="Arduino IDE" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Signal">
-                            <img src="/img/apps/signal-desktop.svg" alt="Signal" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Element">
-                            <img src="/img/apps/element-desktop.svg" alt="Element" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Mixxx">
-                            <img src="/img/apps/mixxx.svg" alt="Mixxx" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GIMP">
-                            <img src="/img/apps/gimp.svg" alt="GIMP" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="KiCad">
-                            <img src="/img/apps/kicad.svg" alt="KiCad" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Krusader">
-                            <img src="/img/apps/krusader-user.svg" alt="Krusader" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="AbiWord">
-                            <img src="/img/apps/abiword.svg" alt="AbiWord" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DeaDBeeF">
-                            <img src="/img/apps/deadbeef.svg" alt="DeaDBeeF" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Okular">
-                            <img src="/img/apps/okular.svg" alt="Okular" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DBeaver">
-                            <img src="/img/apps/dbeaver.svg" alt="DBeaver" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VSCodium">
-                            <img src="/img/apps/vscodium.svg" alt="VSCodium" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Vivaldi">
+                            <img src="/img/apps/vivaldi.svg" alt="Vivaldi" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Calibre">
                             <img src="/img/apps/calibre-gui.svg" alt="Calibre" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="EasyTAG">
-                            <img src="/img/apps/easytag.svg" alt="EasyTAG" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="TeamViewer">
-                            <img src="/img/apps/teamviewer.svg" alt="TeamViewer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Diagrams.net">
-                            <img src="/img/apps/draw-io.svg" alt="Diagrams.net" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Prism Launcher">
-                            <img src="/img/apps/prismlauncher.svg" alt="Prism Launcher" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Clementine">
-                            <img src="/img/apps/clementine.svg" alt="Clementine" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Java">
-                            <img src="/img/apps/java.svg" alt="Java" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Darktable">
-                            <img src="/img/apps/darktable.svg" alt="Darktable" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="CLion">
-                            <img src="/img/apps/clion.svg" alt="CLion" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="gPodder">
-                            <img src="/img/apps/gpodder.svg" alt="gPodder" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Zoom">
-                            <img src="/img/apps/zoom.svg" alt="Zoom" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Master PDF Editor">
-                            <img src="/img/apps/masterpdfeditor.svg" alt="Master PDF Editor" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="qBittorrent">
-                            <img src="/img/apps/qbittorrent.svg" alt="qBittorrent" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Vivaldi">
-                            <img src="/img/apps/vivaldi.svg" alt="Vivaldi" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LastPass">
-                            <img src="/img/apps/lastpass.svg" alt="LastPass" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="D&#xE9;j&#xE0; Dup">
+                            <img src="/img/apps/deja-dup.svg" alt="D&#xE9;j&#xE0; Dup" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="K3b">
                             <img src="/img/apps/k3b.svg" alt="K3b" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Dropbox">
-                            <img src="/img/apps/dropbox.svg" alt="Dropbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Baidu Netdisk">
-                            <img src="/img/apps/baidunetdisk.svg" alt="Baidu Netdisk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Google Earth">
-                            <img src="/img/apps/google-earth.svg" alt="Google Earth" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Bitwig Studio">
-                            <img src="/img/apps/bitwig-studio.svg" alt="Bitwig Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Neovim">
-                            <img src="/img/apps/neovim.svg" alt="Neovim" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Minecraft">
-                            <img src="/img/apps/minecraft.svg" alt="Minecraft" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Bitwarden">
-                            <img src="/img/apps/bitwarden.svg" alt="Bitwarden" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Inkscape">
-                            <img src="/img/apps/inkscape.svg" alt="Inkscape" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GoLand">
-                            <img src="/img/apps/goland.svg" alt="GoLand" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Steam">
-                            <img src="/img/apps/steam.svg" alt="Steam" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Git">
-                            <img src="/img/apps/git.svg" alt="Git" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Flatseal">
-                            <img src="/img/apps/flatseal.svg" alt="Flatseal" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WeChat">
-                            <img src="/img/apps/wechat.svg" alt="WeChat" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Slack">
-                            <img src="/img/apps/slack.svg" alt="Slack" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QQ">
-                            <img src="/img/apps/qq.svg" alt="QQ" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="DingTalk">
+                            <img src="/img/apps/dingtalk.svg" alt="DingTalk" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Postman">
                             <img src="/img/apps/postman.svg" alt="Postman" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="GUFW">
-                            <img src="/img/apps/gufw.svg" alt="GUFW" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Rider">
+                            <img src="/img/apps/rider.svg" alt="Rider" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Liferea">
-                            <img src="/img/apps/liferea.svg" alt="Liferea" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Spotify">
+                            <img src="/img/apps/spotify-client.svg" alt="Spotify" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Simple Screen Recorder">
-                            <img src="/img/apps/simplescreenrecorder.svg" alt="Simple Screen Recorder" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Syncthing-GTK">
+                            <img src="/img/apps/syncthing-gtk.svg" alt="Syncthing-GTK" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Transmission">
-                            <img src="/img/apps/transmission.svg" alt="Transmission" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Darktable">
+                            <img src="/img/apps/darktable.svg" alt="Darktable" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Kodi">
-                            <img src="/img/apps/kodi.svg" alt="Kodi" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Wireshark">
+                            <img src="/img/apps/wireshark.svg" alt="Wireshark" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Caffeine">
-                            <img src="/img/apps/caffeine.svg" alt="Caffeine" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Zoom">
+                            <img src="/img/apps/zoom.svg" alt="Zoom" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Clementine">
+                            <img src="/img/apps/clementine.svg" alt="Clementine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LocalSend">
+                            <img src="/img/apps/localsend.svg" alt="LocalSend" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dia">
+                            <img src="/img/apps/dia.svg" alt="Dia" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Simplenote">
+                            <img src="/img/apps/simplenote.svg" alt="Simplenote" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WhatsApp">
+                            <img src="/img/apps/whatsapp.svg" alt="WhatsApp" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="AbiWord">
+                            <img src="/img/apps/abiword.svg" alt="AbiWord" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="GitKraken">
                             <img src="/img/apps/gitkraken.svg" alt="GitKraken" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="VeraCrypt">
-                            <img src="/img/apps/veracrypt.svg" alt="VeraCrypt" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Scribus">
+                            <img src="/img/apps/scribus.svg" alt="Scribus" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Writer">
-                            <img src="/img/apps/libreoffice-writer.svg" alt="LibreOffice Writer" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="QQ Music">
+                            <img src="/img/apps/qqmusic.svg" alt="QQ Music" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Obsidian">
-                            <img src="/img/apps/obsidian.svg" alt="Obsidian" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Jellyfin">
+                            <img src="/img/apps/jellyfin.svg" alt="Jellyfin" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Microsoft Edge">
-                            <img src="/img/apps/microsoft-edge.svg" alt="Microsoft Edge" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Clash Verge">
+                            <img src="/img/apps/clash-verge.svg" alt="Clash Verge" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="UNetbootin">
-                            <img src="/img/apps/unetbootin.svg" alt="UNetbootin" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="FreeTube">
+                            <img src="/img/apps/freetube.svg" alt="FreeTube" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Telegram">
-                            <img src="/img/apps/telegram.svg" alt="Telegram" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GitHub">
-                            <img src="/img/apps/github.svg" alt="GitHub" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Joplin">
+                            <img src="/img/apps/joplin.svg" alt="Joplin" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="WPS Office">
                             <img src="/img/apps/wps-office-wpsmain.svg" alt="WPS Office" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Dota 2">
-                            <img src="/img/apps/dota2.svg" alt="Dota 2" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="KiCad">
+                            <img src="/img/apps/kicad.svg" alt="KiCad" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Chromium">
-                            <img src="/img/apps/chromium.svg" alt="Chromium" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="GNS3">
+                            <img src="/img/apps/gns3.svg" alt="GNS3" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Pidgin">
-                            <img src="/img/apps/pidgin.svg" alt="Pidgin" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Liferea">
+                            <img src="/img/apps/liferea.svg" alt="Liferea" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="VirtualBox">
-                            <img src="/img/apps/virtualbox.svg" alt="VirtualBox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Docker">
+                            <img src="/img/apps/docker.svg" alt="Docker" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="ScummVM">
-                            <img src="/img/apps/scummvm.svg" alt="ScummVM" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="RStudio">
-                            <img src="/img/apps/rstudio.svg" alt="RStudio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Ardour">
-                            <img src="/img/apps/ardour.svg" alt="Ardour" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MySQL Workbench">
-                            <img src="/img/apps/mysql-workbench.svg" alt="MySQL Workbench" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Barrier">
-                            <img src="/img/apps/barrier.svg" alt="Barrier" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Balean Etcher">
-                            <img src="/img/apps/etcher.svg" alt="Balean Etcher" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="VMware Workstation">
+                            <img src="/img/apps/vmware-workstation.svg" alt="VMware Workstation" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Eclipse">
                             <img src="/img/apps/eclipse.svg" alt="Eclipse" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="DOSBox">
-                            <img src="/img/apps/dosbox.svg" alt="DOSBox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Git">
+                            <img src="/img/apps/git.svg" alt="Git" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Alacritty">
-                            <img src="/img/apps/alacritty.svg" alt="Alacritty" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Google Chrome">
+                            <img src="/img/apps/google-chrome.svg" alt="Google Chrome" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="RubyMine">
-                            <img src="/img/apps/rubymine.svg" alt="RubyMine" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Baidu Netdisk">
+                            <img src="/img/apps/baidunetdisk.svg" alt="Baidu Netdisk" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Waterfox">
-                            <img src="/img/apps/waterfox.svg" alt="Waterfox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="QQ">
+                            <img src="/img/apps/qq.svg" alt="QQ" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Atom">
-                            <img src="/img/apps/atom.svg" alt="Atom" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Signal">
+                            <img src="/img/apps/signal-desktop.svg" alt="Signal" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dropbox">
+                            <img src="/img/apps/dropbox.svg" alt="Dropbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GoLand">
+                            <img src="/img/apps/goland.svg" alt="GoLand" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Jupyter">
+                            <img src="/img/apps/jupyter.svg" alt="Jupyter" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Shotcut">
+                            <img src="/img/apps/shotcut.svg" alt="Shotcut" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Arduino IDE">
+                            <img src="/img/apps/arduino.svg" alt="Arduino IDE" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="IntelliJ IDEA">
+                            <img src="/img/apps/idea.svg" alt="IntelliJ IDEA" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Transmission">
+                            <img src="/img/apps/transmission.svg" alt="Transmission" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Opera">
+                            <img src="/img/apps/opera.svg" alt="Opera" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VirtualBox">
+                            <img src="/img/apps/virtualbox.svg" alt="VirtualBox" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Audacity">
                             <img src="/img/apps/audacity.svg" alt="Audacity" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="LMMS">
-                            <img src="/img/apps/lmms.svg" alt="LMMS" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Stacer">
+                            <img src="/img/apps/stacer.svg" alt="Stacer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="TeamViewer">
+                            <img src="/img/apps/teamviewer.svg" alt="TeamViewer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="File Roller">
+                            <img src="/img/apps/file-roller.svg" alt="File Roller" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Steam">
+                            <img src="/img/apps/steam.svg" alt="Steam" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="CLion">
+                            <img src="/img/apps/clion.svg" alt="CLion" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WeChat">
+                            <img src="/img/apps/wechat.svg" alt="WeChat" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="qBittorrent">
+                            <img src="/img/apps/qbittorrent.svg" alt="qBittorrent" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Vim">
+                            <img src="/img/apps/vim.svg" alt="Vim" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Remmina">
+                            <img src="/img/apps/remmina.svg" alt="Remmina" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dota 2">
+                            <img src="/img/apps/dota2.svg" alt="Dota 2" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Calc">
+                            <img src="/img/apps/libreoffice-calc.svg" alt="LibreOffice Calc" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Google Earth">
+                            <img src="/img/apps/google-earth.svg" alt="Google Earth" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WPS Office">
+                            <img src="/img/apps/wps-office-kingsoft.svg" alt="WPS Office" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Deluge">
+                            <img src="/img/apps/deluge.svg" alt="Deluge" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="KeePassXC">
+                            <img src="/img/apps/keepassxc.svg" alt="KeePassXC" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Code::Blocks">
+                            <img src="/img/apps/codeblocks.svg" alt="Code::Blocks" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Anbox">
+                            <img src="/img/apps/anbox.svg" alt="Anbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Jami">
+                            <img src="/img/apps/jami.svg" alt="Jami" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RStudio">
+                            <img src="/img/apps/rstudio.svg" alt="RStudio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Prism Launcher">
+                            <img src="/img/apps/prismlauncher.svg" alt="Prism Launcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Telegram">
+                            <img src="/img/apps/telegram.svg" alt="Telegram" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="EasyTAG">
+                            <img src="/img/apps/easytag.svg" alt="EasyTAG" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GitHub">
+                            <img src="/img/apps/github.svg" alt="GitHub" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Notion">
+                            <img src="/img/apps/notion.svg" alt="Notion" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Obsidian">
+                            <img src="/img/apps/obsidian.svg" alt="Obsidian" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Meld">
+                            <img src="/img/apps/meld.svg" alt="Meld" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RetroArch">
+                            <img src="/img/apps/retroarch.svg" alt="RetroArch" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="pgAdmin">
+                            <img src="/img/apps/pgadmin.svg" alt="pgAdmin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Virt-Manager">
+                            <img src="/img/apps/virt-manager.svg" alt="Virt-Manager" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DOSBox">
+                            <img src="/img/apps/dosbox.svg" alt="DOSBox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Minecraft">
+                            <img src="/img/apps/minecraft.svg" alt="Minecraft" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Todoist">
+                            <img src="/img/apps/todoist.svg" alt="Todoist" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Zotero">
+                            <img src="/img/apps/zotero.svg" alt="Zotero" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MuseScore">
+                            <img src="/img/apps/musescore.svg" alt="MuseScore" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Timeshift">
+                            <img src="/img/apps/timeshift.svg" alt="Timeshift" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="7-Zip">
+                            <img src="/img/apps/7zip.svg" alt="7-Zip" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Waterfox">
+                            <img src="/img/apps/waterfox.svg" alt="Waterfox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="PyCharm">
+                            <img src="/img/apps/pycharm.svg" alt="PyCharm" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Slack">
+                            <img src="/img/apps/slack.svg" alt="Slack" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Caffeine">
+                            <img src="/img/apps/caffeine.svg" alt="Caffeine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Barrier">
+                            <img src="/img/apps/barrier.svg" alt="Barrier" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Heroic Games Launcher">
+                            <img src="/img/apps/heroic.svg" alt="Heroic Games Launcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Ardour">
+                            <img src="/img/apps/ardour.svg" alt="Ardour" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="OpenShot">
+                            <img src="/img/apps/openshot.svg" alt="OpenShot" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Thunderbird">
+                            <img src="/img/apps/thunderbird.svg" alt="Thunderbird" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="OBS Studio">
+                            <img src="/img/apps/obs.svg" alt="OBS Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Balean Etcher">
+                            <img src="/img/apps/etcher.svg" alt="Balean Etcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Beyond Compare">
+                            <img src="/img/apps/bcompare.svg" alt="Beyond Compare" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreCAD">
+                            <img src="/img/apps/librecad.svg" alt="LibreCAD" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Inkscape">
+                            <img src="/img/apps/inkscape.svg" alt="Inkscape" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Aegisub">
+                            <img src="/img/apps/aegisub.svg" alt="Aegisub" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="bauh">
+                            <img src="/img/apps/bauh.svg" alt="bauh" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Audacious">
+                            <img src="/img/apps/audacious.svg" alt="Audacious" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Writer">
+                            <img src="/img/apps/libreoffice-writer.svg" alt="LibreOffice Writer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LastPass">
+                            <img src="/img/apps/lastpass.svg" alt="LastPass" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Alacritty">
+                            <img src="/img/apps/alacritty.svg" alt="Alacritty" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="ScummVM">
+                            <img src="/img/apps/scummvm.svg" alt="ScummVM" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GnuCash">
+                            <img src="/img/apps/gnucash-icon.svg" alt="GnuCash" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Qt Creator">
+                            <img src="/img/apps/qtcreator.svg" alt="Qt Creator" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Atom">
+                            <img src="/img/apps/atom.svg" alt="Atom" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Krusader">
+                            <img src="/img/apps/krusader-user.svg" alt="Krusader" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Factorio">
+                            <img src="/img/apps/factorio.svg" alt="Factorio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Kdenlive">
+                            <img src="/img/apps/kdenlive.svg" alt="Kdenlive" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Impress">
+                            <img src="/img/apps/libreoffice-impress.svg" alt="LibreOffice Impress" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Disk Usage Analyzer">
+                            <img src="/img/apps/baobab.svg" alt="Disk Usage Analyzer" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Skype">
                             <img src="/img/apps/skype.svg" alt="Skype" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Audacious">
-                            <img src="/img/apps/audacious.svg" alt="Audacious" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="AnyDesk">
+                            <img src="/img/apps/anydesk.svg" alt="AnyDesk" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VLC">
+                            <img src="/img/apps/vlc.svg" alt="VLC" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Anki">
+                            <img src="/img/apps/anki.svg" alt="Anki" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="gPodder">
+                            <img src="/img/apps/gpodder.svg" alt="gPodder" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DataGrip">
+                            <img src="/img/apps/datagrip.svg" alt="DataGrip" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="digiKam">
+                            <img src="/img/apps/digikam.svg" alt="digiKam" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Firefox">
+                            <img src="/img/apps/firefox.svg" alt="Firefox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MPV">
+                            <img src="/img/apps/mpv.svg" alt="MPV" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GUFW">
+                            <img src="/img/apps/gufw.svg" alt="GUFW" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Neovim">
+                            <img src="/img/apps/neovim.svg" alt="Neovim" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Kodi">
+                            <img src="/img/apps/kodi.svg" alt="Kodi" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WebStorm">
+                            <img src="/img/apps/webstorm.svg" alt="WebStorm" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RubyMine">
+                            <img src="/img/apps/rubymine.svg" alt="RubyMine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Rhythmbox">
+                            <img src="/img/apps/rhythmbox.svg" alt="Rhythmbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Android Studio">
+                            <img src="/img/apps/android-studio.svg" alt="Android Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Flatseal">
+                            <img src="/img/apps/flatseal.svg" alt="Flatseal" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="QGIS">
+                            <img src="/img/apps/qgis.svg" alt="QGIS" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VeraCrypt">
+                            <img src="/img/apps/veracrypt.svg" alt="VeraCrypt" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Emacs">
+                            <img src="/img/apps/emacs.svg" alt="Emacs" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Logseq">
+                            <img src="/img/apps/logseq.svg" alt="Logseq" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Brave">
+                            <img src="/img/apps/brave.svg" alt="Brave" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Typora">
+                            <img src="/img/apps/typora.svg" alt="Typora" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Java">
+                            <img src="/img/apps/java.svg" alt="Java" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="aMule">
+                            <img src="/img/apps/amule.svg" alt="aMule" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="HandBrake">
+                            <img src="/img/apps/hb-icon.svg" alt="HandBrake" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Visual Studio Code">
+                            <img src="/img/apps/visual-studio-code.svg" alt="Visual Studio Code" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Bitwig Studio">
+                            <img src="/img/apps/bitwig-studio.svg" alt="Bitwig Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VSCodium">
+                            <img src="/img/apps/vscodium.svg" alt="VSCodium" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GParted">
+                            <img src="/img/apps/gparted.svg" alt="GParted" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Okular">
+                            <img src="/img/apps/okular.svg" alt="Okular" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Sublime Text">
+                            <img src="/img/apps/sublime-text.svg" alt="Sublime Text" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Geany">
+                            <img src="/img/apps/geany.svg" alt="Geany" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DBeaver">
+                            <img src="/img/apps/dbeaver.svg" alt="DBeaver" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="XMind">
+                            <img src="/img/apps/xmind.svg" alt="XMind" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="UNetbootin">
+                            <img src="/img/apps/unetbootin.svg" alt="UNetbootin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Element">
+                            <img src="/img/apps/element-desktop.svg" alt="Element" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dolphin Emulator">
+                            <img src="/img/apps/dolphin-emu.svg" alt="Dolphin Emulator" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Python">
+                            <img src="/img/apps/python.svg" alt="Python" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Fritzing">
+                            <img src="/img/apps/fritzing.svg" alt="Fritzing" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Pidgin">
+                            <img src="/img/apps/pidgin.svg" alt="Pidgin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Mixxx">
+                            <img src="/img/apps/mixxx.svg" alt="Mixxx" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Flameshot">
+                            <img src="/img/apps/flameshot.svg" alt="Flameshot" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Simple Screen Recorder">
+                            <img src="/img/apps/simplescreenrecorder.svg" alt="Simple Screen Recorder" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice">
+                            <img src="/img/apps/libreoffice.svg" alt="LibreOffice" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Bitwarden">
+                            <img src="/img/apps/bitwarden.svg" alt="Bitwarden" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="BleachBit">
+                            <img src="/img/apps/bleachbit.svg" alt="BleachBit" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="0 A.D.">
+                            <img src="/img/apps/0ad.svg" alt="0 A.D." loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="FileZilla">
+                            <img src="/img/apps/filezilla.svg" alt="FileZilla" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GNOME Boxes">
+                            <img src="/img/apps/gnome-boxes.svg" alt="GNOME Boxes" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Chromium">
+                            <img src="/img/apps/chromium.svg" alt="Chromium" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Insomnia">
+                            <img src="/img/apps/insomnia.svg" alt="Insomnia" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MySQL Workbench">
+                            <img src="/img/apps/mysql-workbench.svg" alt="MySQL Workbench" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Master PDF Editor">
+                            <img src="/img/apps/masterpdfeditor.svg" alt="Master PDF Editor" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Yuzu">
+                            <img src="/img/apps/yuzu.svg" alt="Yuzu" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Cheese">
+                            <img src="/img/apps/cheese.svg" alt="Cheese" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Microsoft Edge">
+                            <img src="/img/apps/microsoft-edge.svg" alt="Microsoft Edge" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LMMS">
+                            <img src="/img/apps/lmms.svg" alt="LMMS" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GIMP">
+                            <img src="/img/apps/gimp.svg" alt="GIMP" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Krita">
+                            <img src="/img/apps/calligrakrita.svg" alt="Krita" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Blender">
+                            <img src="/img/apps/blender.svg" alt="Blender" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Diagrams.net">
+                            <img src="/img/apps/draw-io.svg" alt="Diagrams.net" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Discord">
+                            <img src="/img/apps/discord.svg" alt="Discord" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Figma">
+                            <img src="/img/apps/figma.svg" alt="Figma" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DeaDBeeF">
+                            <img src="/img/apps/deadbeef.svg" alt="DeaDBeeF" loading="lazy" />
                         </div>
                 </div>
 
                 <div class="app-wall-grid" aria-hidden="true">
-                        <div class="app-icon-wrapper" data-name="aMule">
-                            <img src="/img/apps/amule.svg" alt="aMule" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Code::Blocks">
-                            <img src="/img/apps/codeblocks.svg" alt="Code::Blocks" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Blender">
-                            <img src="/img/apps/blender.svg" alt="Blender" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="D&#xE9;j&#xE0; Dup">
-                            <img src="/img/apps/deja-dup.svg" alt="D&#xE9;j&#xE0; Dup" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Krita">
-                            <img src="/img/apps/calligrakrita.svg" alt="Krita" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="OBS Studio">
-                            <img src="/img/apps/obs.svg" alt="OBS Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="pgAdmin">
-                            <img src="/img/apps/pgadmin.svg" alt="pgAdmin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="FreeTube">
-                            <img src="/img/apps/freetube.svg" alt="FreeTube" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Qt Creator">
-                            <img src="/img/apps/qtcreator.svg" alt="Qt Creator" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Meld">
-                            <img src="/img/apps/meld.svg" alt="Meld" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WhatsApp">
-                            <img src="/img/apps/whatsapp.svg" alt="WhatsApp" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jami">
-                            <img src="/img/apps/jami.svg" alt="Jami" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Vim">
-                            <img src="/img/apps/vim.svg" alt="Vim" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GNOME Boxes">
-                            <img src="/img/apps/gnome-boxes.svg" alt="GNOME Boxes" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Dolphin Emulator">
-                            <img src="/img/apps/dolphin-emu.svg" alt="Dolphin Emulator" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jupyter">
-                            <img src="/img/apps/jupyter.svg" alt="Jupyter" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Disk Usage Analyzer">
-                            <img src="/img/apps/baobab.svg" alt="Disk Usage Analyzer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Todoist">
-                            <img src="/img/apps/todoist.svg" alt="Todoist" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GnuCash">
-                            <img src="/img/apps/gnucash-icon.svg" alt="GnuCash" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Google Chrome">
-                            <img src="/img/apps/google-chrome.svg" alt="Google Chrome" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Anbox">
-                            <img src="/img/apps/anbox.svg" alt="Anbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VLC">
-                            <img src="/img/apps/vlc.svg" alt="VLC" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Aegisub">
-                            <img src="/img/apps/aegisub.svg" alt="Aegisub" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Visual Studio Code">
-                            <img src="/img/apps/visual-studio-code.svg" alt="Visual Studio Code" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DingTalk">
-                            <img src="/img/apps/dingtalk.svg" alt="DingTalk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Firefox">
-                            <img src="/img/apps/firefox.svg" alt="Firefox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="FileZilla">
-                            <img src="/img/apps/filezilla.svg" alt="FileZilla" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="XMind">
-                            <img src="/img/apps/xmind.svg" alt="XMind" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QQ Music">
-                            <img src="/img/apps/qqmusic.svg" alt="QQ Music" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Cheese">
-                            <img src="/img/apps/cheese.svg" alt="Cheese" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Clash Verge">
-                            <img src="/img/apps/clash-verge.svg" alt="Clash Verge" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Shotcut">
-                            <img src="/img/apps/shotcut.svg" alt="Shotcut" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GNS3">
-                            <img src="/img/apps/gns3.svg" alt="GNS3" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="IntelliJ IDEA">
-                            <img src="/img/apps/idea.svg" alt="IntelliJ IDEA" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Anki">
-                            <img src="/img/apps/anki.svg" alt="Anki" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Virt-Manager">
-                            <img src="/img/apps/virt-manager.svg" alt="Virt-Manager" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Beyond Compare">
-                            <img src="/img/apps/bcompare.svg" alt="Beyond Compare" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="digiKam">
-                            <img src="/img/apps/digikam.svg" alt="digiKam" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Sublime Text">
-                            <img src="/img/apps/sublime-text.svg" alt="Sublime Text" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="File Roller">
-                            <img src="/img/apps/file-roller.svg" alt="File Roller" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Figma">
-                            <img src="/img/apps/figma.svg" alt="Figma" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreCAD">
-                            <img src="/img/apps/librecad.svg" alt="LibreCAD" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Android Studio">
-                            <img src="/img/apps/android-studio.svg" alt="Android Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice">
-                            <img src="/img/apps/libreoffice.svg" alt="LibreOffice" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Thunderbird">
-                            <img src="/img/apps/thunderbird.svg" alt="Thunderbird" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Timeshift">
-                            <img src="/img/apps/timeshift.svg" alt="Timeshift" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Flameshot">
-                            <img src="/img/apps/flameshot.svg" alt="Flameshot" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Impress">
-                            <img src="/img/apps/libreoffice-impress.svg" alt="LibreOffice Impress" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Rider">
-                            <img src="/img/apps/rider.svg" alt="Rider" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QGIS">
-                            <img src="/img/apps/qgis.svg" alt="QGIS" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VMware Workstation">
-                            <img src="/img/apps/vmware-workstation.svg" alt="VMware Workstation" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Scribus">
-                            <img src="/img/apps/scribus.svg" alt="Scribus" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LocalSend">
-                            <img src="/img/apps/localsend.svg" alt="LocalSend" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="HandBrake">
-                            <img src="/img/apps/hb-icon.svg" alt="HandBrake" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="PyCharm">
-                            <img src="/img/apps/pycharm.svg" alt="PyCharm" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Docker">
-                            <img src="/img/apps/docker.svg" alt="Docker" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="bauh">
-                            <img src="/img/apps/bauh.svg" alt="bauh" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GParted">
-                            <img src="/img/apps/gparted.svg" alt="GParted" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Notion">
-                            <img src="/img/apps/notion.svg" alt="Notion" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="AnyDesk">
-                            <img src="/img/apps/anydesk.svg" alt="AnyDesk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Geany">
-                            <img src="/img/apps/geany.svg" alt="Geany" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Yuzu">
-                            <img src="/img/apps/yuzu.svg" alt="Yuzu" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WebStorm">
-                            <img src="/img/apps/webstorm.svg" alt="WebStorm" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Python">
-                            <img src="/img/apps/python.svg" alt="Python" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Dia">
-                            <img src="/img/apps/dia.svg" alt="Dia" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="7-Zip">
-                            <img src="/img/apps/7zip.svg" alt="7-Zip" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Logseq">
-                            <img src="/img/apps/logseq.svg" alt="Logseq" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="OpenShot">
-                            <img src="/img/apps/openshot.svg" alt="OpenShot" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="0 A.D.">
-                            <img src="/img/apps/0ad.svg" alt="0 A.D." loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Typora">
-                            <img src="/img/apps/typora.svg" alt="Typora" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Simplenote">
-                            <img src="/img/apps/simplenote.svg" alt="Simplenote" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Brave">
-                            <img src="/img/apps/brave.svg" alt="Brave" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MuseScore">
-                            <img src="/img/apps/musescore.svg" alt="MuseScore" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Discord">
-                            <img src="/img/apps/discord.svg" alt="Discord" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WPS Office">
-                            <img src="/img/apps/wps-office-kingsoft.svg" alt="WPS Office" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Zotero">
-                            <img src="/img/apps/zotero.svg" alt="Zotero" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="KeePassXC">
-                            <img src="/img/apps/keepassxc.svg" alt="KeePassXC" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Kdenlive">
-                            <img src="/img/apps/kdenlive.svg" alt="Kdenlive" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Fritzing">
-                            <img src="/img/apps/fritzing.svg" alt="Fritzing" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Opera">
-                            <img src="/img/apps/opera.svg" alt="Opera" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Joplin">
-                            <img src="/img/apps/joplin.svg" alt="Joplin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Insomnia">
-                            <img src="/img/apps/insomnia.svg" alt="Insomnia" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Deluge">
-                            <img src="/img/apps/deluge.svg" alt="Deluge" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Wireshark">
-                            <img src="/img/apps/wireshark.svg" alt="Wireshark" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Factorio">
-                            <img src="/img/apps/factorio.svg" alt="Factorio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Calc">
-                            <img src="/img/apps/libreoffice-calc.svg" alt="LibreOffice Calc" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="RetroArch">
-                            <img src="/img/apps/retroarch.svg" alt="RetroArch" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MPV">
-                            <img src="/img/apps/mpv.svg" alt="MPV" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Stacer">
-                            <img src="/img/apps/stacer.svg" alt="Stacer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DataGrip">
-                            <img src="/img/apps/datagrip.svg" alt="DataGrip" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Jellyfin">
-                            <img src="/img/apps/jellyfin.svg" alt="Jellyfin" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Syncthing-GTK">
-                            <img src="/img/apps/syncthing-gtk.svg" alt="Syncthing-GTK" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Heroic Games Launcher">
-                            <img src="/img/apps/heroic.svg" alt="Heroic Games Launcher" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Spotify">
-                            <img src="/img/apps/spotify-client.svg" alt="Spotify" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="BleachBit">
-                            <img src="/img/apps/bleachbit.svg" alt="BleachBit" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Emacs">
-                            <img src="/img/apps/emacs.svg" alt="Emacs" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Remmina">
-                            <img src="/img/apps/remmina.svg" alt="Remmina" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Rhythmbox">
-                            <img src="/img/apps/rhythmbox.svg" alt="Rhythmbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Arduino IDE">
-                            <img src="/img/apps/arduino.svg" alt="Arduino IDE" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Signal">
-                            <img src="/img/apps/signal-desktop.svg" alt="Signal" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Element">
-                            <img src="/img/apps/element-desktop.svg" alt="Element" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Mixxx">
-                            <img src="/img/apps/mixxx.svg" alt="Mixxx" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GIMP">
-                            <img src="/img/apps/gimp.svg" alt="GIMP" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="KiCad">
-                            <img src="/img/apps/kicad.svg" alt="KiCad" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Krusader">
-                            <img src="/img/apps/krusader-user.svg" alt="Krusader" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="AbiWord">
-                            <img src="/img/apps/abiword.svg" alt="AbiWord" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DeaDBeeF">
-                            <img src="/img/apps/deadbeef.svg" alt="DeaDBeeF" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Okular">
-                            <img src="/img/apps/okular.svg" alt="Okular" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="DBeaver">
-                            <img src="/img/apps/dbeaver.svg" alt="DBeaver" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="VSCodium">
-                            <img src="/img/apps/vscodium.svg" alt="VSCodium" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Vivaldi">
+                            <img src="/img/apps/vivaldi.svg" alt="Vivaldi" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Calibre">
                             <img src="/img/apps/calibre-gui.svg" alt="Calibre" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="EasyTAG">
-                            <img src="/img/apps/easytag.svg" alt="EasyTAG" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="TeamViewer">
-                            <img src="/img/apps/teamviewer.svg" alt="TeamViewer" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Diagrams.net">
-                            <img src="/img/apps/draw-io.svg" alt="Diagrams.net" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Prism Launcher">
-                            <img src="/img/apps/prismlauncher.svg" alt="Prism Launcher" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Clementine">
-                            <img src="/img/apps/clementine.svg" alt="Clementine" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Java">
-                            <img src="/img/apps/java.svg" alt="Java" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Darktable">
-                            <img src="/img/apps/darktable.svg" alt="Darktable" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="CLion">
-                            <img src="/img/apps/clion.svg" alt="CLion" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="gPodder">
-                            <img src="/img/apps/gpodder.svg" alt="gPodder" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Zoom">
-                            <img src="/img/apps/zoom.svg" alt="Zoom" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Master PDF Editor">
-                            <img src="/img/apps/masterpdfeditor.svg" alt="Master PDF Editor" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="qBittorrent">
-                            <img src="/img/apps/qbittorrent.svg" alt="qBittorrent" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Vivaldi">
-                            <img src="/img/apps/vivaldi.svg" alt="Vivaldi" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="LastPass">
-                            <img src="/img/apps/lastpass.svg" alt="LastPass" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="D&#xE9;j&#xE0; Dup">
+                            <img src="/img/apps/deja-dup.svg" alt="D&#xE9;j&#xE0; Dup" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="K3b">
                             <img src="/img/apps/k3b.svg" alt="K3b" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Dropbox">
-                            <img src="/img/apps/dropbox.svg" alt="Dropbox" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Baidu Netdisk">
-                            <img src="/img/apps/baidunetdisk.svg" alt="Baidu Netdisk" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Google Earth">
-                            <img src="/img/apps/google-earth.svg" alt="Google Earth" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Bitwig Studio">
-                            <img src="/img/apps/bitwig-studio.svg" alt="Bitwig Studio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Neovim">
-                            <img src="/img/apps/neovim.svg" alt="Neovim" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Minecraft">
-                            <img src="/img/apps/minecraft.svg" alt="Minecraft" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Bitwarden">
-                            <img src="/img/apps/bitwarden.svg" alt="Bitwarden" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Inkscape">
-                            <img src="/img/apps/inkscape.svg" alt="Inkscape" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GoLand">
-                            <img src="/img/apps/goland.svg" alt="GoLand" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Steam">
-                            <img src="/img/apps/steam.svg" alt="Steam" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Git">
-                            <img src="/img/apps/git.svg" alt="Git" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Flatseal">
-                            <img src="/img/apps/flatseal.svg" alt="Flatseal" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="WeChat">
-                            <img src="/img/apps/wechat.svg" alt="WeChat" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Slack">
-                            <img src="/img/apps/slack.svg" alt="Slack" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="QQ">
-                            <img src="/img/apps/qq.svg" alt="QQ" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="DingTalk">
+                            <img src="/img/apps/dingtalk.svg" alt="DingTalk" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Postman">
                             <img src="/img/apps/postman.svg" alt="Postman" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="GUFW">
-                            <img src="/img/apps/gufw.svg" alt="GUFW" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Rider">
+                            <img src="/img/apps/rider.svg" alt="Rider" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Liferea">
-                            <img src="/img/apps/liferea.svg" alt="Liferea" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Spotify">
+                            <img src="/img/apps/spotify-client.svg" alt="Spotify" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Simple Screen Recorder">
-                            <img src="/img/apps/simplescreenrecorder.svg" alt="Simple Screen Recorder" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Syncthing-GTK">
+                            <img src="/img/apps/syncthing-gtk.svg" alt="Syncthing-GTK" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Transmission">
-                            <img src="/img/apps/transmission.svg" alt="Transmission" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Darktable">
+                            <img src="/img/apps/darktable.svg" alt="Darktable" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Kodi">
-                            <img src="/img/apps/kodi.svg" alt="Kodi" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Wireshark">
+                            <img src="/img/apps/wireshark.svg" alt="Wireshark" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Caffeine">
-                            <img src="/img/apps/caffeine.svg" alt="Caffeine" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Zoom">
+                            <img src="/img/apps/zoom.svg" alt="Zoom" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Clementine">
+                            <img src="/img/apps/clementine.svg" alt="Clementine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LocalSend">
+                            <img src="/img/apps/localsend.svg" alt="LocalSend" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dia">
+                            <img src="/img/apps/dia.svg" alt="Dia" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Simplenote">
+                            <img src="/img/apps/simplenote.svg" alt="Simplenote" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WhatsApp">
+                            <img src="/img/apps/whatsapp.svg" alt="WhatsApp" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="AbiWord">
+                            <img src="/img/apps/abiword.svg" alt="AbiWord" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="GitKraken">
                             <img src="/img/apps/gitkraken.svg" alt="GitKraken" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="VeraCrypt">
-                            <img src="/img/apps/veracrypt.svg" alt="VeraCrypt" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Scribus">
+                            <img src="/img/apps/scribus.svg" alt="Scribus" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="LibreOffice Writer">
-                            <img src="/img/apps/libreoffice-writer.svg" alt="LibreOffice Writer" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="QQ Music">
+                            <img src="/img/apps/qqmusic.svg" alt="QQ Music" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Obsidian">
-                            <img src="/img/apps/obsidian.svg" alt="Obsidian" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Jellyfin">
+                            <img src="/img/apps/jellyfin.svg" alt="Jellyfin" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Microsoft Edge">
-                            <img src="/img/apps/microsoft-edge.svg" alt="Microsoft Edge" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Clash Verge">
+                            <img src="/img/apps/clash-verge.svg" alt="Clash Verge" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="UNetbootin">
-                            <img src="/img/apps/unetbootin.svg" alt="UNetbootin" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="FreeTube">
+                            <img src="/img/apps/freetube.svg" alt="FreeTube" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Telegram">
-                            <img src="/img/apps/telegram.svg" alt="Telegram" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="GitHub">
-                            <img src="/img/apps/github.svg" alt="GitHub" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Joplin">
+                            <img src="/img/apps/joplin.svg" alt="Joplin" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="WPS Office">
                             <img src="/img/apps/wps-office-wpsmain.svg" alt="WPS Office" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Dota 2">
-                            <img src="/img/apps/dota2.svg" alt="Dota 2" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="KiCad">
+                            <img src="/img/apps/kicad.svg" alt="KiCad" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Chromium">
-                            <img src="/img/apps/chromium.svg" alt="Chromium" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="GNS3">
+                            <img src="/img/apps/gns3.svg" alt="GNS3" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Pidgin">
-                            <img src="/img/apps/pidgin.svg" alt="Pidgin" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Liferea">
+                            <img src="/img/apps/liferea.svg" alt="Liferea" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="VirtualBox">
-                            <img src="/img/apps/virtualbox.svg" alt="VirtualBox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Docker">
+                            <img src="/img/apps/docker.svg" alt="Docker" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="ScummVM">
-                            <img src="/img/apps/scummvm.svg" alt="ScummVM" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="RStudio">
-                            <img src="/img/apps/rstudio.svg" alt="RStudio" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Ardour">
-                            <img src="/img/apps/ardour.svg" alt="Ardour" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="MySQL Workbench">
-                            <img src="/img/apps/mysql-workbench.svg" alt="MySQL Workbench" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Barrier">
-                            <img src="/img/apps/barrier.svg" alt="Barrier" loading="lazy" />
-                        </div>
-                        <div class="app-icon-wrapper" data-name="Balean Etcher">
-                            <img src="/img/apps/etcher.svg" alt="Balean Etcher" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="VMware Workstation">
+                            <img src="/img/apps/vmware-workstation.svg" alt="VMware Workstation" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Eclipse">
                             <img src="/img/apps/eclipse.svg" alt="Eclipse" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="DOSBox">
-                            <img src="/img/apps/dosbox.svg" alt="DOSBox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Git">
+                            <img src="/img/apps/git.svg" alt="Git" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Alacritty">
-                            <img src="/img/apps/alacritty.svg" alt="Alacritty" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Google Chrome">
+                            <img src="/img/apps/google-chrome.svg" alt="Google Chrome" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="RubyMine">
-                            <img src="/img/apps/rubymine.svg" alt="RubyMine" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Baidu Netdisk">
+                            <img src="/img/apps/baidunetdisk.svg" alt="Baidu Netdisk" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Waterfox">
-                            <img src="/img/apps/waterfox.svg" alt="Waterfox" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="QQ">
+                            <img src="/img/apps/qq.svg" alt="QQ" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Atom">
-                            <img src="/img/apps/atom.svg" alt="Atom" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Signal">
+                            <img src="/img/apps/signal-desktop.svg" alt="Signal" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dropbox">
+                            <img src="/img/apps/dropbox.svg" alt="Dropbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GoLand">
+                            <img src="/img/apps/goland.svg" alt="GoLand" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Jupyter">
+                            <img src="/img/apps/jupyter.svg" alt="Jupyter" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Shotcut">
+                            <img src="/img/apps/shotcut.svg" alt="Shotcut" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Arduino IDE">
+                            <img src="/img/apps/arduino.svg" alt="Arduino IDE" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="IntelliJ IDEA">
+                            <img src="/img/apps/idea.svg" alt="IntelliJ IDEA" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Transmission">
+                            <img src="/img/apps/transmission.svg" alt="Transmission" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Opera">
+                            <img src="/img/apps/opera.svg" alt="Opera" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VirtualBox">
+                            <img src="/img/apps/virtualbox.svg" alt="VirtualBox" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Audacity">
                             <img src="/img/apps/audacity.svg" alt="Audacity" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="LMMS">
-                            <img src="/img/apps/lmms.svg" alt="LMMS" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="Stacer">
+                            <img src="/img/apps/stacer.svg" alt="Stacer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="TeamViewer">
+                            <img src="/img/apps/teamviewer.svg" alt="TeamViewer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="File Roller">
+                            <img src="/img/apps/file-roller.svg" alt="File Roller" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Steam">
+                            <img src="/img/apps/steam.svg" alt="Steam" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="CLion">
+                            <img src="/img/apps/clion.svg" alt="CLion" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WeChat">
+                            <img src="/img/apps/wechat.svg" alt="WeChat" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="qBittorrent">
+                            <img src="/img/apps/qbittorrent.svg" alt="qBittorrent" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Vim">
+                            <img src="/img/apps/vim.svg" alt="Vim" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Remmina">
+                            <img src="/img/apps/remmina.svg" alt="Remmina" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dota 2">
+                            <img src="/img/apps/dota2.svg" alt="Dota 2" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Calc">
+                            <img src="/img/apps/libreoffice-calc.svg" alt="LibreOffice Calc" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Google Earth">
+                            <img src="/img/apps/google-earth.svg" alt="Google Earth" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WPS Office">
+                            <img src="/img/apps/wps-office-kingsoft.svg" alt="WPS Office" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Deluge">
+                            <img src="/img/apps/deluge.svg" alt="Deluge" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="KeePassXC">
+                            <img src="/img/apps/keepassxc.svg" alt="KeePassXC" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Code::Blocks">
+                            <img src="/img/apps/codeblocks.svg" alt="Code::Blocks" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Anbox">
+                            <img src="/img/apps/anbox.svg" alt="Anbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Jami">
+                            <img src="/img/apps/jami.svg" alt="Jami" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RStudio">
+                            <img src="/img/apps/rstudio.svg" alt="RStudio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Prism Launcher">
+                            <img src="/img/apps/prismlauncher.svg" alt="Prism Launcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Telegram">
+                            <img src="/img/apps/telegram.svg" alt="Telegram" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="EasyTAG">
+                            <img src="/img/apps/easytag.svg" alt="EasyTAG" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GitHub">
+                            <img src="/img/apps/github.svg" alt="GitHub" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Notion">
+                            <img src="/img/apps/notion.svg" alt="Notion" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Obsidian">
+                            <img src="/img/apps/obsidian.svg" alt="Obsidian" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Meld">
+                            <img src="/img/apps/meld.svg" alt="Meld" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RetroArch">
+                            <img src="/img/apps/retroarch.svg" alt="RetroArch" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="pgAdmin">
+                            <img src="/img/apps/pgadmin.svg" alt="pgAdmin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Virt-Manager">
+                            <img src="/img/apps/virt-manager.svg" alt="Virt-Manager" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DOSBox">
+                            <img src="/img/apps/dosbox.svg" alt="DOSBox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Minecraft">
+                            <img src="/img/apps/minecraft.svg" alt="Minecraft" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Todoist">
+                            <img src="/img/apps/todoist.svg" alt="Todoist" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Zotero">
+                            <img src="/img/apps/zotero.svg" alt="Zotero" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MuseScore">
+                            <img src="/img/apps/musescore.svg" alt="MuseScore" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Timeshift">
+                            <img src="/img/apps/timeshift.svg" alt="Timeshift" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="7-Zip">
+                            <img src="/img/apps/7zip.svg" alt="7-Zip" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Waterfox">
+                            <img src="/img/apps/waterfox.svg" alt="Waterfox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="PyCharm">
+                            <img src="/img/apps/pycharm.svg" alt="PyCharm" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Slack">
+                            <img src="/img/apps/slack.svg" alt="Slack" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Caffeine">
+                            <img src="/img/apps/caffeine.svg" alt="Caffeine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Barrier">
+                            <img src="/img/apps/barrier.svg" alt="Barrier" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Heroic Games Launcher">
+                            <img src="/img/apps/heroic.svg" alt="Heroic Games Launcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Ardour">
+                            <img src="/img/apps/ardour.svg" alt="Ardour" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="OpenShot">
+                            <img src="/img/apps/openshot.svg" alt="OpenShot" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Thunderbird">
+                            <img src="/img/apps/thunderbird.svg" alt="Thunderbird" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="OBS Studio">
+                            <img src="/img/apps/obs.svg" alt="OBS Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Balean Etcher">
+                            <img src="/img/apps/etcher.svg" alt="Balean Etcher" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Beyond Compare">
+                            <img src="/img/apps/bcompare.svg" alt="Beyond Compare" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreCAD">
+                            <img src="/img/apps/librecad.svg" alt="LibreCAD" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Inkscape">
+                            <img src="/img/apps/inkscape.svg" alt="Inkscape" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Aegisub">
+                            <img src="/img/apps/aegisub.svg" alt="Aegisub" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="bauh">
+                            <img src="/img/apps/bauh.svg" alt="bauh" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Audacious">
+                            <img src="/img/apps/audacious.svg" alt="Audacious" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Writer">
+                            <img src="/img/apps/libreoffice-writer.svg" alt="LibreOffice Writer" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LastPass">
+                            <img src="/img/apps/lastpass.svg" alt="LastPass" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Alacritty">
+                            <img src="/img/apps/alacritty.svg" alt="Alacritty" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="ScummVM">
+                            <img src="/img/apps/scummvm.svg" alt="ScummVM" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GnuCash">
+                            <img src="/img/apps/gnucash-icon.svg" alt="GnuCash" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Qt Creator">
+                            <img src="/img/apps/qtcreator.svg" alt="Qt Creator" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Atom">
+                            <img src="/img/apps/atom.svg" alt="Atom" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Krusader">
+                            <img src="/img/apps/krusader-user.svg" alt="Krusader" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Factorio">
+                            <img src="/img/apps/factorio.svg" alt="Factorio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Kdenlive">
+                            <img src="/img/apps/kdenlive.svg" alt="Kdenlive" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice Impress">
+                            <img src="/img/apps/libreoffice-impress.svg" alt="LibreOffice Impress" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Disk Usage Analyzer">
+                            <img src="/img/apps/baobab.svg" alt="Disk Usage Analyzer" loading="lazy" />
                         </div>
                         <div class="app-icon-wrapper" data-name="Skype">
                             <img src="/img/apps/skype.svg" alt="Skype" loading="lazy" />
                         </div>
-                        <div class="app-icon-wrapper" data-name="Audacious">
-                            <img src="/img/apps/audacious.svg" alt="Audacious" loading="lazy" />
+                        <div class="app-icon-wrapper" data-name="AnyDesk">
+                            <img src="/img/apps/anydesk.svg" alt="AnyDesk" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VLC">
+                            <img src="/img/apps/vlc.svg" alt="VLC" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Anki">
+                            <img src="/img/apps/anki.svg" alt="Anki" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="gPodder">
+                            <img src="/img/apps/gpodder.svg" alt="gPodder" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DataGrip">
+                            <img src="/img/apps/datagrip.svg" alt="DataGrip" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="digiKam">
+                            <img src="/img/apps/digikam.svg" alt="digiKam" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Firefox">
+                            <img src="/img/apps/firefox.svg" alt="Firefox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MPV">
+                            <img src="/img/apps/mpv.svg" alt="MPV" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GUFW">
+                            <img src="/img/apps/gufw.svg" alt="GUFW" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Neovim">
+                            <img src="/img/apps/neovim.svg" alt="Neovim" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Kodi">
+                            <img src="/img/apps/kodi.svg" alt="Kodi" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="WebStorm">
+                            <img src="/img/apps/webstorm.svg" alt="WebStorm" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="RubyMine">
+                            <img src="/img/apps/rubymine.svg" alt="RubyMine" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Rhythmbox">
+                            <img src="/img/apps/rhythmbox.svg" alt="Rhythmbox" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Android Studio">
+                            <img src="/img/apps/android-studio.svg" alt="Android Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Flatseal">
+                            <img src="/img/apps/flatseal.svg" alt="Flatseal" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="QGIS">
+                            <img src="/img/apps/qgis.svg" alt="QGIS" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VeraCrypt">
+                            <img src="/img/apps/veracrypt.svg" alt="VeraCrypt" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Emacs">
+                            <img src="/img/apps/emacs.svg" alt="Emacs" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Logseq">
+                            <img src="/img/apps/logseq.svg" alt="Logseq" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Brave">
+                            <img src="/img/apps/brave.svg" alt="Brave" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Typora">
+                            <img src="/img/apps/typora.svg" alt="Typora" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Java">
+                            <img src="/img/apps/java.svg" alt="Java" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="aMule">
+                            <img src="/img/apps/amule.svg" alt="aMule" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="HandBrake">
+                            <img src="/img/apps/hb-icon.svg" alt="HandBrake" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Visual Studio Code">
+                            <img src="/img/apps/visual-studio-code.svg" alt="Visual Studio Code" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Bitwig Studio">
+                            <img src="/img/apps/bitwig-studio.svg" alt="Bitwig Studio" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="VSCodium">
+                            <img src="/img/apps/vscodium.svg" alt="VSCodium" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GParted">
+                            <img src="/img/apps/gparted.svg" alt="GParted" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Okular">
+                            <img src="/img/apps/okular.svg" alt="Okular" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Sublime Text">
+                            <img src="/img/apps/sublime-text.svg" alt="Sublime Text" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Geany">
+                            <img src="/img/apps/geany.svg" alt="Geany" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DBeaver">
+                            <img src="/img/apps/dbeaver.svg" alt="DBeaver" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="XMind">
+                            <img src="/img/apps/xmind.svg" alt="XMind" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="UNetbootin">
+                            <img src="/img/apps/unetbootin.svg" alt="UNetbootin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Element">
+                            <img src="/img/apps/element-desktop.svg" alt="Element" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Dolphin Emulator">
+                            <img src="/img/apps/dolphin-emu.svg" alt="Dolphin Emulator" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Python">
+                            <img src="/img/apps/python.svg" alt="Python" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Fritzing">
+                            <img src="/img/apps/fritzing.svg" alt="Fritzing" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Pidgin">
+                            <img src="/img/apps/pidgin.svg" alt="Pidgin" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Mixxx">
+                            <img src="/img/apps/mixxx.svg" alt="Mixxx" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Flameshot">
+                            <img src="/img/apps/flameshot.svg" alt="Flameshot" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Simple Screen Recorder">
+                            <img src="/img/apps/simplescreenrecorder.svg" alt="Simple Screen Recorder" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LibreOffice">
+                            <img src="/img/apps/libreoffice.svg" alt="LibreOffice" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Bitwarden">
+                            <img src="/img/apps/bitwarden.svg" alt="Bitwarden" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="BleachBit">
+                            <img src="/img/apps/bleachbit.svg" alt="BleachBit" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="0 A.D.">
+                            <img src="/img/apps/0ad.svg" alt="0 A.D." loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="FileZilla">
+                            <img src="/img/apps/filezilla.svg" alt="FileZilla" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GNOME Boxes">
+                            <img src="/img/apps/gnome-boxes.svg" alt="GNOME Boxes" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Chromium">
+                            <img src="/img/apps/chromium.svg" alt="Chromium" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Insomnia">
+                            <img src="/img/apps/insomnia.svg" alt="Insomnia" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="MySQL Workbench">
+                            <img src="/img/apps/mysql-workbench.svg" alt="MySQL Workbench" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Master PDF Editor">
+                            <img src="/img/apps/masterpdfeditor.svg" alt="Master PDF Editor" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Yuzu">
+                            <img src="/img/apps/yuzu.svg" alt="Yuzu" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Cheese">
+                            <img src="/img/apps/cheese.svg" alt="Cheese" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Microsoft Edge">
+                            <img src="/img/apps/microsoft-edge.svg" alt="Microsoft Edge" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="LMMS">
+                            <img src="/img/apps/lmms.svg" alt="LMMS" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="GIMP">
+                            <img src="/img/apps/gimp.svg" alt="GIMP" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Krita">
+                            <img src="/img/apps/calligrakrita.svg" alt="Krita" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Blender">
+                            <img src="/img/apps/blender.svg" alt="Blender" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Diagrams.net">
+                            <img src="/img/apps/draw-io.svg" alt="Diagrams.net" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Discord">
+                            <img src="/img/apps/discord.svg" alt="Discord" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="Figma">
+                            <img src="/img/apps/figma.svg" alt="Figma" loading="lazy" />
+                        </div>
+                        <div class="app-icon-wrapper" data-name="DeaDBeeF">
+                            <img src="/img/apps/deadbeef.svg" alt="DeaDBeeF" loading="lazy" />
                         </div>
                 </div>
             </div>
@@ -1963,8 +1969,8 @@
                         <div class="card bg-dark-glass border-white-10 h-100 hover-lift text-center py-2">
                             <div class="card-body p-2">
                                 <i class="fas fa-unlock text-success mb-2 fs-5"></i>
-                                <div class="text-gray-300 fw-bold" style="font-size: 0.75rem">Unsigned</div>
-                                <div class="text-gray-500">No execution signing or modification restrictions</div>
+                                <div class="text-gray-300 fw-bold" style="font-size: 0.75rem">Full Control</div>
+                                <div class="text-gray-500">Run local scripts and tools freely without OS gatekeeping</div>
                             </div>
                         </div>
                     </div>
@@ -1972,8 +1978,8 @@
                         <div class="card bg-dark-glass border-white-10 h-100 hover-lift text-center py-2">
                             <div class="card-body p-2">
                                 <i class="fas fa-robot text-info mb-2 fs-5"></i>
-                                <div class="text-gray-300 fw-bold" style="font-size: 0.75rem">AI Fix</div>
-                                <div class="text-gray-500">Use natural language AI to automatically fix system and environment issues</div>
+                                <div class="text-gray-300 fw-bold" style="font-size: 0.75rem">AI-Ready CLI</div>
+                                <div class="text-gray-500">Standard Linux shell and tools that coding agents can work with directly</div>
                             </div>
                         </div>
                     </div>
@@ -1989,7 +1995,7 @@
         <div class="mb-5 text-center">
             <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">Reviews</span>
             <h2 class="h1">What users are saying</h2>
-            <p class="text-muted fs-lg">Here's what some of our 2000+ users have to say about working with AnduinOS.
+            <p class="text-muted fs-lg">Here's what users around the world have to say about working with AnduinOS.
             </p>
         </div>
         <div class="d-flex flex-nowrap overflow-auto review-scroll container" style="scrollbar-width: thin; max-width:1770px">
@@ -2208,7 +2214,7 @@
 		<div class="text-center mb-5">
 			<span class="text-uppercase text-primary text-sm fw-medium mb-2 d-block">All-in-Latest</span>
 			<h2 class="display-5 fw-bold text-white mb-2">Developer's Dream, <span style="background: linear-gradient(135deg, #0ea5e9, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">AI's Ideal.</span></h2>
-			<p class="text-gray-400 fs-lg mb-0">Bleeding-edge kernel, toolchains, and drivers — all pre-configured, zero friction. No Snap, no legacy dead weight, no compromises.</p>
+			<p class="text-gray-400 fs-lg mb-0">Modern kernel, toolchains, and drivers — clean defaults, zero Snap friction, and no legacy dead weight.</p>
 		</div>
 
 		<div class="row g-4">
@@ -2221,7 +2227,7 @@
 							</div>
 							<div>
 								<h4 class="text-white mb-0">Developer's Dream</h4>
-								<small class="text-gray-400">All languages. One OS. Zero setup.</small>
+								<small class="text-gray-400">Your favorite languages. One clean Linux desktop.</small>
 							</div>
 						</div>
 
@@ -2343,7 +2349,7 @@
 								<div class="bg-dark rounded-3 p-3 h-100" style="border: 1px solid rgba(255,255,255,0.06);">
 									<div class="text-success mb-1"><i data-lucide="shield-check" style="width: 16px; height: 16px;"></i></div>
 									<h6 class="text-white mb-1 small fw-semibold">Secure Boot</h6>
-									<small class="text-gray-500">Signed kernel & drivers. No MOK enrollment nightmares.</small>
+									<small class="text-gray-500">Signed kernel & drivers with guided one-time MOK enrollment.</small>
 								</div>
 							</div>
 							<div class="col-6">
@@ -2524,9 +2530,9 @@
                         <div id="collapseOne" class="collapse" aria-labelledby="faqOne"
                              data-bs-parent="#accordionFaq">
                             <div class="card-body py-3">
-                                AnduinOS is based on Ubuntu's package base. Any software that runs on Ubuntu that can run on AnduinOS. You can run a variety of applications, including but not limited to: Linux apps, web apps, and even Windows apps using Wine.
+                                AnduinOS is based on Ubuntu's package base. Most software that runs on Ubuntu also runs on AnduinOS. You can run a variety of applications, including Linux apps, web apps, and Windows apps via Wine.
                                 <br><br>
-                                AnduinOS uses Flatpak and Apkg to manage graphical applications. Flatpak provides sandboxed app deployment, while Apkg acts as a transparent apt server, seamlessly integrating with apt update and apt install workflows.
+                                AnduinOS uses Flatpak (Flathub) for graphical apps alongside standard APT packages, so you can install software through the Software Center or familiar apt commands.
                             </div>
                         </div>
                     </div>
@@ -2540,7 +2546,7 @@
                         <div id="collapseTwo" class="collapse" aria-labelledby="faqTwo"
                              data-bs-parent="#accordionFaq">
                             <div class="card-body py-3">
-                                On Ask Ubuntu, you can search for and ask about very common issues. Solutions for almost all AnduinOS issues are identical to those for Ubuntu. You can rely entirely on Ubuntu's documentation and expertise to resolve problems with AnduinOS.
+                                Start with the official AnduinOS documentation and GitHub Discussions for AnduinOS-specific features. Because AnduinOS is Ubuntu-based, most general Linux and APT troubleshooting guides for Ubuntu apply here as well.
                             </div>
                         </div>
                     </div>
@@ -2554,9 +2560,9 @@
                         <div id="collapseThree" class="collapse" aria-labelledby="faqThree"
                              data-bs-parent="#accordionFaq">
                             <div class="card-body py-3">
-                                You have access to AnduinOS online support services via GitHub Discussions. Please contact us at <a
-                                    href="https://github.com/Anduin2017/AnduinOS/discussions">here</a>
-                                for any questions.
+                                Community support is available via GitHub Discussions. Visit <a
+                                    href="https://github.com/Anduin2017/AnduinOS/discussions">AnduinOS Discussions</a>
+                                to ask questions or share feedback.
                             </div>
                         </div>
                     </div>
@@ -2570,7 +2576,7 @@
                         <div id="collapseFour" class="collapse" aria-labelledby="faqFour"
                              data-bs-parent="#accordionFaq">
                             <div class="card-body py-3">
-                                AnduinOS is an Aiursoft driven project, where AIURSOFT LIMITED is founded by Anduin.
+                                AnduinOS is developed and maintained by AIURSOFT LIMITED, founded by Anduin.
                                 <a href="https://news.aiursoft.com/post/2025/5/6/story-behind-anduinos-a-letter-from-anduin"
                                    target="_blank">Read more</a>.
                             </div>
@@ -2586,7 +2592,7 @@
                         <div id="collapseFive" class="collapse" aria-labelledby="faqFive"
                              data-bs-parent="#accordionFaq">
                             <div class="card-body py-3">
-                                Please contact us with email at <a href="/cdn-cgi/l/email-protection#0f636a6e6b6a7d7c67667f4f6e667a7d7c60697b216c6062"><span class="__cf_email__" data-cfemail="75191014111007061d1c0535141c0007061a13015b161a18">[email&#160;protected]</span></a>
+                                Please contact us by email at <a href="/cdn-cgi/l/email-protection#09656c686d6c7b7a6160794968607c7b7a666f7d276a6664"><span class="__cf_email__" data-cfemail="472b2226232235342f2e3707262e3235342821336924282a">[email&#160;protected]</span></a>
                                 for any questions. Please join our <a
                                     href="https://discord.gg/YGBzvmyBrR">Discord channel</a>
                                 for community support.
@@ -2672,11 +2678,10 @@
 
                 <div class="mt-3">
                     <p class="text-muted">
-                        By downloading, you agree to our
+                        Use of our website and download services is governed by our
                         <a href="/terms.html">Terms of Service</a>
                         and
-                        <a href="/privacy.html">Privacy Policy</a>
-                        .
+                        <a href="/privacy.html">Privacy Policy</a>; the AnduinOS software itself is governed by its applicable open-source licenses.
                     </p>
                     <p class="text-muted">
                         After downloading, you may want to learn how to
@@ -2735,11 +2740,10 @@
 
                 <div class="mt-3">
                     <p class="text-muted">
-                        By downloading, you agree to our
+                        Use of our website and download services is governed by our
                         <a href="/terms.html">Terms of Service</a>
                         and
-                        <a href="/privacy.html">Privacy Policy</a>
-                        .
+                        <a href="/privacy.html">Privacy Policy</a>; the AnduinOS software itself is governed by its applicable open-source licenses.
                     </p>
                     <p class="text-muted">
                         After downloading, you may want to learn how to
@@ -2860,12 +2864,18 @@
                                     Hrvatski (Hrvatska)
                                 </option>
                         </select>
-                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8BOMYwq5gsZKsFnyqJ2OCZe6Pk3dIp7af9_J1Ypipyko_6Agg6yeej3vxyqCNj5ESbDYAFTwttnmkvHaeao2ewjWeQ-C-aM0j60-rG-j5l949vjuzYm3xi3LaXAzHidle4CShI1eWuxhJ3_-TeXbM1Q" /></form>
+                    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8BOMYwq5gsZKsFnyqJ2OCZf-VPJEq0zeeLri2z2uezHQUHwgGBCka2_zrERQxJtukqqtZlpqbbqmfWDc2zOOeYEkipSIBGeQHgm_t2r1nAzOJPm9wxP65LsmfAX_tBksD2flu-QkuiNumitasManWJs" /></form>
                 </div>
             </div>
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
                 <h4 class="text-light fs-5">Resources</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
+                    <li class="mt-2">
+                        <a class="text-white-50" href="/Compare.html">Compare</a>
+                    </li>
+                    <li class="mt-2">
+                        <a class="text-white-50" href="/Hardware">Hardware</a>
+                    </li>
                     <li class="mt-2">
                         <a href="https://news.aiursoft.com" class="text-white-50">News</a>
                     </li>
@@ -2878,7 +2888,7 @@
                            class="text-white-50">Community</a>
                     </li>
                     <li class="mt-2">
-                        <a href="https://docs.anduinos.com/index.html" class="text-white-50">Document</a>
+                        <a href="https://docs.anduinos.com/index.html" class="text-white-50">Docs</a>
                     </li>
                     <li class="mt-2">
                         <a href="https://uptime.aiursoft.com/status/anduinos" class="text-white-50">Service Status</a>
@@ -2906,6 +2916,9 @@
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
                 <h4 class="text-light fs-5">Legals</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
+                    <li class="mt-2">
+                        <a class="text-white-50" href="/trust">Trust & Security</a>
+                    </li>
                     <li class="mt-2">
                         <a href="https://github.com/aiursoftweb/anduinos-2/blob/master/LICENSE"
                            class="text-white-50">License</a>
@@ -2936,7 +2949,7 @@
                     <li class="mt-2">
                         <i class="fa-brands fa-github"></i>
                         <a href="https://github.com/aiursoftweb/anduinos-2/" class="text-white-50"
-                           target="_blank">Github</a>
+                           target="_blank">GitHub</a>
                     </li>
                     <li class="mt-2">
                         <i class="fa-solid fa-comments"></i>
@@ -2946,12 +2959,12 @@
                     <li class="mt-2">
                         <i class="fa-brands fa-mastodon"></i>
                         <a href="https://mastodon.social/@AnduinOS" class="text-white-50" rel="me"
-                           target="_blank">Mastodon (Running by community)</a>
+                           target="_blank">Mastodon (Community-run)</a>
                     </li>
                     <li class="mt-2">
                         <i class="fa-brands fa-reddit"></i>
                         <a href="https://reddit.com/r/AnduinOS/" class="text-white-50" rel="me"
-                           target="_blank">Reddit (Running by community)</a>
+                           target="_blank">Reddit (Community-run)</a>
                     </li>
                 </ul>
             </div>
@@ -2988,6 +3001,6 @@
     <script src="/js/index.js?v=5QPAYSJUrfWAXHDD2GdE6gicbJVuF-Goy3HM-lj3kbQ" defer></script>
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62be768bbccbfa8',t:'MTc5NjA2MzIyMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62be768bbccbfa8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a666b0485811fc44',t:'MTc5NjY3OTYyNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a666b0485811fc44',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 
 </html>

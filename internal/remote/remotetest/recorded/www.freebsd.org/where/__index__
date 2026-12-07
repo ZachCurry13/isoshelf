@@ -14,18 +14,19 @@
   </title>
 
   <meta name="theme-color" content="#790000">
-  <meta name="color-scheme" content="system light dark high-contrast">
+  <meta name="color-scheme" content="light dark">
 
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/styles/main.min.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles/main.min.min.b647a07a0367cf873f0f0a2aca45a50679f686c5467831d3d7e408870882872f.css" integrity="sha256-tkegegNnz4c/DwoqykWlBnn2hsVGeDHT1&#43;QIhwiChy8=">
   <link rel="stylesheet" href="/css/font-awesome-min.css">
 
-  <meta property="og:title" content=" Get FreeBSD " >
-  <meta property="og:description" content="  " >
+  <meta property="og:title" content=" Get FreeBSD ">
+  <meta property="og:description" content="  ">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="/favicon.ico">
+  <meta property="og:image" content="https://www.freebsd.org/images/og-image.png">
   <meta property="og:image:alt" content="FreeBSD Logo">
-  <meta property="og:locale" content="en" >
+  <meta property="og:locale" content="en">
   <meta property="og:url" content="https://www.freebsd.org/where/">
   <meta property="og:site_name" content="The FreeBSD Project">
   <script type="application/ld+json">
@@ -39,7 +40,7 @@
     }
   </script>
   
-  <script defer src="/js/theme-chooser.min.js"></script>
+  <script defer src="/js/theme-chooser.min.min.c7896fb003663599d8b18c0d279bf34eedb4b808d26b809d2ecc121ec830faec.js" integrity="sha256-x4lvsANmNZnYsYwNJ5vzTu20uAjSa4CdLswSHsgw&#43;uw="></script>
     <script async src="https://plausible.io/js/pa-QLSHWxEIso-L-cKLRNOUO.js" ></script>
     <script>
       ((window.plausible =
