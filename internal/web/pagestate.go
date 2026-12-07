@@ -60,7 +60,9 @@ type stateJSON struct {
 	NoticeURL        string `json:"notice_url"`
 	// NoticeError is why the last notice wasn't delivered, when it wasn't.
 	NoticeError string `json:"notice_error,omitempty"`
-	AutoRename  bool   `json:"auto_rename"`
+	// Sets are the named groups of images that can fill a folder.
+	Sets       []setJSON `json:"sets"`
+	AutoRename bool      `json:"auto_rename"`
 	// AskAutoUpdate is set in a container until somebody has said whether
 	// the images should update by themselves (v0.7.0): an app on a NAS is
 	// left running for months, and nobody finds a switch they weren't told
@@ -185,6 +187,7 @@ func (s *Server) stateLocked(recent []rememberedJSON, room space.Usage) stateJSO
 		AutoUpdateWindow: settings.CleanWindow(saved.AutoUpdateWindow),
 		NoticeURL:        settings.CleanNoticeURL(saved.NoticeURL),
 		NoticeError:      s.noticeErr,
+		Sets:             s.setsJSON(saved),
 		AutoRename:       saved.AutoRename,
 		AskAutoUpdate:    s.cfg.SelfUpdate.Container && saved.AutoUpdate == nil,
 		ArchiveAfter:     cleanArchiveAfter(saved.ArchiveAfter),

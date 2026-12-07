@@ -20,16 +20,23 @@ function driveListControl() {
   const others = ((state && state.recent_targets) || []).filter((f) => f.path !== state.target);
   const from = el("select", { "aria-label": "Fill this folder from" },
     others.map((f) => el("option", { value: f.id }, f.path)),
+    setOptions(),
     el("option", { value: "file" }, "A list file…"));
+  const dropSet = el("button", {
+    type: "button", class: "btn small", hidden: true, onclick: () => deleteSet(chosenSet(from.value)),
+  }, "Delete set");
+  from.onchange = () => { dropSet.hidden = !chosenSet(from.value); };
   const file = el("input", { type: "file", accept: ".toml,text/plain", hidden: true, onchange: () => fillFromFile(file) });
   return el("div", { class: "setting-controls" },
     el("a", { class: "btn small", href: "/api/list", download: "" }, "Save list"),
     el("a", { class: "btn small", href: "/api/record.csv", download: "" }, "Save record"),
+    el("button", { type: "button", class: "btn small", onclick: saveAsSet }, "Keep as set"),
     el("div", { class: "version-set" }, from,
       el("button", {
         type: "button", class: "btn small", disabled: cantSwitch(),
-        onclick: () => (from.value === "file" ? file.click() : fillFrom({ folder: from.value })),
-      }, "Fill from it")),
+        onclick: () => (from.value === "file" ? file.click()
+          : chosenSet(from.value) ? fillFrom({ set: chosenSet(from.value) }) : fillFrom({ folder: from.value })),
+      }, "Fill from it"), dropSet),
     file);
 }
 

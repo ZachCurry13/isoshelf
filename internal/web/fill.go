@@ -13,9 +13,11 @@ import (
 // folder's (Folder, its id) or a list file's text (Text). Fill also takes
 // the ids to download, which the page shows first and lets people untick.
 type fillRequest struct {
-	Folder string   `json:"folder"`
-	Text   string   `json:"text"`
-	IDs    []string `json:"ids"`
+	Folder string `json:"folder"`
+	Text   string `json:"text"`
+	// Set is the name of a set of images kept in Settings.
+	Set string   `json:"set"`
+	IDs []string `json:"ids"`
 }
 
 type fillItem struct {
@@ -51,6 +53,11 @@ func (s *Server) fillPlanLocked(req fillRequest) (*fillPlan, string) {
 		var ok bool
 		if l, ok = s.mirrorListLocked(req.Folder); !ok {
 			return nil, "isoshelf doesn't remember which images that folder had."
+		}
+	case req.Set != "":
+		var ok bool
+		if l, ok = s.setListLocked(req.Set); !ok {
+			return nil, "There is no set called " + req.Set + "."
 		}
 	case req.Text != "":
 		var err error
@@ -174,6 +181,9 @@ func (s *Server) fill(w http.ResponseWriter, r *http.Request) {
 
 // listForStarsLocked reads the request's list again for its stars.
 func (s *Server) listForStarsLocked(req fillRequest) (*drivelist.List, bool) {
+	if req.Set != "" {
+		return nil, false // a set names images, not which ones were starred
+	}
 	if req.Folder != "" {
 		l, ok := s.mirrorListLocked(req.Folder)
 		return &l, ok

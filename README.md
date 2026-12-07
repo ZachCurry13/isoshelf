@@ -95,9 +95,13 @@ And the rest:
   files, Windows, anything it doesn't know.
 - **Make bootable.** A file Ventoy won't list gets a button that fixes it:
   FydeOS's `.bin` is renamed to `.img`, and an image published compressed
-  (`.img.xz`, `.iso.gz`) is unpacked beside it. isoshelf checks the file's
+  (`.img.xz`, `.iso.gz`, or a `.zip` holding one image) is unpacked beside it. isoshelf checks the file's
   content agrees first, keeps the original until the result is complete, and
   then archives or keeps it, as you choose.
+- **Sets.** Keep this folder's images as a named set ("Lab kit") and fill any
+  other folder from it later: Settings, This folder, *Keep as set*, then pick
+  the set under *Fill from*. A set holds only the names of the images; each
+  file still comes from its project's own site and is checked as any download is.
 - **Test boot.** Try an image before it goes on a USB stick: a button starts
   it in QEMU, a free program that pretends to be a computer, in a window on
   the computer isoshelf runs on. The file is never written to, the test has
