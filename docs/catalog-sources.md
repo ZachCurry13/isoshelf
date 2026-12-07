@@ -144,29 +144,27 @@ and moves ruled-out ones to "Ruled out" with the reason.
    If the catalog can't follow that link, leave it out and say so. Left out
    2026-12-07: `latest.iso.sha256` is a redirect, and the recorder can't
    replay one, so it needs a code change first.
-2. antiX
-3. MiniOS
-4. Puppy Linux
-5. PCLinuxOS
-6. SparkyLinux
-7. ZimaOS
-8. Mageia
-9. Linux Lite
-10. pearOS
-11. ChromeOS Flex (Google's own installer; probably link only)
-12. Exton
-13. HackerOS
-14. Linuxfx
-15. KDE Linux
-16. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
-17. Aurora
-18. Bluefin
-19. OPNsense
-20. Talos Linux
-21. Proxmox Datacenter Manager
-22. LibreELEC
-23. Umbrel
-24. Memtest86+
+2. Puppy Linux
+3. PCLinuxOS
+4. SparkyLinux
+5. ZimaOS
+6. Mageia
+7. Linux Lite
+8. pearOS
+9. ChromeOS Flex (Google's own installer; probably link only)
+10. Exton
+11. HackerOS
+12. Linuxfx
+13. KDE Linux
+14. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+15. Aurora
+16. Bluefin
+17. OPNsense
+18. Talos Linux
+19. Proxmox Datacenter Manager
+20. LibreELEC
+21. Umbrel
+22. Memtest86+
 
 ### Manual entries to look at again
 
@@ -420,10 +418,20 @@ Left out the same day:
 - **Proxmox Datacenter Manager** (SHA256SUMS and torrent are fine): with a
   fourth Proxmox entry, a renamed Proxmox VE disc labeled `PVE` no longer gets
   a suggestion (`internal/identify`).
-- **antiX, SparkyLinux, Linux Lite**: images on SourceForge or mirrors, and no
+- **SparkyLinux, Linux Lite** (and antiX, added in batch two): images on SourceForge or mirrors, and no
   checksum file on the project's own site was found.
-- **Mageia, MiniOS, ZimaOS, LibreELEC, KDE Linux, Aurora, Bluefin**: one quick
+- **Mageia, ZimaOS, LibreELEC, KDE Linux, Aurora, Bluefin**: one quick
   look found no download address (some pages are built by script); not looked
   at closely.
 - **PCLinuxOS, Puppy, pearOS, ChromeOS Flex, Exton, HackerOS, Linuxfx,
   Umbrel**: not looked at.
+
+## Added 2026-12-07: batch two
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Lubuntu, Ubuntu Budgie, Cinnamon, Unity, Studio, Edubuntu, Kylin (LTS) | endoflife `ubuntu`, channel `lts` | `cdimage.ubuntu.com/{flavour}/releases/{cycle}/release/SHA256SUMS` | Torrent beside each image. Ubuntu MATE has no 26.04 folder there. `family` keeps a dash (`ubuntu-cinnamon`): without it the word matches "ubuntu" and the guess for a renamed Ubuntu disc goes to the flavor. |
+| Debian Live Xfce, Cinnamon, MATE, LXDE, LXQt, standard | endoflife `debian` | the live `SHA256SUMS` | Torrents in `bt-hybrid/`, as GNOME and KDE. |
+| Fedora Xfce, Cinnamon, COSMIC, Budgie, Sway; Server DVD and netinst | endoflife `fedora` | `Fedora-Spins-…-CHECKSUM`, `Fedora-Server-…-CHECKSUM` | No torrent for a single image was found. |
+| antiX (full, 64-bit) | listing of `antixlinux.com/download/` | the SHA-256 lines on that same page | The image comes from `ftp.gwdg.de`, a mirror that page lists. If the page's layout changes, the weekly check fails for it. Taken from the weekly pull request. |
+| MiniOS (Standard) | github `minios-linux/minios-live` | asset digest | The file name carries the Debian codename it is built on. Taken from the weekly pull request. |
