@@ -2,12 +2,15 @@ package web
 
 import (
 	"bytes"
+	"github.com/ZachCurry13/isoshelf/internal/catalog"
+	"github.com/ZachCurry13/isoshelf/internal/remote/remotetest"
 	"io"
 	"net/http"
 	"net/http/httptest"
 	"os"
 	"path/filepath"
 	"strings"
+	"sync/atomic"
 	"testing"
 	"time"
 )
@@ -42,8 +45,18 @@ func TestTheScheduleWaitsForItsHoursAndNotifiesWithoutUpdating(t *testing.T) {
 	}))
 	defer hook.Close()
 
-	s := newServer(t, testDirs(t), sampleDrive(t))
-	s.cfg.Now = func() time.Time { return time.Date(2026, 12, 7, 12, 0, 0, 0, time.Local) }
+	// A clock the test can move while the server's own goroutines read it.
+	var hour atomic.Int32
+	hour.Store(12)
+	cat, err := catalog.Default()
+	if err != nil {
+		t.Fatal(err)
+	}
+	s := New(Config{
+		Dirs: testDirs(t), Catalog: cat, HTTP: &http.Client{Transport: remotetest.Recorded()},
+		Version: "dev", Token: testToken, Target: sampleDrive(t),
+		Now: func() time.Time { return time.Date(2026, 12, 7, int(hour.Load()), 0, 0, 0, time.Local) },
+	})
 	request(t, s, http.MethodPost, "/api/settings", map[string]any{"notice_url": hook.URL, "auto_update_window": "1-6"})
 	s.autoUpdateIfDue() // noon: outside 1-6
 	s.mu.Lock()
@@ -53,7 +66,7 @@ func TestTheScheduleWaitsForItsHoursAndNotifiesWithoutUpdating(t *testing.T) {
 		t.Fatal("the schedule ran outside its hours")
 	}
 
-	s.cfg.Now = func() time.Time { return time.Date(2026, 12, 7, 3, 0, 0, 0, time.Local) }
+	hour.Store(3)
 	s.autoUpdateIfDue()
 	waitIdle(t, s)
 	select {
