@@ -325,9 +325,8 @@ Earlier releases, v0.9.2 back to the start, are written up in
   image, and CI builds the image on every change.
 - **v0.19.0:** send a project's official
   torrent to qBittorrent, copy the finished file in through the usual checksum
-  check, optionally remove the torrent. The catalog field `artifact.torrent`
-  exists but the built-in catalog must not use it until copies older than
-  v0.19.0 no longer matter.
+  check, optionally remove the torrent. The built-in catalog uses the field since revision 2026120701 (decided
+  2026-12-07): copies older than v0.19.0 no longer get catalog updates.
 - **v0.18.0:** Test boot on every row, and an explanation instead of a missing
   button on a network install; a Download page button, a reason and a "Can't be
   downloaded here" filter for the 30 images isoshelf can't fetch (the weekly
