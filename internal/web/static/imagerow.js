@@ -100,6 +100,7 @@ function renderRow(item) {
       "data-tooltip": "Save on this computer", "aria-label": `Download ${item.path}`,
     }, icon("download-16")));
   }
+  actions.push(testBootButton(item, true));
   actions.push(el("button", {
     type: "button", class: "btn small", "data-rowfocus": "details", "aria-label": `Everything about ${item.name}`,
     title: "Links, settings and everything else about this image",

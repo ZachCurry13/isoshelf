@@ -6,6 +6,20 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.17.1] - 2026-12-07
+
+### Test boot is easy to find, and says why when it can't run
+- **A Test boot button on every image's row**, not only at the bottom of its
+  details. Before this it was easy to miss.
+- **It is never just missing.** On an isoshelf that is open to a network (a NAS
+  or server) the button used to be hidden with no word. It is shown now, and
+  pressing it says why it can't run there (the test window would open on the
+  server, where nobody is watching) and what to do instead: save the image on
+  your own computer and start it in QEMU or VirtualBox. Without QEMU installed
+  it says so and where to get it.
+- **Not built:** starting the test on a NAS and showing its screen in your
+  browser. That is a bigger piece of work, planned for a later release.
+
 ## [v0.17.0] - 2026-12-07
 
 ### Sets, and zip files
