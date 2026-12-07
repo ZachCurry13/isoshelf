@@ -6,10 +6,34 @@ import (
 	"sync"
 )
 
+// tail keeps the last few kilobytes written to it: what QEMU said, for when
+// it stops before it has shown anything.
+type tail struct {
+	mu sync.Mutex
+	b  []byte
+}
+
+func (t *tail) Write(p []byte) (int, error) {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	t.b = append(t.b, p...)
+	if len(t.b) > 4096 {
+		t.b = t.b[len(t.b)-4096:]
+	}
+	return len(p), nil
+}
+
+func (t *tail) String() string {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+	return string(t.b)
+}
+
 // Session is one running test.
 type Session struct {
 	Image string
 	cmd   *exec.Cmd
+	said  *tail
 	done  chan struct{}
 	mu    sync.Mutex
 	err   error
@@ -18,6 +42,16 @@ type Session struct {
 // Start runs QEMU on image (absolute path), without a shell, and returns at
 // once. The test ends when its window is closed or Stop is called.
 func Start(qemu, image string, uefi bool) (*Session, error) {
+	return start(qemu, image, uefi, "")
+}
+
+// StartHeadless runs QEMU with no window of its own: the screen is at the VNC
+// address (see ArgsWith) for as long as it runs.
+func StartHeadless(qemu, image string, uefi bool, vnc string) (*Session, error) {
+	return start(qemu, image, uefi, vnc)
+}
+
+func start(qemu, image string, uefi bool, vnc string) (*Session, error) {
 	if qemu == "" {
 		return nil, ErrNoQEMU
 	}
@@ -27,15 +61,17 @@ func Start(qemu, image string, uefi bool) (*Session, error) {
 			return nil, errors.New("no UEFI firmware was found for QEMU; start the test without UEFI")
 		}
 	}
-	args, err := Args(image, firmware)
+	args, err := ArgsWith(image, firmware, vnc)
 	if err != nil {
 		return nil, err
 	}
 	cmd := exec.Command(qemu, args...)
+	said := &tail{}
+	cmd.Stderr = said
 	if err := cmd.Start(); err != nil {
 		return nil, err
 	}
-	s := &Session{Image: image, cmd: cmd, done: make(chan struct{})}
+	s := &Session{Image: image, cmd: cmd, said: said, done: make(chan struct{})}
 	go func() {
 		err := cmd.Wait()
 		s.mu.Lock()
@@ -45,6 +81,9 @@ func Start(qemu, image string, uefi bool) (*Session, error) {
 	}()
 	return s, nil
 }
+
+// Done is closed when the test has ended.
+func (s *Session) Done() <-chan struct{} { return s.done }
 
 // Running says whether the test window is still open.
 func (s *Session) Running() bool {
@@ -63,6 +102,9 @@ func (s *Session) Stop() {
 		<-s.done
 	}
 }
+
+// Said is what QEMU wrote to its error output, last part only.
+func (s *Session) Said() string { return s.said.String() }
 
 // Err is why the test ended, once it has: nil when its window was closed.
 func (s *Session) Err() error {

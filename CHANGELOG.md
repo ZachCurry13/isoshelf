@@ -6,6 +6,36 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.20.0] - 2026-12-08
+
+### Test boot on a NAS or server, shown in your browser
+- **Test boot works on a server now.** Where isoshelf runs on a NAS or in a
+  container, QEMU starts the image with no window, and its screen appears in a
+  dialog in the page, with the keyboard and mouse working in it and a button
+  for Ctrl+Alt+Del. *Hide, keep it running* leaves it going; *Close the test*
+  stops it and throws away everything it did.
+- **Off until you switch it on.** Settings, Other isoshelfs, *Test boot on this
+  server*. It starts a virtual computer on the server, using about 2 GB of its
+  memory and its processor, and everyone who can sign in can see and type into
+  it, so it is the server's owner who says yes. A test stops by itself after
+  two hours, and when isoshelf stops.
+- **How the screen gets to you.** QEMU offers its screen on a private socket
+  that only isoshelf can reach (on Windows, a port on 127.0.0.1); isoshelf
+  carries it to the page over a WebSocket that is checked like everything else
+  here: signed in, and from this page's own address. Nothing is open to the
+  network that wasn't.
+- **The container image has QEMU** (and the UEFI firmware on Intel builds). It
+  is much bigger for that. Pass `/dev/kvm` in (`--device /dev/kvm`) for a
+  fast test; without it the test works but slowly, and on an ARM machine it is
+  always emulated, so slowly.
+- **The image is built on every change** now, so a missing package fails a pull
+  request, not a release.
+- **Not tried:** the container image itself (it was built by CI, not run), a real
+  bootable image through the browser screen (only QEMU's own start-up screen, with
+  Ctrl+Alt+Del and the picture checked), and the Windows port path. The
+  viewer shows raw pixels, which is fine on a home network and heavy over a
+  slow link.
+
 ## [v0.19.0] - 2026-12-08
 
 ### Send a project's own torrent to qBittorrent

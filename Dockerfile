@@ -31,6 +31,16 @@ FROM alpine:3.24
 # against the projects' published checksums, so it needs to trust their sites.
 RUN apk add --no-cache ca-certificates tzdata
 
+# qemu-system-x86_64 is Test boot: an image can be started in a pretend
+# computer, and its screen is shown in the page. It stays switched off until
+# Settings says so. Without /dev/kvm passed in (docker run --device /dev/kvm)
+# it still works, only slowly, and on an arm64 machine it always runs by
+# emulation. The UEFI firmware (ovmf) exists for x86 only, so only that build
+# has it; the other starts images the older way.
+ARG TARGETARCH
+RUN apk add --no-cache qemu-system-x86_64 \
+    && if [ "$TARGETARCH" = "amd64" ]; then apk add --no-cache ovmf; fi
+
 COPY --from=build /out/isoshelf /usr/local/bin/isoshelf
 
 # isoshelf keeps its own files wherever the config folder points, and Go's

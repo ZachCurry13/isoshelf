@@ -60,6 +60,8 @@ type stateJSON struct {
 	NoticeURL        string `json:"notice_url"`
 	// NoticeError is why the last notice wasn't delivered, when it wasn't.
 	NoticeError string `json:"notice_error,omitempty"`
+	// TestBootOnServer is the switch that lets a server run Test boot.
+	TestBootOnServer bool `json:"test_boot_on_server"`
 	// Torrent is the hand-off to qBittorrent: its settings and what is going.
 	Torrent torrentStateJSON `json:"torrent"`
 	// Sets are the named groups of images that can fill a folder.
@@ -190,6 +192,7 @@ func (s *Server) stateLocked(recent []rememberedJSON, room space.Usage) stateJSO
 		NoticeURL:        settings.CleanNoticeURL(saved.NoticeURL),
 		NoticeError:      s.noticeErr,
 		Sets:             s.setsJSON(saved),
+		TestBootOnServer: saved.TestBootOnServer,
 		Torrent:          s.torrentStateLocked(saved),
 		AutoRename:       saved.AutoRename,
 		AskAutoUpdate:    s.cfg.SelfUpdate.Container && saved.AutoUpdate == nil,

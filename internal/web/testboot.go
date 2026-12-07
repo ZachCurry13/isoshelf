@@ -9,17 +9,23 @@ import (
 	"github.com/ZachCurry13/isoshelf/internal/testboot"
 )
 
-// Test boot: try an image in QEMU before it goes on a USB stick. The window
-// opens on the computer isoshelf runs on, so it is only offered when the page
-// is open on that computer: when isoshelf answers to a network, whoever
-// clicked is not looking at that screen.
+// Test boot: try an image in QEMU before it goes on a USB stick. On the
+// computer in front of you QEMU opens its own window. On a server (a NAS, a
+// container) there is no screen to look at, so QEMU runs with none and its
+// screen is carried to the page in your browser instead; that is off until
+// the server's owner switches it on, because it uses the server's memory and
+// processor and lets everyone who can sign in see and type into a virtual
+// computer.
 
 // findQEMU is where QEMU is looked for. Tests replace it.
 var findQEMU = testboot.Find
 
 type testBootJSON struct {
-	// Available is true when QEMU is installed and this page can start it.
+	// Available is true when QEMU is installed and this page may start it.
 	Available bool `json:"available"`
+	// Mode is "window" (QEMU's own window, on this computer) or "browser"
+	// (the screen is shown in the page, for a server).
+	Mode string `json:"mode"`
 	// Why says what is missing, when it isn't available.
 	Why string `json:"why,omitempty"`
 	// UEFI is true when QEMU's UEFI firmware was found, so a test can start
@@ -34,17 +40,26 @@ type testBootRequest struct {
 	UEFI bool   `json:"uefi"`
 }
 
+// screenAddr is where a headless test's screen can be reached.
+type screenAddr struct{ network, address string }
+
 // testBootLocked says what the page may offer. s.mu must be held.
 func (s *Server) testBootLocked() testBootJSON {
-	out := testBootJSON{}
-	switch qemu := findQEMU(); {
+	out := testBootJSON{Mode: "window"}
+	qemu := findQEMU()
+	switch {
+	case s.cfg.AnyHost && qemu == "":
+		out.Mode = "browser"
+		out.Why = "QEMU isn't installed in this isoshelf, so it can't start a test. The container image has it from v0.20.0; a copy installed some other way needs QEMU installed beside it."
+	case s.cfg.AnyHost && !s.loadSettings().TestBootOnServer:
+		out.Mode = "browser"
+		out.Why = "Test boot is switched off on this server. It starts a virtual computer here, using this server's memory and processor, and shows its screen to everyone who can sign in. Switch it on in Settings, Other isoshelfs."
 	case s.cfg.AnyHost:
-		out.Why = "Test boot opens a window on the computer isoshelf runs on, so it isn't offered when isoshelf is open to a network."
+		out.Mode, out.Available, out.UEFI = "browser", true, testboot.Firmware(qemu) != ""
 	case qemu == "":
 		out.Why = "QEMU isn't installed. Install it (it's free: qemu on most Linux software lists, qemu.org for Windows), then reload this page."
 	default:
-		out.Available = true
-		out.UEFI = testboot.Firmware(qemu) != ""
+		out.Available, out.UEFI = true, testboot.Firmware(qemu) != ""
 	}
 	if s.boot != nil && s.boot.Running() {
 		out.Running = s.bootPath
@@ -83,7 +98,13 @@ func (s *Server) startTestBoot(w http.ResponseWriter, r *http.Request) {
 		writeError(w, http.StatusNotFound, "That file isn't in the folder any more. Scan again.")
 		return
 	}
-	session, err := testboot.Start(findQEMU(), full, req.UEFI)
+	var session *testboot.Session
+	var err error
+	if s.cfg.AnyHost {
+		session, err = s.startHeadlessLocked(full, req.UEFI)
+	} else {
+		session, err = testboot.Start(findQEMU(), full, req.UEFI)
+	}
 	if err != nil {
 		writeError(w, http.StatusConflict, "Couldn't start the test ("+err.Error()+").")
 		return
