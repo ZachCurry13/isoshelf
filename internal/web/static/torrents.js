@@ -1,0 +1,99 @@
+"use strict";
+
+// Sending an image's official torrent to a qBittorrent on another machine.
+// The project's own torrent is the only kind isoshelf offers. isoshelf tags
+// what it sends, and when qBittorrent says it has finished, copies the file
+// into the folder through the same checksum check as a download; "move" mode
+// then removes the torrent and its files from qBittorrent, only if the
+// project's checksum matched. qBittorrent's login is kept in the settings
+// file in the clear, which the setting says.
+
+async function sendTorrent(item) {
+  try {
+    const sent = await api("POST", "/api/torrent/send", { entry: item.entry });
+    flashNotice(`Sent ${sent.sent} to qBittorrent. It will be copied in when it finishes.`);
+  } catch (err) {
+    showNotice(err.message, true);
+  }
+  await refresh();
+}
+
+// torrentButton is in an image's details, for an image whose project
+// publishes a torrent and when qBittorrent is set up.
+function torrentButton(item) {
+  const t = state.torrent || {};
+  if (!item.entry || !item.torrent || !t.address) return null;
+  return el("button", {
+    type: "button", class: "btn", disabled: scanning(),
+    onclick: () => sendTorrent(item),
+  }, "Send to qBittorrent");
+}
+
+async function saveTorrent(box, fields) {
+  const body = Object.fromEntries(Object.entries(fields).map(([k, input]) => [k, input.value]));
+  try {
+    state.torrent = await api("POST", "/api/torrent/config", body);
+    fields.password.value = "";
+    flashNotice(body.address ? "qBittorrent saved." : "qBittorrent is off.");
+    render();
+  } catch (err) {
+    showNotice(err.message, true);
+  }
+}
+
+async function testTorrent() {
+  try {
+    const r = await api("POST", "/api/torrent/test");
+    flashNotice(`Connected to qBittorrent (web API ${r.version}).`);
+  } catch (err) {
+    showNotice(err.message, true);
+  }
+}
+
+function torrentControl() {
+  const t = state.torrent || {};
+  const input = (label, value, extra) => el("input", { type: "text", class: "records-dir", "aria-label": label, value: value || "", ...extra });
+  const fields = {
+    address: input("qBittorrent address", t.address, { placeholder: "http://192.168.1.20:8080" }),
+    user: input("qBittorrent username", t.user, { autocomplete: "off" }),
+    password: input("qBittorrent password", "", {
+      type: "password", autocomplete: "new-password", placeholder: t.has_password ? "Saved. Leave blank to keep it" : "Password",
+    }),
+    tag: input("Tag for torrents isoshelf sends", t.tag, { placeholder: "isoshelf" }),
+    their_path: input("Folder as qBittorrent sees it", t.their_path, { placeholder: "/downloads/done" }),
+    our_path: input("The same folder as isoshelf sees it", t.our_path, { placeholder: "/mnt/nas/done" }),
+  };
+  fields.mode = el("select", { "aria-label": "When a torrent has finished" },
+    el("option", { value: "seed", selected: t.mode !== "move" || undefined }, "Copy it in and keep seeding"),
+    el("option", { value: "move", selected: t.mode === "move" || undefined }, "Copy it in, then remove it from qBittorrent"));
+  const row = (label, control) => el("label", { class: "field-row" }, el("span", { class: "muted" }, label), control);
+  const box = el("div", { class: "torrent-form" });
+  box.append(
+    row("Address", fields.address), row("Username", fields.user), row("Password", fields.password),
+    row("Tag", fields.tag), row("When it has finished", fields.mode),
+    row("Finished files, as qBittorrent sees them", fields.their_path), row("The same folder, as isoshelf sees it", fields.our_path),
+    el("div", { class: "setting-controls" },
+      el("button", { type: "button", class: "btn small primary", onclick: () => saveTorrent(box, fields) }, "Save"),
+      el("button", { type: "button", class: "btn small", disabled: !t.address, onclick: testTorrent }, "Test the connection")));
+  return box;
+}
+
+function torrentNote() {
+  const t = state.torrent || {};
+  if (t.error) return `qBittorrent couldn't be reached just now (${t.error}).`;
+  if (t.torrents && t.torrents.length) {
+    return "Waiting on qBittorrent: " + t.torrents.map((x) => `${x.name} ${Math.round(x.progress * 100)}%`).join(", ") + ".";
+  }
+  return "The login is kept in isoshelf's settings file as plain text, so anyone who can read that file can read it.";
+}
+
+const TORRENT_SETTING = {
+  name: "qBittorrent",
+  fields: ["torrent"],
+  hint: "Send a project's own torrent to qBittorrent on another computer, and have the finished file copied into this folder and checked.",
+  words: "torrent qbittorrent bittorrent seed seeding magnet download tag category send finished move delete completed",
+  control: torrentControl,
+  note: torrentNote,
+};
+
+NETWORK_SETTINGS.settings.push(TORRENT_SETTING);

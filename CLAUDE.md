@@ -9,6 +9,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
 - `internal/{scan,sniff,state,inventory,check,identify}`: read a folder, keep its records, work out statuses
 - `internal/testboot`: starts an image in QEMU for Test boot; changes nothing
 - `internal/notice`: posts one short message to an address the user chose
+- `internal/qbit`: a qBittorrent on another machine, through its Web API (add, list, tag, remove by hash)
 - `internal/upload`: places a file dragged onto the page or picked from the user's own computer
 - `internal/{catupdate,usercat}`: the catalog refreshing itself from this repository; images the user named themselves
 - `internal/{settings,appdir,drives,space,lastcheck,version}`: this computer's choices; where isoshelf keeps its own files; drive names; room left; the last answer from each project; comparing versions
@@ -25,7 +26,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
   `duplicates.js` (copies of one image),
   `folders.js`, `drivelist.js` (saving a folder's list, and filling a folder from one), `sets.js` (named sets of images), `thisfolder.js` (the This folder group in Settings),
   `archive.js`, `settings.js` (the panel), `settinglist.js`, `updatesettings.js` (what each
-  setting is), `access.js` (sign-in and sharing), `records.js` (where a
+  setting is), `torrents.js` (sending torrents to qBittorrent), `access.js` (sign-in and sharing), `records.js` (where a
   folder's records live), `upload.js`, `report.js`, `selfupdate.js`
   (isoshelf updating its own program), `history.js` (what arrived, was
   updated and left), `system.js` (where isoshelf runs), plus `css/` (the stylesheets, one file per part of the page; `css/tokens.css` is the look)

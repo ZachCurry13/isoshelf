@@ -319,6 +319,11 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
+- **v0.19.0 (on branch `qbittorrent-handoff`):** send a project's official
+  torrent to qBittorrent, copy the finished file in through the usual checksum
+  check, optionally remove the torrent. The catalog field `artifact.torrent`
+  exists but the built-in catalog must not use it until copies older than
+  v0.19.0 no longer matter.
 - **v0.18.0:** Test boot on every row, and an explanation instead of a missing
   button on a network install; a Download page button, a reason and a "Can't be
   downloaded here" filter for the 30 images isoshelf can't fetch (the weekly

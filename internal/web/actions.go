@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"net/http"
+	"strings"
 
 	"github.com/ZachCurry13/isoshelf/internal/fetch"
 	"github.com/ZachCurry13/isoshelf/internal/inventory"
@@ -120,6 +121,7 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 	res, err := update.Run(ctx, update.Options{
 		Target: j.target, Entry: s.catalog().Entry(j.entry), Client: client, Fetcher: fetcher,
 		State: st, Old: j.old, Removal: j.removal, Version: j.version, Now: s.cfg.Now,
+		Local: j.local, LocalFrom: j.localFrom,
 		Pinned: pinnedAmong(st, j.old),
 		// Somewhere closer than the internet, when one is set up.
 		Nearer: nearer(near, s.noteAboutPeer),
@@ -158,7 +160,11 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 	if err == nil {
 		err = saveErr
 	}
-	return unverifiedNote(res, err), err
+	note := unverifiedNote(res, err)
+	if j.torrentHash != "" {
+		note = strings.TrimSpace(note + " " + s.afterTorrent(ctx, j, res, err))
+	}
+	return note, err
 }
 
 // unverifiedNote explains a download nothing could check, which is why the

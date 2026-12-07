@@ -207,7 +207,7 @@ Then:
   lines until v0.3.1; it is now `icons.js`, `jumpnav.js`, `app.js` (state, asking, wiring), `format.js`, `render.js`,
   `images.js`, `filters.js`, `logotile.js`, `menus.js`, `imagerow.js`, `blankslate.js`, `summary.js`, `details.js`, `checklist.js`, `downloads.js`, `dockitems.js`, `dockkeys.js`, `dockprogress.js`, `notices.js`,
   `actions.js`, `catalog.js`, `identify.js`, `missing.js`, `origin.js`, `fromserver.js`, `dismiss.js`, `older.js`, `bootable.js`, `testboot.js`, `duplicates.js`, `folders.js`, `drivelist.js`, `sets.js`, `thisfolder.js`,
-  `archive.js`, `settings.js`, `settinglist.js`, `updatesettings.js`, `access.js`, `records.js`,
+  `archive.js`, `settings.js`, `settinglist.js`, `updatesettings.js`, `torrents.js` (sending torrents to qBittorrent), `access.js`, `records.js`,
   `upload.js`, `report.js`, `selfupdate.js`, `history.js` and `system.js`. Read the one you
   need. A new one goes in `index.html`, in `scripts` in
   `internal/web/static_test.go`, and in every list of them - which

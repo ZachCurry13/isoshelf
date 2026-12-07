@@ -999,7 +999,7 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
   Escape, holding everything isoshelf lets a person change. Each setting is
   one entry in its group, and `settingGroups()` (`settinglist.js`) puts the
   groups in order: This folder (`thisfolder.js`), Updates, Sign-in and other
-  isoshelfs (`access.js`), The list of images, How it looks, and isoshelf
+  isoshelfs (`torrents.js` (sending torrents to qBittorrent), `access.js`), The list of images, How it looks, and isoshelf
   itself (`selfupdate.js`), with a row of links along the top that jumps to
   each (v0.8.8, the maintainer's pick; the folder had been listed twice on a
   server). An entry holds its name,

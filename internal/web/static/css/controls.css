@@ -27,7 +27,7 @@
 .btn.small { min-height: var(--control-sm); padding: 0 var(--sp-12); font-size: var(--text-small); }
 
 
-input[type="search"], input[type="text"], select {
+input[type="search"], input[type="text"], input[type="password"], input[type="url"], select {
   font: inherit;
   color: var(--text);
   background: var(--control-bg);

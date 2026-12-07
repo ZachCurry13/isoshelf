@@ -46,6 +46,11 @@ type Request struct {
 	// Signature, when set, is the project's signature over the image, which
 	// must verify before the file is placed (#5).
 	Signature *ImageSignature
+	// Local, when set, is a finished file to take instead of downloading one
+	// (a torrent client's completed file). It is copied, checked against
+	// Checksum and Signature and placed exactly like a download; URLs then
+	// only say where the file came from.
+	Local string
 }
 
 // Stage says what a download is doing.
@@ -160,7 +165,13 @@ func (c *Client) Download(ctx context.Context, req Request, progress func(Progre
 		if len(req.URLs) > 1 && req.Checksum == nil && url != req.URLs[0] {
 			break // mirrors are only safe when the bytes can be checked
 		}
-		result, err := c.download(ctx, req, url, part, progress)
+		var result *downloadState
+		var err error
+		if req.Local != "" {
+			result, err = copyLocal(ctx, req.Local, part, req.Filename, progress)
+		} else {
+			result, err = c.download(ctx, req, url, part, progress)
+		}
 		if err == nil {
 			placed, placeErr := c.place(ctx, req, part, final, url, result, progress)
 			if placeErr == nil {

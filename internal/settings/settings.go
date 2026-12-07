@@ -151,6 +151,8 @@ type Settings struct {
 	AppUpdateCheck *bool `json:"app_update_check,omitempty"`
 	// Appearance is how the page looks.
 	Appearance Appearance `json:"appearance,omitzero"`
+	// Torrent is the hand-off to a qBittorrent on another machine.
+	Torrent Torrent `json:"torrent,omitzero"`
 	// Sets are named groups of images, by catalog id, that fill any folder:
 	// "rescue kit", "everything for the lab". Made by the user, so Reset
 	// leaves them be.

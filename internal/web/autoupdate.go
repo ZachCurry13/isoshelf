@@ -56,10 +56,18 @@ func (s *Server) Run(ctx context.Context) {
 func (s *Server) watchForUpdates(ctx context.Context) {
 	tick := time.NewTicker(autoUpdateTick)
 	defer tick.Stop()
+	torrents := time.NewTicker(torrentPoll)
+	defer torrents.Stop()
+	// A torrent sent before isoshelf last stopped may have finished since.
+	s.mu.Lock()
+	s.torrentActive = s.loadSettings().Torrent.Configured()
+	s.mu.Unlock()
 	for {
 		select {
 		case <-ctx.Done():
 			return
+		case <-torrents.C:
+			s.pullTorrents(ctx)
 		case <-tick.C:
 			s.autoUpdateIfDue()
 			// Same tick, because both are "has enough time passed?" and

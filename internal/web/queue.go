@@ -50,6 +50,11 @@ type job struct {
 	// copy, when set, is a file to copy from the server rather than an
 	// image to download (fromserver.go).
 	copy *peer.SharedFile
+	// local is a finished torrent's file, as isoshelf reads it, to place
+	// instead of downloading; localFrom says where it came from, and
+	// torrentHash is the torrent in qBittorrent, settled afterwards
+	// (torrent.go).
+	local, localFrom, torrentHash string
 	// run is the download in progress, once it has started; it is where this
 	// job's progress and speed are kept, since more than one run at a time.
 	run *run
