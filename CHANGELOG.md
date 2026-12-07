@@ -17,6 +17,11 @@ last number rises for improvements to what it already does, like v0.3.3.
   updates still download directly. If qBittorrent can't be reached, isoshelf
   says so rather than downloading some other way.
 
+### Speeds in one unit
+- The downloads bar said the speed in MB/s and the limit in Mbit/s. Both are
+  now in the same unit: click them to switch between the two, and your
+  browser remembers which you chose.
+
 ## [v0.21.0] - 2026-12-07
 
 ### The test screen is a window you can work around

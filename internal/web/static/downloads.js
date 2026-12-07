@@ -65,7 +65,7 @@ function pendingBytes() {
 // downloadProgress describes a download that is running, in words and as a
 // fraction (null when there's no telling). With none given, the one that has
 // been running longest.
-function downloadProgress(run = downloads().running[0]) {
+function downloadProgress(run = downloads().running[0], withSpeed = true) {
   // The download carries its own progress, so the page can draw it and a
   // scan's card at the same time.
   if (!run) return { text: "Starting…", fraction: null, short: "Starting" };
@@ -75,7 +75,7 @@ function downloadProgress(run = downloads().running[0]) {
     let text = `${formatBytes(run.done)} of ${formatBytes(run.total)}`;
     const rate = downloadRate(run);
     if (rate > 0) {
-      text += ` · ${formatBytes(rate)}/s`;
+      if (withSpeed) text += ` · ${formatSpeed(rate)}`;
       const left = (run.total - run.done) / rate;
       if (left > 0 && left < 86400) text += ` · ${duration(left)} left`;
     }
