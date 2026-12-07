@@ -319,6 +319,8 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
+- **v0.20.2:** Test boot has a tablet (the mouse works), touch and a phone
+  keyboard, and keeps what a test writes in `test-boot` in the config folder.
 - **v0.20.0 (on branch `test-boot-in-browser`):** Test boot on a server: QEMU
   headless, its screen over a WebSocket to a small viewer in the page
   (`rfb.js`), behind a setting that is off by default. QEMU is in the container

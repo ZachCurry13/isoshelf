@@ -68,9 +68,9 @@ async function openScreen(item) {
     if (dialog.open) dialog.close();
   };
   $("screen-hide").onclick = finish;
-  canvas.addEventListener("focus", () => { status.textContent = "Typing and the mouse go to the test computer now. Press Tab to leave it."; });
-  canvas.addEventListener("blur", () => { status.textContent = "Click the screen to type in it."; });
   $("screen-stop").onclick = async () => { finish(); await stopTestBoot(); };
+  typingBox($("screen-type"));
+  $("screen-keyboard").onclick = () => $("screen-type").focus();
   dialog.addEventListener("close", () => { if (viewer) { viewer.stop(); viewer = null; } }, { once: true });
   dialog.showModal();
   status.textContent = "Starting the screen…";
@@ -102,6 +102,27 @@ async function stopTestBoot() {
     showNotice(err.message, true);
   }
   await refresh();
+}
+
+// typingBox turns an ordinary text box into the way to type into the test
+// computer: focusing it is what brings up a phone's keyboard. What is written
+// is passed on and the box stays empty.
+function typingBox(box) {
+  const special = new Set(["Enter", "Backspace", "Tab", "Escape", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowDown", "Delete"]);
+  box.value = "";
+  box.onkeydown = (e) => {
+    if (!viewer || !special.has(e.key)) return;
+    e.preventDefault();
+    viewer.press(KEYSYMS[e.key]);
+  };
+  box.oninput = (e) => {
+    if (viewer) {
+      if (e.inputType === "deleteContentBackward") viewer.press(KEYSYMS.Backspace);
+      else if (e.inputType === "insertLineBreak" || e.inputType === "insertParagraph") viewer.press(KEYSYMS.Enter);
+      else viewer.type(box.value);
+    }
+    box.value = "";
+  };
 }
 
 // testBootButton is the button for an image, on its row and in its details.

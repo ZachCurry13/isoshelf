@@ -6,6 +6,24 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.20.2] - 2026-12-07
+
+### Test boot: the keyboard and mouse, and where it writes
+- **The mouse works.** The test computer now has a tablet, which says where
+  the pointer is; the old plain mouse only said how far it moved, which doesn't
+  work for a screen seen from somewhere else.
+- **A phone or tablet can use it.** A finger works as the mouse, and a new
+  *Keyboard* button brings up the on-screen keyboard and types into the test.
+- The screen no longer moves under your finger when you touch it, and the
+  dialog fills a phone's screen properly.
+- **What a test writes goes in the config folder** (`test-boot` there), not the
+  system's temporary folder, so on a NAS it lands on the drive that holds the
+  app's config. QEMU removes the file as soon as it has made it: the room comes
+  back when the test ends, however it ends, and nothing piles up. A `.iso` is
+  read-only and writes nothing; a `.img` can write at most its own size.
+- **Not tried:** a graphical live system, where the mouse shows. The keyboard
+  was tried in the firmware's menus, and the tap's position checked.
+
 ## [v0.20.1] - 2026-12-07
 
 ### Test boot as a newer computer (UEFI) works in the container

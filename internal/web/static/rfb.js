@@ -53,7 +53,9 @@ class Viewer {
     await opened;
     await this.handshake();
     this.handshaken = true;
-    if (this.say) this.say("Click the screen to type in it.");
+    if (this.say) // One message that doesn't change on a touch: text that grew when the
+    // screen was tapped would move it out from under the finger.
+    this.say("Tap or click the screen to use it. On a phone, Keyboard types into it.");
     this.listen();
     await this.updates();
   }
@@ -222,14 +224,32 @@ class Viewer {
         this.down.delete(e.code);
         this.key(sym, false);
       }),
-      on("mousedown", (e) => { c.focus(); this.buttons |= this.bit(e); this.pointer(e); e.preventDefault(); }),
-      on("mouseup", (e) => { this.buttons &= ~this.bit(e); this.pointer(e); e.preventDefault(); }),
-      on("mousemove", (e) => this.pointer(e)),
+      // Pointer events, so a finger on a phone works the way a mouse does.
+      on("pointerdown", (e) => {
+        c.focus({ preventScroll: true });
+        c.setPointerCapture(e.pointerId);
+        this.buttons |= this.bit(e);
+        this.pointer(e);
+        e.preventDefault();
+      }),
+      on("pointerup", (e) => { this.buttons &= ~this.bit(e); this.pointer(e); e.preventDefault(); }),
+      on("pointercancel", () => { this.buttons = 0; }),
+      on("pointermove", (e) => this.pointer(e)),
       on("wheel", (e) => { this.pointer(e, e.deltaY); e.preventDefault(); }, { passive: false }),
       on("contextmenu", (e) => e.preventDefault()),
       on("blur", () => { for (const sym of this.down.values()) this.key(sym, false); this.down.clear(); }),
     ];
     this.unlisten = () => stops.forEach((f) => f());
+  }
+
+  // press taps one key; type sends text, one key after another. Both are for
+  // a phone's keyboard, which reports what was written rather than keys.
+  press(sym) { this.key(sym, true); this.key(sym, false); }
+  type(text) {
+    for (const ch of text) {
+      const cp = ch.codePointAt(0);
+      this.press(ch === "\n" ? KEYSYMS.Enter : cp < 0x100 ? cp : 0x01000000 + cp);
+    }
   }
 
   // sendCtrlAltDel is the one key combination a browser won't let through.
