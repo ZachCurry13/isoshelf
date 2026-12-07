@@ -410,7 +410,7 @@ alone is not an update.
   sample filename matches exactly one entry. Every problem is reported at once.
 - Scope: the sample drive is only an example. The default catalog should cover
   common and trending images (desktop, server/homelab, rescue tools), so users
-  can add images that aren't on their target yet. It has 99 entries: the
+  can add images that aren't on their target yet. It has 119 entries: the
   sample drive, the maintainer's Proxmox folder, the images people ask for
   first, and what people are talking about. Anything worth knowing goes in,
   even when isoshelf can't download it: an entry with only a page link still
@@ -420,7 +420,7 @@ alone is not an update.
   `docs/catalog-sources.md`.
 - An entry may write a release number into a file name when nothing gives
   it; if the project moves on, the Monday check says so, and
-  `docs/catalog-sources.md` lists them (none today). Fedora used to be one (#6) and follows
+  `docs/catalog-sources.md` lists them. Fedora used to be one (#6) and follows
   its newest release now, through the endoflife source and a named group in
   the file pattern.
 - Every catalog URL is the final address: tests can't replay redirects, and a

@@ -141,40 +141,32 @@ and moves ruled-out ones to "Ruled out" with the reason.
    link points to counts as the release, never a newer folder on the build
    server (those can be test builds). Version and file from where that link
    points, checksum from the `.sha256` beside it on `iso.builds.garudalinux.org`.
-   If the catalog can't follow that link, leave it out and say so.
+   If the catalog can't follow that link, leave it out and say so. Left out
+   2026-12-07: `latest.iso.sha256` is a redirect, and the recorder can't
+   replay one, so it needs a code change first.
 2. antiX
 3. MiniOS
-4. TUXEDO OS
-5. Puppy Linux
-6. AerynOS
-7. PCLinuxOS
-8. SparkyLinux
-9. ZimaOS
-10. Devuan
-11. Mageia
-12. Linux Lite
-13. Solus
-14. pearOS
-15. ChromeOS Flex (Google's own installer; probably link only)
-16. Exton
-17. CentOS Stream
-18. HackerOS
-19. Linuxfx
-20. KDE Linux
-21. Linux Mint MATE
-22. openSUSE Leap
-23. Manjaro KDE and GNOME
-24. Bazzite's KDE, desktop and NVIDIA variants
-25. Aurora
-26. Bluefin
-27. OPNsense
-28. Talos Linux
-29. Proxmox Datacenter Manager
-30. LibreELEC
-31. DietPi
-32. Umbrel
-33. Memtest86+
-34. ShredOS
+4. Puppy Linux
+5. PCLinuxOS
+6. SparkyLinux
+7. ZimaOS
+8. Mageia
+9. Linux Lite
+10. pearOS
+11. ChromeOS Flex (Google's own installer; probably link only)
+12. Exton
+13. HackerOS
+14. Linuxfx
+15. KDE Linux
+16. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+17. Aurora
+18. Bluefin
+19. OPNsense
+20. Talos Linux
+21. Proxmox Datacenter Manager
+22. LibreELEC
+23. Umbrel
+24. Memtest86+
 
 ### Manual entries to look at again
 
@@ -352,8 +344,8 @@ Checked live the same day, and all of them resolve in a full recorder run.
 ### Entries with a release number written in
 
 These need a catalog edit when the project ships a new release, because the
-file name carries a number no version source reports and the folder can't be
-listed to find it. None is left. Fedora was one until 2026-11-03 (#6) and now
+catalog's addresses carry the release's number or name: Devuan (`excalibur`),
+CentOS Stream (`10`) and both DietPi images (`Trixie`). Fedora was one until 2026-11-03 (#6) and now
 follows its newest release; PikaOS KDE was another until it became check-only.
 
 ### Sizes
@@ -399,3 +391,39 @@ runs is a server, because that's how people look for it.
   `files.kde.org/neon/images/desk/user/`, each with a `.sha256sum`, but that
   host redirects every file to a mirror, so no checksum can be read from the
   project's own site. The folder listing gives the version.
+
+## Added 2026-12-07: the first batch from the wish list
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Linux Mint MATE | endoflife `linuxmint` | `sha256sum.txt`, as the other editions | Torrent on `www.linuxmint.com/torrents/`. |
+| Manjaro KDE, GNOME | listing of `manjaro.org/products/download/x86/` | `{file}.sha256` on `download.manjaro.org` | Torrent beside the image. The same shape should make `manjaro-xfce` downloadable. |
+| Solus (four editions) | listing of `getsol.us/download/` (not the folders, which hold test builds) | `{file}.sha256sum` | Torrents under `downloads.getsol.us/torrents/`. |
+| TUXEDO OS | listing of `os.tuxedocomputers.com` | `checksums/{file}.sha256` | Torrent beside the image. |
+| AerynOS GNOME | listing of `aerynos.com/download/` | `{file}.sha256sum` on `cdn.aerynos.dev` | Magnet link only, so no torrent. |
+| Devuan netinstall, desktop | listing of `files.devuan.org/devuan_excalibur/installer-iso/SHA256SUMS.txt` | the same file | The project's torrent holds the whole release, not one image, so none is named. |
+| openSUSE Leap | endoflife `opensuse` | `{file}.sha512` | endoflife.date still said 16.0 on 2026-12-07, with a 16.1 folder already on the server. |
+| Bazzite KDE, GNOME, NVIDIA | github `ublue-os/bazzite` | `…-CHECKSUM` | As the Deck GNOME entry. |
+| CentOS Stream 10 DVD | listing of `mirror.stream.centos.org` | `{file}.SHA256SUM` | The boot image only has a `latest` name. |
+| DietPi (PC UEFI installer, Raspberry Pi 2/3/4) | github `MichaIng/DietPi` (version label) | `{file}.sha256` | Fixed names: an update is a changed checksum. |
+| ShredOS (64-bit) | github `PartialVolume/shredos.x86_64` | asset digest | |
+
+Left out the same day:
+
+- **Torrent-only** (needs a code change and a release first): the one worth
+  adding is Kali's live image, already an update-check entry, with its checksum
+  in `SHA256SUMS` on `kali.download`.
+- **OPNsense**: images are `.iso.bz2`, which isoshelf can't unpack.
+- **Memtest86+**: the `.iso.zip` unpacks to `memtest.iso`, which isoshelf would
+  not recognize afterwards.
+- **Talos Linux**: its GitHub release list is over the 8 MiB isoshelf reads.
+- **Proxmox Datacenter Manager** (SHA256SUMS and torrent are fine): with a
+  fourth Proxmox entry, a renamed Proxmox VE disc labeled `PVE` no longer gets
+  a suggestion (`internal/identify`).
+- **antiX, SparkyLinux, Linux Lite**: images on SourceForge or mirrors, and no
+  checksum file on the project's own site was found.
+- **Mageia, MiniOS, ZimaOS, LibreELEC, KDE Linux, Aurora, Bluefin**: one quick
+  look found no download address (some pages are built by script); not looked
+  at closely.
+- **PCLinuxOS, Puppy, pearOS, ChromeOS Flex, Exton, HackerOS, Linuxfx,
+  Umbrel**: not looked at.

@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026120702 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120703 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -754,7 +754,7 @@ name = "Parrot OS Home"
 arch = "x86_64"
 match = 'Parrot-home-(?P<version>\d+\.\d+(?:\.\d+)?)_amd64\.iso'
 samples = ["Parrot-home-6.2_amd64.iso"]
-size = 4165287936
+size = 3503013888
 page = "https://www.parrotsec.org/download/"
 category = "security"
 family = "parrot"
@@ -778,7 +778,7 @@ name = "Parrot OS Security"
 arch = "x86_64"
 match = 'Parrot-security-(?P<version>\d+\.\d+(?:\.\d+)?)_amd64\.iso'
 samples = ["Parrot-security-7.3_amd64.iso"]
-size = 8682078208
+size = 7772276736
 page = "https://www.parrotsec.org/download/"
 category = "security"
 family = "parrot"
@@ -1717,7 +1717,7 @@ name = "Rocky Linux (minimal)"
 arch = "x86_64"
 match = 'Rocky-(?P<version>\d+\.\d+)-x86_64-minimal\.iso'
 samples = ["Rocky-10.2-x86_64-minimal.iso"]
-size = 2072444928
+size = 1592983552
 popular = true
 page = "https://rockylinux.org/download"
 category = "server"
@@ -1793,7 +1793,7 @@ name = "Raspberry Pi OS (64-bit, desktop)"
 arch = "arm64"
 match = '(?P<version>\d{4}-\d{2}-\d{2})-raspios-[a-z]+-arm64\.img\.xz'
 samples = ["2026-09-15-raspios-trixie-arm64.img.xz"]
-size = 1364720984
+size = 1184920784
 popular = true
 page = "https://www.raspberrypi.com/software/operating-systems/"
 category = "boards"
@@ -2252,3 +2252,498 @@ type = "listing"
 # to a mirror, and checksums must come from the project's own site.
 url = "https://files.kde.org/neon/images/desk/user/"
 regex = 'href="(?P<version>\d{8}-\d{4})/"'
+
+# Added 2026-12-07: the first batch from the wish list.
+
+[[entry]]
+id = "linuxmint-mate"
+name = "Linux Mint MATE"
+arch = "x86_64"
+match = 'linuxmint-(?P<version>\d+(?:\.\d+)*)-mate-64bit\.iso'
+samples = ["linuxmint-22.3-mate-64bit.iso"]
+size = 3134275584
+page = "https://linuxmint.com/download.php"
+category = "desktop"
+family = "linuxmint"
+icon = "disc"
+site = "https://linuxmint.com/"
+forum = "https://forums.linuxmint.com/"
+
+[entry.source]
+type = "endoflife"
+product = "linuxmint"
+channel = "latest"
+cycles = '\d+(?:\.\d+)*' # numbered releases only, not LMDE
+
+[entry.artifact]
+base = "https://mirrors.edge.kernel.org/linuxmint/stable/{cycle}/"
+file = 'linuxmint-{cycle}-mate-64bit\.iso'
+manifest = "sha256sum.txt"
+torrent = "https://www.linuxmint.com/torrents/{file}.torrent"
+
+[[entry]]
+id = "tuxedo-os"
+name = "TUXEDO OS"
+arch = "x86_64"
+match = 'TUXEDO-OS-(?P<version>\d{12})\.iso'
+samples = ["TUXEDO-OS-202610191505.iso"]
+size = 5006731264
+page = "https://os.tuxedocomputers.com/"
+category = "desktop"
+family = "tuxedo"
+icon = "disc"
+site = "https://www.tuxedocomputers.com/en/TUXEDO-OS_1.tuxedo"
+forum = "https://www.reddit.com/r/tuxedocomputers/"
+
+[entry.source]
+type = "listing"
+url = "https://os.tuxedocomputers.com/"
+regex = 'TUXEDO-OS-(?P<version>\d{12})\.iso'
+
+[entry.artifact]
+base = "https://os.tuxedocomputers.com/"
+file = 'TUXEDO-OS-{version}\.iso'
+manifest = "checksums/{file}.sha256"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "manjaro-kde"
+name = "Manjaro KDE Plasma"
+arch = "x86_64"
+match = 'manjaro-kde-(?P<version>\d+\.\d+\.\d+)-\d{6}-linux\d+\.iso'
+samples = ["manjaro-kde-26.1.0-260812-linux71.iso"]
+size = 5534201856
+page = "https://manjaro.org/products/download/x86/"
+category = "desktop"
+family = "manjaro"
+icon = "disc"
+site = "https://manjaro.org/"
+forum = "https://forum.manjaro.org/"
+
+[entry.source]
+type = "listing"
+url = "https://manjaro.org/products/download/x86/"
+regex = 'manjaro-kde-(?P<version>\d+\.\d+\.\d+)-\d{6}-linux\d+\.iso'
+
+[entry.artifact]
+base = "https://download.manjaro.org/kde/{version}/"
+file = 'manjaro-kde-{version}-\d{6}-linux\d+\.iso'
+manifest = "{file}.sha256"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "manjaro-gnome"
+name = "Manjaro GNOME"
+arch = "x86_64"
+match = 'manjaro-gnome-(?P<version>\d+\.\d+\.\d+)-\d{6}-linux\d+\.iso'
+samples = ["manjaro-gnome-26.1.0-260812-linux71.iso"]
+size = 5299992576
+page = "https://manjaro.org/products/download/x86/"
+category = "desktop"
+family = "manjaro"
+icon = "disc"
+site = "https://manjaro.org/"
+forum = "https://forum.manjaro.org/"
+
+[entry.source]
+type = "listing"
+url = "https://manjaro.org/products/download/x86/"
+regex = 'manjaro-gnome-(?P<version>\d+\.\d+\.\d+)-\d{6}-linux\d+\.iso'
+
+[entry.artifact]
+base = "https://download.manjaro.org/gnome/{version}/"
+file = 'manjaro-gnome-{version}-\d{6}-linux\d+\.iso'
+manifest = "{file}.sha256"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "bazzite-kde"
+name = "Bazzite (KDE, stable)"
+arch = "x86_64"
+match = 'bazzite-stable-live-amd64\.iso'
+fixed_name = true
+samples = ["bazzite-stable-live-amd64.iso"]
+size = 8391254016
+page = "https://bazzite.gg/"
+category = "gaming"
+family = "bazzite"
+icon = "disc"
+site = "https://bazzite.gg/"
+forum = "https://universal-blue.discourse.group/"
+
+[entry.source]
+type = "github"
+repo = "ublue-os/bazzite"
+tag = '(?P<version>\d+\.\d{8}(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://download.bazzite.gg/"
+file = 'bazzite-stable-live-amd64\.iso'
+manifest = "bazzite-stable-live-amd64.iso-CHECKSUM"
+
+[[entry]]
+id = "bazzite-gnome"
+name = "Bazzite (GNOME, stable)"
+arch = "x86_64"
+match = 'bazzite-gnome-stable-live-amd64\.iso'
+fixed_name = true
+samples = ["bazzite-gnome-stable-live-amd64.iso"]
+size = 7462037504
+page = "https://bazzite.gg/"
+category = "gaming"
+family = "bazzite"
+icon = "disc"
+site = "https://bazzite.gg/"
+forum = "https://universal-blue.discourse.group/"
+
+[entry.source]
+type = "github"
+repo = "ublue-os/bazzite"
+tag = '(?P<version>\d+\.\d{8}(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://download.bazzite.gg/"
+file = 'bazzite-gnome-stable-live-amd64\.iso'
+manifest = "bazzite-gnome-stable-live-amd64.iso-CHECKSUM"
+
+[[entry]]
+id = "bazzite-nvidia-open"
+name = "Bazzite NVIDIA (KDE, stable)"
+arch = "x86_64"
+match = 'bazzite-nvidia-open-stable-live-amd64\.iso'
+fixed_name = true
+samples = ["bazzite-nvidia-open-stable-live-amd64.iso"]
+size = 9102135296
+page = "https://bazzite.gg/"
+category = "gaming"
+family = "bazzite"
+icon = "disc"
+site = "https://bazzite.gg/"
+forum = "https://universal-blue.discourse.group/"
+
+[entry.source]
+type = "github"
+repo = "ublue-os/bazzite"
+tag = '(?P<version>\d+\.\d{8}(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://download.bazzite.gg/"
+file = 'bazzite-nvidia-open-stable-live-amd64\.iso'
+manifest = "bazzite-nvidia-open-stable-live-amd64.iso-CHECKSUM"
+
+[[entry]]
+id = "bazzite-gnome-nvidia-open"
+name = "Bazzite NVIDIA (GNOME, stable)"
+arch = "x86_64"
+match = 'bazzite-gnome-nvidia-open-stable-live-amd64\.iso'
+fixed_name = true
+samples = ["bazzite-gnome-nvidia-open-stable-live-amd64.iso"]
+size = 8168753152
+page = "https://bazzite.gg/"
+category = "gaming"
+family = "bazzite"
+icon = "disc"
+site = "https://bazzite.gg/"
+forum = "https://universal-blue.discourse.group/"
+
+[entry.source]
+type = "github"
+repo = "ublue-os/bazzite"
+tag = '(?P<version>\d+\.\d{8}(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://download.bazzite.gg/"
+file = 'bazzite-gnome-nvidia-open-stable-live-amd64\.iso'
+manifest = "bazzite-gnome-nvidia-open-stable-live-amd64.iso-CHECKSUM"
+
+[[entry]]
+id = "solus-plasma"
+name = "Solus Plasma"
+arch = "x86_64"
+match = 'Solus-Plasma-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Solus-Plasma-Release-2026-04-18.iso"]
+size = 4056121344
+page = "https://getsol.us/download/"
+category = "desktop"
+family = "solus"
+icon = "disc"
+site = "https://getsol.us/"
+forum = "https://discuss.getsol.us/"
+
+[entry.source]
+type = "listing"
+url = "https://getsol.us/download/"
+regex = 'Solus-Plasma-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+
+[entry.artifact]
+base = "https://downloads.getsol.us/isos/{version}/"
+file = 'Solus-Plasma-Release-{version}\.iso'
+manifest = "{file}.sha256sum"
+torrent = "https://downloads.getsol.us/torrents/{file}.torrent"
+
+[[entry]]
+id = "solus-gnome"
+name = "Solus GNOME"
+arch = "x86_64"
+match = 'Solus-GNOME-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Solus-GNOME-Release-2026-04-18.iso"]
+size = 4173447168
+page = "https://getsol.us/download/"
+category = "desktop"
+family = "solus"
+icon = "disc"
+site = "https://getsol.us/"
+forum = "https://discuss.getsol.us/"
+
+[entry.source]
+type = "listing"
+url = "https://getsol.us/download/"
+regex = 'Solus-GNOME-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+
+[entry.artifact]
+base = "https://downloads.getsol.us/isos/{version}/"
+file = 'Solus-GNOME-Release-{version}\.iso'
+manifest = "{file}.sha256sum"
+torrent = "https://downloads.getsol.us/torrents/{file}.torrent"
+
+[[entry]]
+id = "solus-budgie"
+name = "Solus Budgie"
+arch = "x86_64"
+match = 'Solus-Budgie-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Solus-Budgie-Release-2026-04-18.iso"]
+size = 4338690048
+page = "https://getsol.us/download/"
+category = "desktop"
+family = "solus"
+icon = "disc"
+site = "https://getsol.us/"
+forum = "https://discuss.getsol.us/"
+
+[entry.source]
+type = "listing"
+url = "https://getsol.us/download/"
+regex = 'Solus-Budgie-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+
+[entry.artifact]
+base = "https://downloads.getsol.us/isos/{version}/"
+file = 'Solus-Budgie-Release-{version}\.iso'
+manifest = "{file}.sha256sum"
+torrent = "https://downloads.getsol.us/torrents/{file}.torrent"
+
+[[entry]]
+id = "solus-xfce"
+name = "Solus Xfce"
+arch = "x86_64"
+match = 'Solus-Xfce-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+samples = ["Solus-Xfce-Release-2026-04-18.iso"]
+size = 3804708864
+page = "https://getsol.us/download/"
+category = "desktop"
+family = "solus"
+icon = "disc"
+site = "https://getsol.us/"
+forum = "https://discuss.getsol.us/"
+
+[entry.source]
+type = "listing"
+url = "https://getsol.us/download/"
+regex = 'Solus-Xfce-Release-(?P<version>\d{4}-\d{2}-\d{2})\.iso'
+
+[entry.artifact]
+base = "https://downloads.getsol.us/isos/{version}/"
+file = 'Solus-Xfce-Release-{version}\.iso'
+manifest = "{file}.sha256sum"
+torrent = "https://downloads.getsol.us/torrents/{file}.torrent"
+
+[[entry]]
+id = "aerynos-gnome"
+name = "AerynOS (GNOME)"
+arch = "x86_64"
+match = 'aerynOS-(?P<version>\d{4}\.\d{2})-GNOME-live-x86_64\.iso'
+samples = ["aerynOS-2026.11-GNOME-live-x86_64.iso"]
+size = 2559393792
+page = "https://aerynos.com/download/"
+category = "desktop"
+family = "aerynos"
+icon = "disc"
+site = "https://aerynos.com/"
+forum = "https://github.com/orgs/AerynOS/discussions"
+
+[entry.source]
+type = "listing"
+url = "https://aerynos.com/download/"
+regex = 'aerynOS-(?P<version>\d{4}\.\d{2})-GNOME-live-x86_64\.iso'
+
+[entry.artifact]
+base = "https://cdn.aerynos.dev/isos/"
+file = 'aerynOS-{version}-GNOME-live-x86_64\.iso'
+manifest = "{file}.sha256sum"
+
+[[entry]]
+id = "devuan-netinstall"
+name = "Devuan netinstall"
+arch = "x86_64"
+match = 'devuan_[a-z]+_(?P<version>\d+(?:\.\d+)+)_amd64_netinstall\.iso'
+samples = ["devuan_excalibur_6.1.1_amd64_netinstall.iso"]
+size = 622985216
+page = "https://www.devuan.org/get-devuan"
+category = "desktop"
+family = "devuan"
+icon = "disc"
+site = "https://www.devuan.org/"
+forum = "https://dev1galaxy.org/"
+
+[entry.source]
+# Excalibur is written in: a new Devuan release needs a catalog edit.
+type = "listing"
+url = "https://files.devuan.org/devuan_excalibur/installer-iso/SHA256SUMS.txt"
+regex = 'devuan_excalibur_(?P<version>\d+(?:\.\d+)+)_amd64_netinstall\.iso'
+
+[entry.artifact]
+base = "https://files.devuan.org/devuan_excalibur/installer-iso/"
+file = 'devuan_excalibur_{version}_amd64_netinstall\.iso'
+manifest = "SHA256SUMS.txt"
+
+[[entry]]
+id = "devuan-desktop"
+name = "Devuan desktop"
+arch = "x86_64"
+match = 'devuan_[a-z]+_(?P<version>\d+(?:\.\d+)+)_amd64_desktop\.iso'
+samples = ["devuan_excalibur_6.1.1_amd64_desktop.iso"]
+size = 4630773760
+page = "https://www.devuan.org/get-devuan"
+category = "desktop"
+family = "devuan"
+icon = "disc"
+site = "https://www.devuan.org/"
+forum = "https://dev1galaxy.org/"
+
+[entry.source]
+type = "listing"
+url = "https://files.devuan.org/devuan_excalibur/installer-iso/SHA256SUMS.txt"
+regex = 'devuan_excalibur_(?P<version>\d+(?:\.\d+)+)_amd64_desktop\.iso'
+
+[entry.artifact]
+base = "https://files.devuan.org/devuan_excalibur/installer-iso/"
+file = 'devuan_excalibur_{version}_amd64_desktop\.iso'
+manifest = "SHA256SUMS.txt"
+
+[[entry]]
+id = "opensuse-leap"
+name = "openSUSE Leap (offline installer)"
+arch = "x86_64"
+match = 'Leap-(?P<version>\d+\.\d+)-offline-installer-x86_64(?:-Build[\d.]+)?\.install\.iso'
+samples = ["Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"]
+size = 4538236928
+page = "https://get.opensuse.org/leap/"
+category = "desktop"
+family = "opensuse"
+icon = "disc"
+site = "https://www.opensuse.org/"
+forum = "https://forums.opensuse.org/"
+
+[entry.source]
+type = "endoflife"
+product = "opensuse"
+channel = "latest"
+
+[entry.artifact]
+base = "https://download.opensuse.org/distribution/leap/{cycle}/offline/"
+file = 'Leap-{cycle}-offline-installer-x86_64-Build[\d.]+\.install\.iso'
+manifest = "{file}.sha512"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "centos-stream-10-dvd"
+name = "CentOS Stream 10 (DVD)"
+arch = "x86_64"
+match = 'CentOS-Stream-10-(?P<version>\d{8}\.\d+)-x86_64-dvd1\.iso'
+samples = ["CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"]
+size = 10969153536
+page = "https://www.centos.org/download/"
+category = "server"
+family = "centos"
+icon = "disc"
+site = "https://www.centos.org/"
+forum = "https://forums.centos.org/"
+
+[entry.source]
+type = "listing"
+url = "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/"
+regex = 'CentOS-Stream-10-(?P<version>\d{8}\.\d+)-x86_64-dvd1\.iso'
+
+[entry.artifact]
+base = "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/"
+file = 'CentOS-Stream-10-{version}-x86_64-dvd1\.iso'
+manifest = "{file}.SHA256SUM"
+
+[[entry]]
+id = "shredos"
+name = "ShredOS"
+arch = "x86_64"
+match = 'shredos-[\d.]+_\d+_x86-64_v(?P<version>\d+\.\d+\.\d+)_\d{8}\.iso'
+samples = ["shredos-2025.11_32_x86-64_v0.43.1_20261010.iso"]
+size = 358612992
+page = "https://github.com/PartialVolume/shredos.x86_64/releases"
+category = "rescue"
+family = "shredos"
+icon = "disc"
+site = "https://github.com/PartialVolume/shredos.x86_64"
+forum = "https://github.com/PartialVolume/shredos.x86_64/issues"
+
+[entry.source]
+type = "github"
+repo = "PartialVolume/shredos.x86_64"
+tag = 'v[\d.]+_\d+_x86-64_(?P<version>\d+\.\d+\.\d+)'
+asset = 'shredos-[\d.]+_\d+_x86-64_v[\d.]+_\d{8}\.iso'
+
+[[entry]]
+id = "dietpi-pc-uefi"
+name = "DietPi installer (PC, UEFI)"
+arch = "x86_64"
+match = 'DietPi_NativePC-UEFI-x86_64-Trixie_Installer\.iso'
+fixed_name = true
+samples = ["DietPi_NativePC-UEFI-x86_64-Trixie_Installer.iso"]
+size = 845152256
+page = "https://dietpi.com/#download"
+category = "server"
+family = "dietpi"
+icon = "disc"
+site = "https://dietpi.com/"
+forum = "https://dietpi.com/forum/"
+
+[entry.source]
+type = "github"
+repo = "MichaIng/DietPi"
+tag = 'v(?P<version>\d+\.\d+(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://dietpi.com/downloads/images/"
+file = 'DietPi_NativePC-UEFI-x86_64-Trixie_Installer\.iso'
+manifest = "DietPi_NativePC-UEFI-x86_64-Trixie_Installer.iso.sha256"
+
+[[entry]]
+id = "dietpi-rpi"
+name = "DietPi (Raspberry Pi 2/3/4, 64-bit)"
+arch = "arm64"
+match = 'DietPi_RPi234-ARMv8-Trixie\.img\.xz'
+fixed_name = true
+samples = ["DietPi_RPi234-ARMv8-Trixie.img.xz"]
+size = 215245268
+page = "https://dietpi.com/#download"
+category = "boards"
+family = "dietpi"
+icon = "disc"
+site = "https://dietpi.com/"
+forum = "https://dietpi.com/forum/"
+
+[entry.source]
+type = "github"
+repo = "MichaIng/DietPi"
+tag = 'v(?P<version>\d+\.\d+(?:\.\d+)?)'
+
+[entry.artifact]
+base = "https://dietpi.com/downloads/images/"
+file = 'DietPi_RPi234-ARMv8-Trixie\.img\.xz'
+manifest = "DietPi_RPi234-ARMv8-Trixie.img.xz.sha256"

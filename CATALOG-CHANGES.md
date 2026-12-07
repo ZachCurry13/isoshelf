@@ -11,6 +11,19 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Added: 20 images (revision 2026120703)
+- **Desktop:** Linux Mint MATE, Manjaro KDE Plasma and GNOME, Solus (Plasma,
+  GNOME, Budgie and Xfce), TUXEDO OS, AerynOS (GNOME), Devuan (netinstall and
+  desktop), openSUSE Leap (offline installer).
+- **Gaming:** Bazzite KDE, GNOME, and the NVIDIA builds of both.
+- **Server and boards:** CentOS Stream 10 (DVD), DietPi (PC installer for UEFI,
+  and Raspberry Pi 2, 3 and 4).
+- **Rescue and tools:** ShredOS.
+
+Linux Mint MATE, Manjaro, Solus, TUXEDO OS and openSUSE Leap also name the
+project's official torrent. The size hints of Parrot (Home and Security), Rocky
+Linux and Raspberry Pi OS (desktop) were measured again.
+
 ### Changed: Nobara
 Nobara now publishes one **Desktop** image, which is added. The Official (KDE),
 GNOME and KDE editions are no longer on its download page, so they are links

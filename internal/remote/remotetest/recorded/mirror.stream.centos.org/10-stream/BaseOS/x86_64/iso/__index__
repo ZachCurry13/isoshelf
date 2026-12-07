@@ -1,0 +1,164 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+ <head>
+  <title>Index of /10-stream/BaseOS/x86_64/iso</title>
+  <link rel="stylesheet" href="/centos-design/css/centos-listindex.css" type="text/css">
+ </head>
+ <body>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+  <title>CentOS Stream Mirror</title>
+  <link rel="icon" href="https://www.centos.org/assets/icons/favicon-16.png" sizes="16x16" />
+  <link rel="icon" href="https://www.centos.org/assets/icons/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="https://www.centos.org/assets/icons/favicon.svg" sizes="any" />
+  <link rel="apple-touch-icon" href="https://www.centos.org/assets/icons/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="https://www.centos.org/site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Code+Pro:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/stackoverflow-light.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/highlightjs-copy@1.0.3/dist/highlightjs-copy.min.css" />
+  <link rel="stylesheet" href="https://www.centos.org/assets/css/base/stylesheet.min.css" />
+</head>
+<body id="top" class="bg-dots">
+
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark bg-image shadow" aria-label="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="https://www.centos.org/"><img src="https://www.centos.org/assets/img/centos-whitelogo.svg" height="32" alt="The CentOS Project" /></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a  href="https://www.centos.org/download" class="nav-link" role="presentation"><i class="fas fa-download me-2"></i>Download</a>
+                  </li>
+                <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-2" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-info-circle me-2"></i>About</a>
+          <ul class="dropdown-menu dropdown-menu-dark shadow" aria-labelledby="navbarDropdown-2">
+                        <li><a class="dropdown-item" role="presentation" href="https://www.centos.org/about">About CentOS</a></li>
+                                    <li><a class="dropdown-item" role="presentation" href="https://www.centos.org/sigs">Special Interest Groups (SIGs)</a></li>
+                                    <li><a class="dropdown-item" role="presentation" href="https://www.centos.org/about/governance">Governance</a></li>
+                                    <li><a class="dropdown-item" role="presentation" href="https://www.centos.org/code-of-conduct">Code of Conduct</a></li>
+                                    <li><a class="dropdown-item" role="presentation" href="https://www.centos.org/sponsors">Sponsors</a></li>
+                        </ul>
+        </li>
+        </ul>
+    </div>
+  </div>
+</nav>
+<main class="container bg-body p-3">
+  <div class="row align-items-center small mb-3">
+    <div class="col">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a class="link-offset-3 link-offset-3-hover link-underline link-underline-opacity-25 link-underline-opacity-75-hover" href="https://www.centos.org">Home</a></li>
+          <li class="breadcrumb-item active">CentOS Stream Mirror</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <div class="row justify-content-center my-5">
+    <div class="col">
+            <div class="h1">CentOS Stream Mirror</div>
+                </div>
+  </div>
+  <div class="row justify-content-center mb-4">
+    <div class="col content">
+
+                  <p class="alert alert-success">This directory tree contains new CentOS Stream releases, starting from release '9-stream'<br> For previous CentOS Linux releases , see <a href="http://mirror.centos.org">CentOS mirror</a>.<br></p>
+            
+  <table id="indexlist">
+   <tr class="indexhead"><th class="indexcolicon"><img src="/icons/blank.gif" alt="[ICO]"></th><th class="indexcolname"><a href="?C=N;O=D">Name</a></th><th class="indexcollastmod"><a href="?C=M;O=A">Last modified</a></th><th class="indexcolsize"><a href="?C=S;O=A">Size</a></th><th class="indexcoldesc"><a href="?C=D;O=A">Description</a></th></tr>
+   <tr class="indexbreakrow"><th colspan="5"><hr></th></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/back.gif" alt="[PARENTDIR]"></td><td class="indexcolname"><a href="/10-stream/BaseOS/x86_64/">Parent Directory</a></td><td class="indexcollastmod">&nbsp;</td><td class="indexcolsize">  - </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-boot.iso">CentOS-Stream-10-20261130.0-x86_64-boot.iso</a></td><td class="indexcollastmod">2026-11-30 04:16  </td><td class="indexcolsize">942M</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-boot.iso.MD5SUM">CentOS-Stream-10-20261130.0-x86_64-boot.iso.MD5SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">148 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-boot.iso.SHA1SUM">CentOS-Stream-10-20261130.0-x86_64-boot.iso.SHA1SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">157 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-boot.iso.SHA256SUM">CentOS-Stream-10-20261130.0-x86_64-boot.iso.SHA256SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">183 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/text.gif" alt="[TXT]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-boot.iso.manifest">CentOS-Stream-10-20261130.0-x86_64-boot.iso.manifest</a></td><td class="indexcollastmod">2026-11-30 04:16  </td><td class="indexcolsize"> 10K</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-dvd1.iso">CentOS-Stream-10-20261130.0-x86_64-dvd1.iso</a></td><td class="indexcollastmod">2026-11-30 04:22  </td><td class="indexcolsize"> 10G</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.MD5SUM">CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.MD5SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">150 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.SHA1SUM">CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.SHA1SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">159 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.SHA256SUM">CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.SHA256SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">185 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/text.gif" alt="[TXT]"></td><td class="indexcolname"><a href="CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.manifest">CentOS-Stream-10-20261130.0-x86_64-dvd1.iso.manifest</a></td><td class="indexcollastmod">2026-11-30 04:19  </td><td class="indexcolsize">351K</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-boot.iso">CentOS-Stream-10-latest-x86_64-boot.iso</a></td><td class="indexcollastmod">2026-11-30 04:16  </td><td class="indexcolsize">942M</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-boot.iso.MD5SUM">CentOS-Stream-10-latest-x86_64-boot.iso.MD5SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">140 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-boot.iso.SHA1SUM">CentOS-Stream-10-latest-x86_64-boot.iso.SHA1SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">149 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-boot.iso.SHA256SUM">CentOS-Stream-10-latest-x86_64-boot.iso.SHA256SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">175 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-dvd1.iso">CentOS-Stream-10-latest-x86_64-dvd1.iso</a></td><td class="indexcollastmod">2026-11-30 04:22  </td><td class="indexcolsize"> 10G</td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-dvd1.iso.MD5SUM">CentOS-Stream-10-latest-x86_64-dvd1.iso.MD5SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">142 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-dvd1.iso.SHA1SUM">CentOS-Stream-10-latest-x86_64-dvd1.iso.SHA1SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">151 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="CentOS-Stream-10-latest-x86_64-dvd1.iso.SHA256SUM">CentOS-Stream-10-latest-x86_64-dvd1.iso.SHA256SUM</a></td><td class="indexcollastmod">2026-11-30 15:12  </td><td class="indexcolsize">177 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="MD5SUM">MD5SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">298 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="even"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="SHA1SUM">SHA1SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">316 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="odd"><td class="indexcolicon"><img src="/icons/unknown.gif" alt="[   ]"></td><td class="indexcolname"><a href="SHA256SUM">SHA256SUM</a></td><td class="indexcollastmod">2026-11-30 04:34  </td><td class="indexcolsize">368 </td><td class="indexcoldesc">&nbsp;</td></tr>
+   <tr class="indexbreakrow"><th colspan="5"><hr></th></tr>
+</table>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer small bg-dark bg-image text-light">
+  
+    <div class="container border-5 border-top border-primary">
+  <div class="row">
+
+    <div class="mt-3 col-sm-12 col-lg-8">
+      <div class="lead">Community-driven free software effort focused around the goal of providing a
+rich base platform for open source communities to build upon.
+</div>
+  </div>
+
+    <div class="my-3 col-sm-12 col-lg-4 d-flex justify-content-sm-start justify-content-lg-end">
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://youtube.com/TheCentOSProject" role="button" aria-label="YouTube" data-bs-placement="bottom" data-bs-title="YouTube"><i class="fab fa-youtube"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://fosstodon.org/@centos" role="button" aria-label="Mastodon" data-bs-placement="bottom" data-bs-title="Mastodon"><i class="fab fa-mastodon"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://www.facebook.com/CentOSProject" role="button" aria-label="Facebook" data-bs-placement="bottom" data-bs-title="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://www.linkedin.com/company/centos-project/" role="button" aria-label="LinkedIn" data-bs-placement="bottom" data-bs-title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://x.com/centos" role="button" aria-label="x" data-bs-placement="bottom" data-bs-title="x"><i class="fab fa-x-twitter"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://discussion.fedoraproject.org/c/neighbors/centos/" role="button" aria-label="Discourse" data-bs-placement="bottom" data-bs-title="Discourse"><i class="fab fa-discourse"></i></a>
+    <a class="btn border-0 btn-outline-primary fs-4" href="https://www.reddit.com/r/CentOS/" role="button" aria-label="Reddit" data-bs-placement="bottom" data-bs-title="Reddit"><i class="fab fa-reddit"></i></a>
+      </div>
+  
+</div>
+
+  </div>
+  
+  
+    <div class="container py-1">
+    <div class="row my-3">
+  <div class="col">Copyright &copy; 2026 The CentOS Project <a href="https://www.centos.org/legal" class="border-start ms-2 ps-2 link-light link-offset-3 link-offset-3-hover link-underline-light link-underline-opacity-25 link-underline-opacity-75-hover">Legal</a><a href="https://www.centos.org/legal/privacy" class="border-start ms-2 ps-2 link-light link-offset-3 link-offset-3-hover link-underline-light link-underline-opacity-25 link-underline-opacity-75-hover">Privacy</a><a href="https://git.centos.org/centos/centos.org" class="border-start ms-2 ps-2 link-light link-offset-3 link-offset-3-hover link-underline-light link-underline-opacity-25 link-underline-opacity-75-hover">Site source</a></div>
+</div>
+
+  </div>
+  </footer>
+
+
+<!-- BackToTop -->
+<script src="https://unpkg.com/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js"></script>
+<script>
+  addBackToTop({
+    diameter: 56,
+    backgroundColor: "#a14f8c",
+    textColor: "#fff",
+  });
+</script>
+
+<!-- Bootstrap -->
+<script src="https://www.centos.org/assets/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Initialize Tooltips
+  const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+  const tooltipList = [...tooltipTriggerList].map((tooltipTriggerEl) => new bootstrap.Tooltip(tooltipTriggerEl));
+</script>
+
+</body>
+</html>
+</body></html>
