@@ -53,6 +53,7 @@ function renderDetails() {
     el("div", { class: "muted" }, statusHelp(item.status)),
     item.note ? el("div", { class: "note" }, item.note) : null,
     cautionOf(item) ? el("div", { class: "note" }, icon("alert-16"), ` ${cautionOf(item)}`) : null,
+    item.boot_check ? el("div", { class: "note" }, icon("alert-16"), ` ${item.boot_check}`) : null,
   ]));
 
   if (item.path) {
@@ -94,6 +95,7 @@ function renderDetails() {
   if (item.find) parts.push(detailRow("Where to find it", el("div", {}, item.find)));
 
   const links = linkList(item);
+  if (item.credentials) parts.push(detailRow("Login", credentialsNote(item.credentials)));
   if (links.length) parts.push(detailRow("Links", el("div", { class: "detail-links" }, links)));
 
   const buttons = [];
@@ -114,6 +116,7 @@ function renderDetails() {
     }, "What is this?"));
   }
   buttons.push(bootableButton(item, false));
+  buttons.push(testBootButton(item));
   if (item.path && item.assigned) {
     buttons.push(el("button", {
       type: "button", class: "btn", disabled: scanning(),
@@ -231,3 +234,13 @@ function linkList(item) {
     .map(([label, url]) => el("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, label));
 }
 
+
+// credentialsNote words a documented login as what it is: what the project
+// says, with the page to check it against.
+function credentialsNote(c) {
+  const said = [c.user && `user ${c.user}`, c.password && `password ${c.password}`].filter(Boolean).join(", ");
+  return el("div", {},
+    el("div", {}, [said, c.note].filter(Boolean).join(". ")),
+    el("div", { class: "muted" }, "The project documents this; isoshelf didn't find it out. ",
+      el("a", { href: c.source, target: "_blank", rel: "noopener noreferrer" }, "Read it there")));
+}

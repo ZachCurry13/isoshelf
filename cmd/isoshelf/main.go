@@ -26,6 +26,7 @@ Usage:
   isoshelf scan  [flags] [folder]   list the images in a folder (offline)
   isoshelf check [flags] [folder]   list them and check for updates online
   isoshelf update [flags] [folder]  download and verify every update it can
+  isoshelf recheck [folder]         read every hashed image again and say which changed (reads only)
   isoshelf password [username]      set the username and password for the page
   isoshelf version                  print the version
 
@@ -114,7 +115,7 @@ func run(ctx context.Context, args []string, e *env) int {
 	cmd := "ui"
 	if len(args) > 0 && (args[0] == "" || args[0][0] != '-') {
 		switch args[0] {
-		case "ui", "scan", "check", "update":
+		case "ui", "scan", "check", "update", "recheck":
 			cmd, args = args[0], args[1:]
 		case "password":
 			if err := setPassword(e, os.Stdin, args[1:]); err != nil {
@@ -151,6 +152,8 @@ func run(ctx context.Context, args []string, e *env) int {
 		err = serveUI(ctx, e, opts)
 	case "update":
 		err = updateImages(ctx, e, opts)
+	case "recheck":
+		err = recheck(ctx, e, opts)
 	default:
 		err = inventory(ctx, e, opts)
 	}

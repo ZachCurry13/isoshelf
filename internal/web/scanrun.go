@@ -133,14 +133,27 @@ func (s *Server) execute(ctx context.Context, target string, profile scan.Profil
 	case err != nil:
 		s.lastErr = err.Error()
 	}
+	// Files that only need a new name get it first, when Settings says so;
+	// the scan that follows sees them as the images they are, and carries
+	// the scheduler's flags on.
+	if err == nil && s.target == target && s.autoRenameLocked() {
+		s.startScanLocked(askIfDue)
+		return
+	}
 	// A scan the scheduler started ends by queueing what it found. Only if
 	// it actually finished: a canceled scan has seen part of the folder,
 	// and acting on half a look is how a folder gets surprised.
-	if s.autoQueue {
-		s.autoQueue = false
+	if s.autoQueue || s.autoNotify {
+		queue, tell := s.autoQueue, s.autoNotify
+		s.autoQueue, s.autoNotify = false, false
 		if err == nil && s.target == target {
-			if added, stopped := s.queueUpdatesLocked(room); added > 0 {
-				s.autoNote = autoNote(added, stopped, s.cfg.Now())
+			if tell {
+				s.sendNotice(s.noticeTextLocked())
+			}
+			if queue {
+				if added, stopped := s.queueUpdatesLocked(room); added > 0 {
+					s.autoNote = autoNote(added, stopped, s.cfg.Now())
+				}
 			}
 		}
 	}

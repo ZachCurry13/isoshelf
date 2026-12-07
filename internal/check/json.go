@@ -47,6 +47,10 @@ type ItemJSON struct {
 	// Placed is true when isoshelf downloaded and placed this file, rather
 	// than the file just turning up in the folder.
 	Placed bool `json:"placed,omitempty"`
+	// BootCheck is why the file looks unlikely to boot, when it does.
+	BootCheck string `json:"boot_check,omitempty"`
+	// Credentials is the login the project documents for the image.
+	Credentials *catalog.Credentials `json:"credentials,omitempty"`
 	// Caution is something worth knowing before using the image.
 	Caution string `json:"caution,omitempty"`
 	// Find says where to find the file on the download page, with the newest
@@ -110,11 +114,11 @@ func (r *Report) JSON() ReportJSON {
 			Latest: it.Latest, LatestFile: it.LatestFile, Note: it.Note,
 			Modified: it.ModTime, Added: it.Added, Placed: it.Placed, Release: it.Release,
 			Origin: it.Origin, Before: it.Before, Hashed: it.Hashed, Matched: it.Matched, SHA256: it.SHA256,
-			WeakChecksum: it.WeakChecksum,
+			WeakChecksum: it.WeakChecksum, BootCheck: bootCheck(it),
 		}
 		if e := it.Entry; e != nil {
 			j.Entry, j.Arch, j.Page, j.Updates = e.ID, e.Arch, e.Page, e.Updates()
-			j.Category, j.Family, j.Caution = e.Category, e.Family, e.Caution
+			j.Category, j.Family, j.Caution, j.Credentials = e.Category, e.Family, e.Caution, e.Credentials
 			j.Fixable = it.Status == NotBootable && it.Path != "" && (e.Fixup == "extract" || strings.HasPrefix(e.Fixup, "rename:"))
 			if e.Find != "" {
 				newest := it.Latest

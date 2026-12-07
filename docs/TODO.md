@@ -48,7 +48,7 @@ in `docs/archive.md`.
     but moving every rule onto it nudges a hundred of them by a pixel or two, so it
     waits until somebody wants to change the density of the page.
 
-   **Not started, and not startable from these sessions.** Filling it means
+   **The field and the display are built (v0.16.0); the data is not.** Filling it means
    reading each project's own documentation, and every such site tested from
    here is refused by the egress proxy (see CLAUDE.md). This belongs to the
    weekly catalog job, which runs where the network works. Build the field
@@ -205,7 +205,7 @@ Then:
 - **The page is one script per part**, not one script. `app.js` was 2,544
   lines until v0.3.1; it is now `icons.js`, `jumpnav.js`, `app.js` (state, asking, wiring), `format.js`, `render.js`,
   `images.js`, `filters.js`, `logotile.js`, `menus.js`, `imagerow.js`, `blankslate.js`, `summary.js`, `details.js`, `checklist.js`, `downloads.js`, `dockitems.js`, `dockkeys.js`, `dockprogress.js`, `notices.js`,
-  `actions.js`, `catalog.js`, `identify.js`, `missing.js`, `origin.js`, `fromserver.js`, `dismiss.js`, `older.js`, `bootable.js`, `duplicates.js`, `folders.js`, `drivelist.js`, `thisfolder.js`,
+  `actions.js`, `catalog.js`, `identify.js`, `missing.js`, `origin.js`, `fromserver.js`, `dismiss.js`, `older.js`, `bootable.js`, `testboot.js`, `duplicates.js`, `folders.js`, `drivelist.js`, `thisfolder.js`,
   `archive.js`, `settings.js`, `settinglist.js`, `updatesettings.js`, `access.js`, `records.js`,
   `upload.js`, `report.js`, `selfupdate.js`, `history.js` and `system.js`. Read the one you
   need. A new one goes in `index.html`, in `scripts` in

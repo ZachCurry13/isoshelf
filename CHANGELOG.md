@@ -6,6 +6,50 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.16.0] - 2026-12-06
+
+### Test boot, schedule options, and checks that only read
+- **Test boot.** A button in an image's details starts it in QEMU, a free
+  program that pretends to be a computer, so you can see it come up before it
+  goes on a USB stick. The window opens on the computer isoshelf runs on. The
+  image is attached read-only (a disk image as a throwaway copy), the test has
+  2 GB of memory and no network, and closing the window throws everything
+  away. It works for `.iso`, `.img` and `.raw` files, optionally the way a
+  newer computer starts (UEFI) when QEMU's firmware is found. isoshelf never
+  installs QEMU. The button isn't offered when isoshelf is open to a network,
+  because the window would open on a screen nobody is looking at.
+- **Unlikely to boot.** A file that is empty, or an `.iso` that doesn't start
+  like a CD image (a download that stopped early, or an error page saved under
+  the image's name), now says so in its details.
+- **Save record.** Settings, This folder, saves a spreadsheet of every image:
+  version, size, checksum, where it came from and what proved it.
+- **`isoshelf recheck FOLDER`.** Reads every image isoshelf has a hash for and
+  names any whose content differs while its size and date are the same, the
+  mark of a failing stick or a bad copy. It only reads; a file changed on
+  purpose is skipped.
+- **Update hours.** Settings, Updates, can limit when the automatic update
+  starts ("overnight, 1:00 to 6:00"). An update you start yourself is never
+  held back.
+- **Tell me about updates.** Give isoshelf an address (ntfy.sh, or anything
+  that takes a plain-text post) and the scheduled check posts one short
+  message when it finds updates, naming the images and never your folder.
+  With no address nothing is sent. With an address and automatic updates off,
+  the scheduled run only checks and tells; it downloads nothing.
+- **Make bootable by itself.** Off unless switched on: after a scan, files
+  that only need a new name (FydeOS's `.bin` to `.img` on a Ventoy drive) are
+  renamed, with the same content check as the button. It never unpacks.
+- **Documented logins.** The catalog can now carry the login a live image
+  documents for itself, with the page of the project's own site it was read
+  from, shown in the image's details. The built-in catalog doesn't use it
+  yet: a copy older than this version refuses a catalog that does.
+- **Not built:** Sets, `.zip` and `.7z` unpacking, and the catalog's signing
+  keys, which wait on data from the projects themselves.
+- **Not tried:** Test boot was run on Linux only. On Windows QEMU is looked
+  for in Program Files and uses its own accelerator with a slower fallback; that
+  path has not been run. Whether an image really boots is for you to see in
+  the window; isoshelf only starts it. After updating, try Test boot on an
+  image you know boots.
+
 ## [v0.15.3] - 2026-12-03
 
 ### Upkeep: smaller source files

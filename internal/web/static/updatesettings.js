@@ -40,6 +40,39 @@ const UPDATE_SETTINGS = {
           : "",
       },
       {
+        name: "Update hours",
+        fields: ["auto_update_window"],
+        hint: "When the automatic update may start. An update you start yourself is never held back.",
+        words: "hours window time of day night overnight schedule quiet bandwidth",
+        available: () => state && (state.auto_update || state.notice_url),
+        control: () => choiceRow("Update hours", [
+          ["", "Any time"], ["1-6", "Overnight, 1:00 to 6:00"], ["22-6", "Late night, 22:00 to 6:00"],
+          ["0-8", "Night and early morning, 0:00 to 8:00"], ["9-17", "During the day, 9:00 to 17:00"],
+        ], (state && state.auto_update_window) || "", (auto_update_window) => ({ auto_update_window })),
+        note: () => "Uses this computer's clock.",
+      },
+      {
+        name: "Tell me about updates",
+        fields: ["notice_url"],
+        hint: "Posts one short message to an address you choose when the scheduled check finds updates. Leave it empty to turn it off.",
+        words: "notification notify webhook ntfy message alert email phone push tell updates available",
+        control: () => noticeControl(),
+        note: () => (state && state.notice_error)
+          ? `The last message wasn't delivered (${state.notice_error}).`
+          : "Works with ntfy.sh or any address that accepts a plain-text post. The message names the images, never your folder.",
+      },
+      {
+        name: "Make bootable by itself",
+        fields: ["auto_rename"],
+        hint: "Renames the files that only need a new name, like FydeOS's .bin to .img on a Ventoy drive, " +
+          "after each scan. It never unpacks anything: that stays a button.",
+        words: "automatic make bootable rename fix bin img ventoy",
+        control: () => switchRow("Make bootable by itself", state && state.auto_rename, (on) => ({ auto_rename: on })),
+        note: () => (state && state.auto_rename)
+          ? "Changes names in your folder while you aren't watching. The file's content is checked first, as for the button."
+          : "",
+      },
+      {
         name: "Replaced files",
         fields: ["old_files"],
         hint: "For every image. To keep one exact file whatever happens, pin it " +
@@ -108,3 +141,14 @@ const UPDATE_SETTINGS = {
   ],
 };
 
+
+// noticeControl is the address box for "Tell me about updates", saved by its
+// own button because a half-typed address mustn't be saved as you type.
+function noticeControl() {
+  const box = el("input", {
+    type: "url", "aria-label": "Address to post to", placeholder: "https://ntfy.sh/your-topic",
+    value: (state && state.notice_url) || "", class: "records-dir",
+  });
+  return el("div", { class: "setting-controls" }, box,
+    el("button", { type: "button", class: "btn small", onclick: () => saveSetting({ notice_url: box.value }) }, "Save"));
+}

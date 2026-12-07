@@ -318,3 +318,10 @@ Earlier releases, v0.9.2 back to the start, are written up in
   Split by job (v0.15.3): 11 of the 14 largest files. Left as they are: state.go,
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
+
+- **v0.16.0 (on branch `test-boot-and-more`):** Test boot (QEMU, local only),
+  the unlikely-to-boot note, Save record, `isoshelf recheck`, update hours,
+  the update notice, Make bootable by itself (rename only), and the catalog's
+  credentials field. Not built: Sets, `.zip`/`.7z`, the catalog's signing keys,
+  and the credentials data itself (it comes from the weekly catalog task).
+  "Keep the newest two versions" already exists as Review and clear.

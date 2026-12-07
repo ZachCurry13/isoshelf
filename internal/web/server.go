@@ -29,6 +29,7 @@ import (
 	"github.com/ZachCurry13/isoshelf/internal/settings"
 	"github.com/ZachCurry13/isoshelf/internal/space"
 	"github.com/ZachCurry13/isoshelf/internal/state"
+	"github.com/ZachCurry13/isoshelf/internal/testboot"
 )
 
 //go:embed static
@@ -97,6 +98,11 @@ type Server struct {
 	// finishes its findings go straight into the download queue. autoNote is
 	// the line the page shows about what it did.
 	autoQueue bool
+	// autoNotify marks the same scan as one whose result is posted to the
+	// notice address, whether or not it also updates.
+	autoNotify bool
+	// noticeErr is why the last notice wasn't delivered, for Settings.
+	noticeErr string
 	// autoOffset is added to the schedule, a different amount in each
 	// isoshelf, so copies that started together don't all ask the same
 	// servers in the same minute every day (#59).
@@ -115,6 +121,9 @@ type Server struct {
 	// now. They write straight to the folder, so switching folders waits for
 	// them, but nothing else does.
 	uploads int
+	// boot is the test boot in its window right now, if any (testboot.go).
+	boot     *testboot.Session
+	bootPath string
 	// runJob downloads one queued image. Tests replace it.
 	runJob   func(context.Context, *job) (note string, err error)
 	lastErr  string
@@ -212,9 +221,12 @@ func New(cfg Config) *Server {
 	mux.HandleFunc("POST /api/cancel", s.cancel)
 	mux.HandleFunc("POST /api/track", s.setTrack)
 	mux.HandleFunc("GET /api/versions", s.getVersions)
+	mux.HandleFunc("POST /api/testboot", s.startTestBoot)
+	mux.HandleFunc("POST /api/testboot/stop", s.stopTestBoot)
 	mux.HandleFunc("POST /api/fixup/plan", s.planFix)
 	mux.HandleFunc("POST /api/fixup", s.doFix)
 	mux.HandleFunc("GET /api/list", s.saveList)
+	mux.HandleFunc("GET /api/record.csv", s.saveInventory)
 	mux.HandleFunc("POST /api/fill/plan", s.planFill)
 	mux.HandleFunc("POST /api/fill", s.fill)
 	mux.HandleFunc("POST /api/pin", s.setPin)

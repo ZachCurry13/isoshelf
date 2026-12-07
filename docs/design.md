@@ -363,6 +363,11 @@ alone is not an update.
     public round-ups, not a rating), and `icon` + `icon_color` (a Simple Icons
     name and brand color).
   - `caution`: one line of fact worth knowing before using the image
+  - `credentials`: the login a live image documents for itself, as an inline
+    table: `user`, `password`, `note` (at least one) and `source`, an https page
+    of the project's own site, shown beside it so it can be checked. Never
+    guessed or read from anywhere but the project's documentation. A catalog
+    that uses it can't be read by a copy older than v0.16.0.
     (support ended on a date, an unofficial modification, a preview that
     expires), at most 200 characters. The page shows a â  beside the name,
     with the same mark for anything the online check finds is end of life,
@@ -1044,7 +1049,7 @@ browser. Shipped in v0.4.0; see `docs/docker.md`.
   `origin.js` (where each file came from, and Check it), `fromserver.js`
   (copying from your server in Add images), `dismiss.js` (dismissing an
   update for a while or for good), `older.js` (installing an older version,
-  and the hold), `bootable.js` (Make bootable), `duplicates.js` (copies of one image),
+  and the hold), `bootable.js` (Make bootable), `testboot.js` (Test boot), `duplicates.js` (copies of one image),
   `folders.js` (the chooser), `drivelist.js` (a folder's list, saved and
   filled from), `thisfolder.js` (This folder in Settings), `archive.js`, `settings.js` (the Settings
   panel), `settinglist.js` and `updatesettings.js` (what each setting is), `access.js` (sign-in and
