@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026120703 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120704 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -2747,3 +2747,548 @@ tag = 'v(?P<version>\d+\.\d+(?:\.\d+)?)'
 base = "https://dietpi.com/downloads/images/"
 file = 'DietPi_RPi234-ARMv8-Trixie\.img\.xz'
 manifest = "DietPi_RPi234-ARMv8-Trixie.img.xz.sha256"
+
+# Added 2026-12-07: batch two, more editions, and antiX and MiniOS.
+
+[[entry]]
+id = "lubuntu-lts"
+name = "Lubuntu LTS"
+arch = "x86_64"
+match = 'lubuntu-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["lubuntu-26.04.1-desktop-amd64.iso"]
+size = 3927552000
+page = "https://lubuntu.me/downloads/"
+category = "desktop"
+family = "lubuntu"
+icon = "disc"
+site = "https://lubuntu.me/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/lubuntu/releases/{cycle}/release/"
+file = 'lubuntu-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "ubuntu-budgie-lts"
+name = "Ubuntu Budgie LTS"
+arch = "x86_64"
+match = 'ubuntu-budgie-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["ubuntu-budgie-26.04.1-desktop-amd64.iso"]
+size = 4127838208
+page = "https://ubuntubudgie.org/downloads/"
+category = "desktop"
+family = "ubuntu-budgie"
+icon = "disc"
+site = "https://ubuntubudgie.org/"
+forum = "https://discourse.ubuntubudgie.org/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/ubuntu-budgie/releases/{cycle}/release/"
+file = 'ubuntu-budgie-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "ubuntu-cinnamon-lts"
+name = "Ubuntu Cinnamon LTS"
+arch = "x86_64"
+match = 'ubuntucinnamon-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["ubuntucinnamon-26.04.1-desktop-amd64.iso"]
+size = 5667256320
+page = "https://ubuntucinnamon.org/download/"
+category = "desktop"
+family = "ubuntu-cinnamon"
+icon = "disc"
+site = "https://ubuntucinnamon.org/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/ubuntucinnamon/releases/{cycle}/release/"
+file = 'ubuntucinnamon-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "ubuntu-unity-lts"
+name = "Ubuntu Unity LTS"
+arch = "x86_64"
+match = 'ubuntu-unity-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["ubuntu-unity-26.04-desktop-amd64.iso"]
+size = 4189728768
+page = "https://ubuntuunity.org/"
+category = "desktop"
+family = "ubuntu-unity"
+icon = "disc"
+site = "https://ubuntuunity.org/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/ubuntu-unity/releases/{cycle}/release/"
+file = 'ubuntu-unity-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "ubuntu-studio-lts"
+name = "Ubuntu Studio LTS"
+arch = "x86_64"
+match = 'ubuntustudio-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["ubuntustudio-26.04.1-desktop-amd64.iso"]
+size = 7127195648
+page = "https://ubuntustudio.org/download/"
+category = "desktop"
+family = "ubuntu-studio"
+icon = "disc"
+site = "https://ubuntustudio.org/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/ubuntustudio/releases/{cycle}/release/"
+file = 'ubuntustudio-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "edubuntu-lts"
+name = "Edubuntu LTS"
+arch = "x86_64"
+match = 'edubuntu-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["edubuntu-26.04.1-desktop-amd64.iso"]
+size = 7943991296
+page = "https://www.edubuntu.org/"
+category = "desktop"
+family = "edubuntu"
+icon = "disc"
+site = "https://www.edubuntu.org/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/edubuntu/releases/{cycle}/release/"
+file = 'edubuntu-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "ubuntu-kylin-lts"
+name = "Ubuntu Kylin LTS"
+arch = "x86_64"
+match = 'ubuntukylin-(?P<version>\d[02468]\.04(?:\.\d+)*)-desktop-amd64\.iso'
+samples = ["ubuntukylin-26.04.1-desktop-amd64.iso"]
+size = 5694060544
+page = "https://www.ubuntukylin.com/downloads/"
+category = "desktop"
+family = "ubuntu-kylin"
+icon = "disc"
+site = "https://www.ubuntukylin.com/"
+forum = "https://discourse.ubuntu.com/"
+
+[entry.source]
+type = "endoflife"
+product = "ubuntu"
+channel = "lts"
+
+[entry.artifact]
+base = "https://cdimage.ubuntu.com/ubuntukylin/releases/{cycle}/release/"
+file = 'ubuntukylin-{cycle}(?:\.\d+)*-desktop-amd64\.iso'
+manifest = "SHA256SUMS"
+torrent = "{file}.torrent"
+
+[[entry]]
+id = "debian-live-xfce"
+name = "Debian Live (Xfce)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-xfce\.iso'
+samples = ["debian-live-13.8.0-amd64-xfce.iso"]
+size = 3847454720
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-xfce\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "debian-live-cinnamon"
+name = "Debian Live (Cinnamon)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-cinnamon\.iso'
+samples = ["debian-live-13.8.0-amd64-cinnamon.iso"]
+size = 4135878656
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-cinnamon\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "debian-live-mate"
+name = "Debian Live (MATE)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-mate\.iso'
+samples = ["debian-live-13.8.0-amd64-mate.iso"]
+size = 3981279232
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-mate\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "debian-live-lxde"
+name = "Debian Live (LXDE)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-lxde\.iso'
+samples = ["debian-live-13.8.0-amd64-lxde.iso"]
+size = 3821469696
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-lxde\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "debian-live-lxqt"
+name = "Debian Live (LXQt)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-lxqt\.iso'
+samples = ["debian-live-13.8.0-amd64-lxqt.iso"]
+size = 4014735360
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-lxqt\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "debian-live-standard"
+name = "Debian Live (no desktop)"
+arch = "x86_64"
+match = 'debian-live-(?P<version>\d+(?:\.\d+)*)-amd64-standard\.iso'
+samples = ["debian-live-13.8.0-amd64-standard.iso"]
+size = 2024095744
+page = "https://www.debian.org/CD/live/"
+category = "desktop"
+family = "debian"
+icon = "debian"
+icon_color = "#A81D33"
+site = "https://www.debian.org/"
+forum = "https://forums.debian.net/"
+
+[entry.source]
+type = "endoflife"
+product = "debian"
+channel = "latest"
+
+[entry.artifact]
+base = "https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/"
+file = 'debian-live-{cycle}\.\d+\.\d+-amd64-standard\.iso'
+manifest = "SHA256SUMS"
+torrent = "../bt-hybrid/{file}.torrent"
+
+[[entry]]
+id = "fedora-xfce"
+name = "Fedora Xfce"
+arch = "x86_64"
+match = 'Fedora-Xfce-Live-(?P<version>\d+)-[\d.]+\.x86_64\.iso'
+samples = ["Fedora-Xfce-Live-44-1.7.x86_64.iso"]
+size = 3002775552
+page = "https://fedoraproject.org/spins/"
+category = "desktop"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Spins/x86_64/iso/"
+file = 'Fedora-Xfce-Live-{version}-(?P<compose>[\d.]+)\.x86_64\.iso'
+manifest = "Fedora-Spins-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-cinnamon"
+name = "Fedora Cinnamon"
+arch = "x86_64"
+match = 'Fedora-Cinnamon-Live-(?P<version>\d+)-[\d.]+\.x86_64\.iso'
+samples = ["Fedora-Cinnamon-Live-44-1.7.x86_64.iso"]
+size = 3339063296
+page = "https://fedoraproject.org/spins/"
+category = "desktop"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Spins/x86_64/iso/"
+file = 'Fedora-Cinnamon-Live-{version}-(?P<compose>[\d.]+)\.x86_64\.iso'
+manifest = "Fedora-Spins-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-cosmic"
+name = "Fedora COSMIC"
+arch = "x86_64"
+match = 'Fedora-COSMIC-Live-(?P<version>\d+)-[\d.]+\.x86_64\.iso'
+samples = ["Fedora-COSMIC-Live-44-1.7.x86_64.iso"]
+size = 3256915968
+page = "https://fedoraproject.org/spins/"
+category = "desktop"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Spins/x86_64/iso/"
+file = 'Fedora-COSMIC-Live-{version}-(?P<compose>[\d.]+)\.x86_64\.iso'
+manifest = "Fedora-Spins-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-budgie"
+name = "Fedora Budgie"
+arch = "x86_64"
+match = 'Fedora-Budgie-Live-(?P<version>\d+)-[\d.]+\.x86_64\.iso'
+samples = ["Fedora-Budgie-Live-44-1.7.x86_64.iso"]
+size = 3139418112
+page = "https://fedoraproject.org/spins/"
+category = "desktop"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Spins/x86_64/iso/"
+file = 'Fedora-Budgie-Live-{version}-(?P<compose>[\d.]+)\.x86_64\.iso'
+manifest = "Fedora-Spins-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-sway"
+name = "Fedora Sway"
+arch = "x86_64"
+match = 'Fedora-Sway-Live-(?P<version>\d+)-[\d.]+\.x86_64\.iso'
+samples = ["Fedora-Sway-Live-44-1.7.x86_64.iso"]
+size = 2442932224
+page = "https://fedoraproject.org/spins/"
+category = "desktop"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Spins/x86_64/iso/"
+file = 'Fedora-Sway-Live-{version}-(?P<compose>[\d.]+)\.x86_64\.iso'
+manifest = "Fedora-Spins-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-server-dvd"
+name = "Fedora Server (DVD)"
+arch = "x86_64"
+match = 'Fedora-Server-dvd-x86_64-(?P<version>\d+)-[\d.]+\.iso'
+samples = ["Fedora-Server-dvd-x86_64-44-1.7.iso"]
+size = 4100390912
+page = "https://fedoraproject.org/server/download"
+category = "server"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Server/x86_64/iso/"
+file = 'Fedora-Server-dvd-x86_64-{version}-(?P<compose>[\d.]+)\.iso'
+manifest = "Fedora-Server-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "fedora-server-netinst"
+name = "Fedora Server (netinst)"
+arch = "x86_64"
+match = 'Fedora-Server-netinst-x86_64-(?P<version>\d+)-[\d.]+\.iso'
+samples = ["Fedora-Server-netinst-x86_64-44-1.7.iso"]
+size = 1272281088
+page = "https://fedoraproject.org/server/download"
+category = "server"
+family = "fedora"
+icon = "disc"
+site = "https://fedoraproject.org/"
+forum = "https://discussion.fedoraproject.org/"
+
+[entry.source]
+type = "endoflife"
+product = "fedora"
+channel = "latest"
+
+[entry.artifact]
+base = "https://dl.fedoraproject.org/pub/fedora/linux/releases/{cycle}/Server/x86_64/iso/"
+file = 'Fedora-Server-netinst-x86_64-{version}-(?P<compose>[\d.]+)\.iso'
+manifest = "Fedora-Server-{version}-{compose}-x86_64-CHECKSUM"
+
+[[entry]]
+id = "antix-full-x64"
+name = "antiX (full, 64-bit)"
+arch = "x86_64"
+match = 'antiX-(?P<version>\d+(?:\.\d+)?)_x64-full\.iso'
+samples = ["antiX-26.1_x64-full.iso"]
+size = 2452619264
+page = "https://antixlinux.com/download/"
+category = "desktop"
+family = "antix"
+icon = "disc"
+site = "https://antixlinux.com/"
+
+[entry.source]
+type = "listing"
+url = "https://antixlinux.com/download/"
+regex = 'antiX-(?P<version>\d+(?:\.\d+)?)_x64-full\.iso'
+
+[entry.artifact]
+# The checksums are printed on antiX's own download page; the image comes from
+# one of the mirrors that page lists.
+base = "https://ftp.gwdg.de/pub/linux/mx/iso/ANTIX/Final/antiX-{version}/"
+file = 'antiX-{version}_x64-full\.iso'
+manifest = "https://antixlinux.com/download/"
+
+[[entry]]
+id = "minios-standard"
+name = "MiniOS (Standard)"
+arch = "x86_64"
+match = 'minios-[a-z]+-xfce-standard-amd64-(?P<version>\d+\.\d+\.\d+)\.iso'
+samples = ["minios-trixie-xfce-standard-amd64-6.0.2.iso"]
+size = 854011904
+page = "https://github.com/minios-linux/minios-live/releases"
+category = "desktop"
+family = "minios"
+icon = "disc"
+site = "https://minios.dev/"
+
+[entry.source]
+type = "github"
+repo = "minios-linux/minios-live"
+tag = 'v(?P<version>\d+\.\d+\.\d+)'
+asset = 'minios-[a-z]+-xfce-standard-amd64-\d+\.\d+\.\d+\.iso'

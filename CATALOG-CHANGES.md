@@ -11,6 +11,16 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Added: 22 more images (revision 2026120704)
+- **Ubuntu flavors (LTS):** Lubuntu, Ubuntu Budgie, Cinnamon, Unity, Studio,
+  Edubuntu and Ubuntu Kylin.
+- **Debian Live:** Xfce, Cinnamon, MATE, LXDE, LXQt, and the one with no desktop.
+- **Fedora:** Xfce, Cinnamon, COSMIC, Budgie and Sway, and Fedora Server (DVD
+  and netinst).
+- **antiX** (full, 64-bit) and **MiniOS** (Standard).
+
+The Ubuntu flavors and Debian Live editions name their official torrents.
+
 ### Added: 20 images (revision 2026120703)
 - **Desktop:** Linux Mint MATE, Manjaro KDE Plasma and GNOME, Solus (Plasma,
   GNOME, Budgie and Xfce), TUXEDO OS, AerynOS (GNOME), Devuan (netinstall and
