@@ -11,6 +11,16 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Added: 20 more images (revision 2026120705)
+- **Desktop:** Trisquel (full, Mini and netinst), Gentoo (minimal install),
+  Debian netinst for ARM64 and the Debian DVD, Ubuntu Desktop for ARM64, and
+  Fedora Silverblue, Kinoite and Everything (netinst).
+- **Server:** XCP-ng (and netinstall), NetBSD, FreeBSD disc1 and memory stick,
+  Ubuntu Server for ARM64, and the boot and DVD images of Rocky Linux and
+  AlmaLinux.
+
+Trisquel, Debian and the ARM64 Ubuntu images name their official torrents.
+
 ### Added: 22 more images (revision 2026120704)
 - **Ubuntu flavors (LTS):** Lubuntu, Ubuntu Budgie, Cinnamon, Unity, Studio,
   Edubuntu and Ubuntu Kylin.

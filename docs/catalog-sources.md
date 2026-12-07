@@ -343,7 +343,7 @@ Checked live the same day, and all of them resolve in a full recorder run.
 
 These need a catalog edit when the project ships a new release, because the
 catalog's addresses carry the release's number or name: Devuan (`excalibur`),
-CentOS Stream (`10`) and both DietPi images (`Trixie`). Fedora was one until 2026-11-03 (#6) and now
+CentOS Stream (`10`), XCP-ng (`8.3`) and both DietPi images (`Trixie`). Fedora was one until 2026-11-03 (#6) and now
 follows its newest release; PikaOS KDE was another until it became check-only.
 
 ### Sizes
@@ -435,3 +435,24 @@ Left out the same day:
 | Fedora Xfce, Cinnamon, COSMIC, Budgie, Sway; Server DVD and netinst | endoflife `fedora` | `Fedora-Spins-…-CHECKSUM`, `Fedora-Server-…-CHECKSUM` | No torrent for a single image was found. |
 | antiX (full, 64-bit) | listing of `antixlinux.com/download/` | the SHA-256 lines on that same page | The image comes from `ftp.gwdg.de`, a mirror that page lists. If the page's layout changes, the weekly check fails for it. Taken from the weekly pull request. |
 | MiniOS (Standard) | github `minios-linux/minios-live` | asset digest | The file name carries the Debian codename it is built on. Taken from the weekly pull request. |
+
+## Added 2026-12-07: batch three
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Trisquel, Mini, netinst | listing of `cdimage.trisquel.info/trisquel-images/` | `{file}.sha256` | Torrent beside each image. |
+| XCP-ng, netinstall | listing of `updates.xcp-ng.org/isos/8.3/SHA256SUMS` | the same file | `mirrors.xcp-ng.org` redirects here. |
+| NetBSD amd64 | listing of `cdn.netbsd.org/pub/NetBSD/` | `images/{version}/SHA512` | |
+| Gentoo minimal | listing of `latest-install-amd64-minimal.txt` | `{file}.sha256` | Weekly builds, versioned by timestamp. |
+| FreeBSD disc1, memstick | the release links on `www.freebsd.org/where/` | the release's `CHECKSUM.SHA256-…` | |
+| Debian netinst ARM64, DVD-1 | endoflife `debian` | `SHA256SUMS` | Torrents in `bt-cd/`, `bt-dvd/`. |
+| Ubuntu Desktop and Server ARM64 | endoflife `ubuntu`, channel `lts` | `cdimage.ubuntu.com/ubuntu/releases/{cycle}/release/SHA256SUMS` | The torrents answer only under `/releases/`. |
+| Fedora Silverblue, Kinoite, Everything | endoflife `fedora` | each folder's `CHECKSUM` | Fedora 45 renamed Silverblue's and Kinoite's `-ostree-` ISOs to `-Installer-`; a 44 file with the old name isn't recognized. |
+| Rocky and Alma boot, DVD | endoflife | `CHECKSUM` | Rocky's torrents carry dated file names, Alma's holds the whole set, so none is named. |
+
+Left out the same day:
+
+- **Grml**: `download.grml.org` sends the checksum to a third-party mirror.
+- **IPFire**: no checksum file found beside its images.
+- **OpenBSD**: the file is `install80.iso`, which doesn't match the version
+  `8.0` any source gives.
