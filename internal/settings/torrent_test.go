@@ -11,15 +11,23 @@ func TestTorrentPathsAndTheOneThingItNeverRemoves(t *testing.T) {
 		"/downloads/donefoo/x.iso":  "/downloads/donefoo/x.iso", // a different folder that starts the same
 		"/elsewhere/x.iso":          "/elsewhere/x.iso",
 	} {
-		if got := tr.Map(in); got != want {
+		if got := tr.Map(in, "/somewhere/else"); got != want {
 			t.Errorf("Map(%q) = %q, want %q", in, got, want)
 		}
 	}
-	if got := (Torrent{TheirPath: `D:\Torrents\`, OurPath: `Z:\done`}).Map(`D:\Torrents\x.iso`); got != `Z:\done/x.iso` {
+	if got := (Torrent{TheirPath: `D:\Torrents\`, OurPath: `Z:\done`}).Map(`D:\Torrents\x.iso`, ""); got != `Z:\done/x.iso` {
 		t.Errorf("backslashes: %q", got)
 	}
-	if (Torrent{}).Map("/a/b") != "/a/b" {
+	if (Torrent{}).Map("/a/b", "/a") != "/a/b" {
 		t.Error("no mapping should change nothing")
+	}
+	// With only isoshelf's side typed, qBittorrent's own folder is the other.
+	one := Torrent{OurPath: "/mnt/nas/done"}
+	if got := one.Map("/downloads/complete/x.iso", "/downloads/complete/"); got != "/mnt/nas/done/x.iso" {
+		t.Errorf("one box: %q", got)
+	}
+	if got := one.Map("/downloads/complete/pack/x.iso", "/downloads/complete"); got != "/mnt/nas/done/pack/x.iso" {
+		t.Errorf("a torrent with a folder: %q", got)
 	}
 	// Anything but the word "move" means seed, which removes nothing.
 	for _, m := range []string{"", "MOVE ", "delete", "all"} {

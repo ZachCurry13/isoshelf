@@ -135,5 +135,5 @@ const TESTBOOT_SERVER_SETTING = {
   words: "test boot qemu virtual machine try live cd iso screen vnc",
   available: () => state && state.server,
   control: () => switchRow("Test boot on this server", state.test_boot_on_server, (on) => ({ test_boot_on_server: on })),
-  note: () => "Uses this server's memory and processor while a test runs, and everyone who can sign in can see and type into it. QEMU has to be installed here: the container image has it.",
+  note: () => "Uses this server's memory and processor while a test runs, and everyone who can sign in can see and type into it.",
 };

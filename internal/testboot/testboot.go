@@ -52,13 +52,18 @@ func Find() string {
 // Without one the test starts the old way (BIOS), which is what a CD image
 // made for older computers needs anyway.
 func Firmware(qemu string) string {
+	// Complete firmware images first. The "CODE" files are one half of a
+	// pair, and have to be attached differently (see ArgsWith).
 	list := []string{
+		"/usr/share/OVMF/OVMF.fd",
+		"/usr/share/edk2/x64/OVMF.4m.fd",
+		"/usr/share/edk2/x64/OVMF.fd",
+		"/usr/share/ovmf/OVMF.fd",
+		"/usr/share/ovmf/bios.bin",
 		"/usr/share/edk2/OVMF_CODE_4M.fd",
 		"/usr/share/edk2/x64/OVMF_CODE.4m.fd",
-		"/usr/share/edk2/x64/OVMF_CODE.fd",
 		"/usr/share/OVMF/OVMF_CODE_4M.fd",
 		"/usr/share/OVMF/OVMF_CODE.fd",
-		"/usr/share/OVMF/OVMF.fd",
 		"/usr/share/qemu/edk2-x86_64-code.fd",
 	}
 	if qemu != "" {
@@ -113,7 +118,13 @@ func ArgsWith(image, firmware, vnc string) ([]string, error) {
 	case "windows":
 		args = append(args, "-accel", "whpx", "-accel", "tcg")
 	}
-	if firmware != "" {
+	switch {
+	case firmware == "":
+	case strings.Contains(strings.ToLower(filepath.Base(firmware)), "code"):
+		// Half of a pair: QEMU can't load it as a BIOS ("could not load PC
+		// BIOS", #134), only as the flash chip it is.
+		args = append(args, "-drive", "if=pflash,format=raw,readonly=on,file="+strings.ReplaceAll(firmware, ",", ",,"))
+	default:
 		args = append(args, "-bios", firmware)
 	}
 	if vnc != "" {

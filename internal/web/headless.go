@@ -57,7 +57,7 @@ func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session
 	for time.Now().Before(deadline) {
 		select {
 		case <-session.Done():
-			return nil, errors.New("QEMU stopped at once: " + strings.TrimSpace(session.Said()))
+			return nil, errors.New("QEMU stopped at once: " + whyStopped(session.Said()))
 		default:
 		}
 		if c, err := net.Dial(addr.network, addr.address); err == nil {
@@ -69,4 +69,16 @@ func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session
 	}
 	session.Stop()
 	return nil, errors.New("the screen didn't come up")
+}
+
+// whyStopped is what QEMU said, without its notes about there being no KVM:
+// it carries on without that, so they only bury the line that matters (#134).
+func whyStopped(said string) string {
+	var keep []string
+	for _, line := range strings.Split(strings.TrimSpace(said), "\n") {
+		if !strings.Contains(line, "-accel kvm") && !strings.Contains(line, "falling back to tcg") {
+			keep = append(keep, line)
+		}
+	}
+	return strings.Join(keep, "\n")
 }

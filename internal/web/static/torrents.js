@@ -60,8 +60,7 @@ function torrentControl() {
       type: "password", autocomplete: "new-password", placeholder: t.has_password ? "Saved. Leave blank to keep it" : "Password",
     }),
     tag: input("Tag for torrents isoshelf sends", t.tag, { placeholder: "isoshelf" }),
-    their_path: input("Folder as qBittorrent sees it", t.their_path, { placeholder: "/downloads/done" }),
-    our_path: input("The same folder as isoshelf sees it", t.our_path, { placeholder: "/mnt/nas/done" }),
+    our_path: input("Where isoshelf finds qBittorrent's finished files", t.our_path, { placeholder: "Empty if it is the same path" }),
   };
   fields.mode = el("select", { "aria-label": "When a torrent has finished" },
     el("option", { value: "seed", selected: t.mode !== "move" || undefined }, "Copy it in and keep seeding"),
@@ -71,7 +70,9 @@ function torrentControl() {
   box.append(
     row("Address", fields.address), row("Username", fields.user), row("Password", fields.password),
     row("Tag", fields.tag), row("When it has finished", fields.mode),
-    row("Finished files, as qBittorrent sees them", fields.their_path), row("The same folder, as isoshelf sees it", fields.our_path),
+    row("Where isoshelf finds qBittorrent's finished files", fields.our_path),
+    el("div", { class: "muted" }, "isoshelf has to be able to open that folder itself: on a NAS in a container, add it to the container. " +
+      "Leave it empty if both use the same path."),
     el("div", { class: "setting-controls" },
       el("button", { type: "button", class: "btn small primary", onclick: () => saveTorrent(box, fields) }, "Save"),
       el("button", { type: "button", class: "btn small", disabled: !t.address, onclick: testTorrent }, "Test the connection")));

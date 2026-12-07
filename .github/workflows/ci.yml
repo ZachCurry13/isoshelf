@@ -27,8 +27,26 @@ jobs:
           context: .
           platforms: linux/amd64
           push: false
+          load: true
+          tags: isoshelf:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
+      # Test boot has to work inside this image, not only build: QEMU must be
+      # able to start with the image's own firmware, both ways, and still be
+      # running when it is stopped (#134).
+      - name: QEMU starts with the image's UEFI firmware
+        run: |
+          docker run --rm --entrypoint sh isoshelf:ci -c '
+            for how in "-bios /usr/share/OVMF/OVMF.fd" \
+                       "-drive if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE.fd"; do
+              qemu-system-x86_64 -m 256 -display none -nic none -accel tcg $how &
+              pid=$!
+              sleep 12
+              kill -0 $pid 2>/dev/null || { echo "$how: QEMU stopped"; exit 1; }
+              echo "$how: still running"
+              kill $pid
+              wait $pid || true
+            done'
 
   test:
     name: ${{ matrix.os }}

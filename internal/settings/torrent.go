@@ -21,9 +21,10 @@ type Torrent struct {
 	// "move" removes the torrent and its files from qBittorrent (and only if
 	// the project's own checksum matched). Default "seed".
 	Mode string `json:"mode,omitempty"`
-	// TheirPath and OurPath say where the same folder is on each machine:
-	// qBittorrent reports a finished file as /downloads/done/x.iso and
-	// isoshelf reads it as /mnt/nas/done/x.iso. Both empty means the same.
+	// OurPath is where isoshelf reads the folder qBittorrent saves finished
+	// files in, when that is not the path qBittorrent itself uses. qBittorrent
+	// reports its own side with each torrent, so it isn't asked for.
+	// TheirPath is only what was typed before v0.20.1, and still honored.
 	TheirPath string `json:"their_path,omitempty"`
 	OurPath   string `json:"our_path,omitempty"`
 }
@@ -58,9 +59,15 @@ func CleanTorrentMode(mode string) string {
 	return TorrentSeed
 }
 
-// Map turns a path as qBittorrent reports it into the path isoshelf reads.
-func (t Torrent) Map(p string) string {
-	theirs, ours := strings.TrimRight(strings.ReplaceAll(t.TheirPath, `\`, "/"), "/"), strings.TrimRight(t.OurPath, `/\`)
+// Map turns the path of a finished file as qBittorrent reports it into the
+// path isoshelf reads; savePath is the torrent's folder as qBittorrent
+// reports that.
+func (t Torrent) Map(p, savePath string) string {
+	theirs := t.TheirPath
+	if theirs == "" {
+		theirs = savePath
+	}
+	theirs, ours := strings.TrimRight(strings.ReplaceAll(theirs, `\`, "/"), "/"), strings.TrimRight(t.OurPath, `/\`)
 	norm := strings.ReplaceAll(p, `\`, "/")
 	if theirs == "" || ours == "" {
 		return p
