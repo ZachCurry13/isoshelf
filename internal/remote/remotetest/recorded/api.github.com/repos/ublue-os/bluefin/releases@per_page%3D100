@@ -1,0 +1,182 @@
+[
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261124",
+    "name": "stable-20261124: Stable (F45.20261124, #62e5bc9)",
+    "prerelease": false,
+    "published_at": "2026-11-24T02:13:14Z",
+    "tag_name": "stable-20261124"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261120",
+    "name": "stable-20261120: Stable (F45.20261120, #bb6fa77)",
+    "prerelease": false,
+    "published_at": "2026-11-20T08:21:16Z",
+    "tag_name": "stable-20261120"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261117",
+    "name": "stable-20261117: Stable (F44.20261117, #b12fc3a)",
+    "prerelease": false,
+    "published_at": "2026-11-17T02:02:05Z",
+    "tag_name": "stable-20261117"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261111",
+    "name": "stable-20261111: Stable (F44.20261111, #9685464)",
+    "prerelease": false,
+    "published_at": "2026-11-13T21:06:41Z",
+    "tag_name": "stable-20261111"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261103",
+    "name": "stable-20261103: Stable (F44.20261103, #13b6134)",
+    "prerelease": false,
+    "published_at": "2026-11-03T01:45:32Z",
+    "tag_name": "stable-20261103"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261029",
+    "name": "stable-20261029: Stable (F44.20261029, #0251bbc)",
+    "prerelease": false,
+    "published_at": "2026-10-29T15:33:49Z",
+    "tag_name": "stable-20261029"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261027",
+    "name": "stable-20261027: Stable (F44.20261027, #339a46a)",
+    "prerelease": false,
+    "published_at": "2026-10-27T02:04:08Z",
+    "tag_name": "stable-20261027"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261025",
+    "name": "stable-20261025: Stable (F44.20261025, #5cf3481)",
+    "prerelease": false,
+    "published_at": "2026-10-25T03:18:04Z",
+    "tag_name": "stable-20261025"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261022",
+    "name": "stable-20261022: Stable (F44.20261022, #e1e6eb4)",
+    "prerelease": false,
+    "published_at": "2026-10-22T15:57:32Z",
+    "tag_name": "stable-20261022"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261013",
+    "name": "stable-20261013: Stable (F44.20261013, #312b9c3)",
+    "prerelease": false,
+    "published_at": "2026-10-13T02:13:17Z",
+    "tag_name": "stable-20261013"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261006",
+    "name": "stable-20261006: Stable (F44.20261006, #0139896)",
+    "prerelease": false,
+    "published_at": "2026-10-06T02:06:11Z",
+    "tag_name": "stable-20261006"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260929",
+    "name": "stable-20260929: Stable (F44.20260929, #7aafce4)",
+    "prerelease": false,
+    "published_at": "2026-09-29T02:15:15Z",
+    "tag_name": "stable-20260929"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260922",
+    "name": "stable-20260922: Stable (F44.20260922, #7aafce4)",
+    "prerelease": false,
+    "published_at": "2026-09-22T02:15:17Z",
+    "tag_name": "stable-20260922"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260915",
+    "name": "stable-20260915: Stable (F44.20260915, #7aafce4)",
+    "prerelease": false,
+    "published_at": "2026-09-15T02:37:19Z",
+    "tag_name": "stable-20260915"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260908",
+    "name": "stable-20260908: Stable (F44.20260908, #e038626)",
+    "prerelease": false,
+    "published_at": "2026-09-08T02:01:54Z",
+    "tag_name": "stable-20260908"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260901",
+    "name": "stable-20260901: Stable (F44.20260901, #e038626)",
+    "prerelease": false,
+    "published_at": "2026-09-01T02:07:15Z",
+    "tag_name": "stable-20260901"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260825",
+    "name": "stable-20260825: Stable (F44.20260825, #e038626)",
+    "prerelease": false,
+    "published_at": "2026-08-25T02:14:21Z",
+    "tag_name": "stable-20260825"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260818",
+    "name": "stable-20260818: Stable (F44.20260818, #23b1b4d)",
+    "prerelease": false,
+    "published_at": "2026-08-18T02:32:25Z",
+    "tag_name": "stable-20260818"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260811",
+    "name": "stable-20260811: Stable (F44.20260811, #6de55c3)",
+    "prerelease": false,
+    "published_at": "2026-08-11T02:12:39Z",
+    "tag_name": "stable-20260811"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260804",
+    "name": "stable-20260804: Stable (F44.20260804, #5831508)",
+    "prerelease": false,
+    "published_at": "2026-08-04T02:12:59Z",
+    "tag_name": "stable-20260804"
+  }
+]

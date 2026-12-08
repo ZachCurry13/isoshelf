@@ -265,20 +265,20 @@ it keeps itself current from this repository, so new images don't wait for a
 new release. You can also keep your own catalog file, which isoshelf then
 leaves alone.
 
-It currently knows **177 images**, grouped by what they're for:
+It currently knows **199 images**, grouped by what they're for:
 
 - **Desktop:** Ubuntu and its flavors (Kubuntu, Xubuntu, Lubuntu and more), antiX, MiniOS, Trisquel, Gentoo, Linux Mint and LMDE, Debian and
   Debian Live, Fedora, Arch, Omarchy, EndeavourOS, openSUSE Tumbleweed, KDE neon,
   NixOS, Zorin OS, Pop!_OS, CachyOS, MX, Manjaro, Q4OS, Tiny Core, FydeOS,
   AnduinOS, BigLinux, Void Linux, elementary OS, openSUSE Leap, Solus,
-  TUXEDO OS, Devuan, AerynOS.
+  TUXEDO OS, Devuan, AerynOS, Bluefin.
 - **Gaming and handhelds:** Bazzite, Nobara (Desktop, Steam Handheld and Steam
   HTPC), Batocera, PikaOS.
 - **Server and homelab:** XCP-ng, NetBSD, CentOS Stream, DietPi, Proxmox VE, Backup Server and Mail Gateway,
-  TrueNAS, Home Assistant OS, Rocky Linux, AlmaLinux, CentOS, FreeBSD,
+  TrueNAS, ZimaOS, Home Assistant OS, Rocky Linux, AlmaLinux, CentOS, FreeBSD,
   pfSense, Alpine, Ubuntu Server and Ubuntu Core.
-- **Raspberry Pi and other boards:** Raspberry Pi OS (desktop and Lite), Home
-  Assistant OS for the Pi 5, DietPi, Ubuntu Core and Manjaro ARM.
+- **Raspberry Pi and other boards:** Raspberry Pi OS (full, desktop and Lite),
+  Home Assistant OS, DietPi, Void Linux, Ubuntu Core and Manjaro ARM.
 - **Security and privacy:** Kali, Parrot, Qubes, Tails, Tsurugi, CAINE.
 - **Rescue and tools:** Clonezilla, GParted Live, SystemRescue, Rescuezilla,
   netboot.xyz, ShredOS, Hiren's BootCD PE, Ventoy LiveCD, Super Grub2 Disk,
@@ -320,7 +320,7 @@ signature checking added in v0.14.0 is used.
 **1.0:** an official TrueNAS app, so it installs from the store rather than as
 a custom app.
 
-**Ongoing:** more images in the catalog. 177 so far; the wish list is in
+**Ongoing:** more images in the catalog. 199 so far; the wish list is in
 [docs/catalog-sources.md](docs/catalog-sources.md), and requests go through
 [the catalog form](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml).
 

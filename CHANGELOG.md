@@ -6,6 +6,15 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.22.1] - 2026-12-07
+
+### More images built in
+- The list of images that comes with the program now holds 199: the rescue and
+  security tools and 22 more editions added since v0.22.0. Copies already
+  installed get them from the catalog's own update, without this release. What
+  changed in the list: [CATALOG-CHANGES.md](CATALOG-CHANGES.md).
+- Nothing else about the program changed.
+
 ## [v0.22.0] - 2026-12-07
 
 ### Add and update by torrent

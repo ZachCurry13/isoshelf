@@ -11,6 +11,14 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Added: 22 more images (revision 2026120707)
+- **Desktop:** Bluefin; Fedora LXQt, MATE-Compiz, LXDE, Miracle, Sugar on a
+  Stick and KDE Mobile; Void Linux with musl (base and Xfce) and for ARM64.
+- **Boards:** Raspberry Pi OS full (64-bit) and 32-bit (desktop and Lite), Void
+  Linux for Raspberry Pi, Home Assistant OS for Raspberry Pi 3, 4 and Yellow.
+- **Server:** ZimaOS, Alpine Linux for ARM64 (standard and virtual).
+- **Security:** Kali netinst and the Kali installer for ARM64.
+
 ### Added: 16 rescue and security tools (revision 2026120706)
 - **Downloads and verifies:** Ventoy LiveCD, Tsurugi Linux and Tsurugi Acquire.
 - **Says when there is a newer one:** Finnix, Foxclone, Grml (full and small)

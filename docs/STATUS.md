@@ -17,8 +17,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   change onto the folder's records rather than saving over them. Keeps a
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
-- **Catalog:** 177 entries (131 downloadable, 17 update-check only, 29 link only),
-  revision `2026120706`. Checked live every Monday by
+- **Catalog:** 199 entries (153 downloadable, 17 update-check only, 29 link only),
+  revision `2026120707`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in
   `docs/catalog-sources.md` and opens one pull request is a scheduled task
@@ -30,8 +30,11 @@ four times in one evening. The releases page on GitHub is the answer, and
 - **Catalog growth (2026-12-07):** batch one of up to 100 more images, 20 of
   them, batch two (22) and batch three (20) are in, each merged on the
   maintainer's OK; the weekly pull request #133 is superseded by them. 16 rescue
-  and security tools followed. What was left out
+  and security tools followed, then 22 more editions, which
+  makes the 100. What was left out
   and why: `docs/catalog-sources.md`.
+- **v0.22.1 (2026-12-07):** the same program with the 199-image list built in.
+  The page has not been looked at on a phone since the v0.22.0 changes.
 - **v0.22.0 (2026-12-07):** *Use the torrent when there is one*, and the
   downloads bar's speed and limit in one unit that a click switches. Not tried
   against a real qBittorrent: that is the thing to check after updating.
