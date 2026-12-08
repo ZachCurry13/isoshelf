@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026120705 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120706 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -3784,3 +3784,277 @@ channel = "latest"
 base = "https://repo.almalinux.org/almalinux/{cycle}/isos/x86_64/"
 file = 'AlmaLinux-{cycle}\.\d+-x86_64-dvd\.iso'
 manifest = "CHECKSUM"
+
+[[entry]]
+id = "ventoy-livecd"
+name = "Ventoy LiveCD"
+arch = "x86_64"
+match = 'ventoy-(?P<version>\d+\.\d+\.\d+)-livecd\.iso'
+samples = ["ventoy-1.1.19-livecd.iso"]
+size = 195952640
+page = "https://github.com/ventoy/Ventoy/releases"
+category = "rescue"
+family = "ventoy"
+icon = "disc"
+site = "https://www.ventoy.net/"
+
+[entry.source]
+type = 'github'
+repo = 'ventoy/Ventoy'
+tag = 'v(?P<version>\d+\.\d+\.\d+)'
+asset = 'ventoy-[\d.]+-livecd\.iso'
+
+[[entry]]
+id = "tsurugi-linux"
+name = "Tsurugi Linux"
+arch = "x86_64"
+match = 'tsurugi_linux_(?P<version>\d+\.\d+)\.iso'
+samples = ["tsurugi_linux_26.03.iso"]
+size = 11786315776
+page = "https://tsurugi-linux.org/downloads.php"
+category = "security"
+family = "tsurugi"
+icon = "disc"
+site = "https://tsurugi-linux.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://tsurugi-linux.org/signed_hashes.sha512'
+regex = 'tsurugi_linux_(?P<version>\d+\.\d+)\.iso'
+
+[entry.artifact]
+base = 'https://ftp.nluug.nl/os/Linux/distr/tsurugi/01.Tsurugi_Linux_%5bLAB%5d/'
+file = 'tsurugi_linux_{version}\.iso'
+manifest = 'https://tsurugi-linux.org/signed_hashes.sha512'
+
+[[entry]]
+id = "tsurugi-acquire"
+name = "Tsurugi Acquire"
+arch = "x86_64"
+match = 'tsurugi_acquire_(?P<version>\d{4}\.\d+)\.iso'
+samples = ["tsurugi_acquire_2021.1.iso"]
+size = 1215299584
+page = "https://tsurugi-linux.org/downloads.php"
+category = "security"
+family = "tsurugi"
+icon = "disc"
+site = "https://tsurugi-linux.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://tsurugi-linux.org/signed_hashes.sha512'
+regex = 'tsurugi_acquire_(?P<version>\d{4}\.\d+)\.iso'
+
+[entry.artifact]
+base = 'https://ftp.nluug.nl/os/Linux/distr/tsurugi/02.Tsurugi_Acquire/'
+file = 'tsurugi_acquire_{version}\.iso'
+manifest = 'https://tsurugi-linux.org/signed_hashes.sha512'
+
+[[entry]]
+id = "caine"
+name = "CAINE"
+arch = "x86_64"
+match = 'caine(?P<version>\d+\.\d+)\.iso'
+samples = ["caine12.4.iso"]
+page = "https://www.caine-live.net/page5/page5.html"
+category = "security"
+family = "caine"
+icon = "disc"
+site = "https://www.caine-live.net/"
+
+[entry.source]
+type = 'manual'
+
+[[entry]]
+id = "finnix"
+name = "Finnix"
+arch = "x86_64"
+match = 'finnix-(?P<version>\d+)\.iso'
+samples = ["finnix-251.iso"]
+page = "https://www.finnix.org/"
+category = "rescue"
+family = "finnix"
+icon = "disc"
+site = "https://www.finnix.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://www.finnix.org/'
+regex = 'finnix-(?P<version>\d+)\.iso'
+
+[[entry]]
+id = "super-grub2-disk"
+name = "Super Grub2 Disk"
+arch = "x86_64"
+match = 'supergrub2-classic-(?P<version>\d+\.\d+s\d+)-multiarch-CD\.iso'
+samples = ["supergrub2-classic-2.06s4-multiarch-CD.iso"]
+page = "https://www.supergrubdisk.org/"
+category = "rescue"
+family = "supergrub"
+icon = "disc"
+site = "https://www.supergrubdisk.org/"
+
+[entry.source]
+type = "manual"
+
+[[entry]]
+id = "rescatux"
+name = "Rescatux"
+arch = "x86_64"
+match = 'rescatux-(?P<version>\d+\.\d+)\.iso'
+samples = ["rescatux-0.74.iso"]
+page = "https://www.supergrubdisk.org/rescatux/"
+category = "rescue"
+family = "rescatux"
+icon = "disc"
+site = "https://www.supergrubdisk.org/rescatux/"
+
+[entry.source]
+type = 'manual'
+
+[[entry]]
+id = "boot-repair-disk"
+name = "Boot-Repair-Disk"
+arch = "x86_64"
+match = 'boot-repair-disk-64bit\.iso'
+fixed_name = true
+samples = ["boot-repair-disk-64bit.iso"]
+page = "https://sourceforge.net/p/boot-repair-cd/home/Home/"
+category = "rescue"
+family = "boot-repair"
+icon = "disc"
+site = "https://sourceforge.net/p/boot-repair-cd/home/Home/"
+
+[entry.source]
+type = 'manual'
+
+[[entry]]
+id = "foxclone"
+name = "Foxclone"
+arch = "x86_64"
+match = 'foxclone(?P<version>\d+)-[a-z]+\.iso'
+samples = ["foxclone55-noble.iso"]
+page = "https://foxclone.org/downloads.html"
+category = "rescue"
+family = "foxclone"
+icon = "disc"
+site = "https://foxclone.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://foxclone.org/downloads.html'
+regex = 'foxclone(?P<version>\d+)-[a-z]+\.iso'
+
+[[entry]]
+id = "grml-full"
+name = "Grml (full)"
+arch = "x86_64"
+match = 'grml-full-(?P<version>\d{4}\.\d{2})-amd64\.iso'
+samples = ["grml-full-2026.09-amd64.iso"]
+page = "https://grml.org/download/"
+category = "rescue"
+family = "grml"
+icon = "disc"
+site = "https://grml.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://grml.org/download/'
+regex = 'grml-full-(?P<version>\d{4}\.\d{2})-amd64\.iso'
+
+[[entry]]
+id = "grml-small"
+name = "Grml (small)"
+arch = "x86_64"
+match = 'grml-small-(?P<version>\d{4}\.\d{2})-amd64\.iso'
+samples = ["grml-small-2026.09-amd64.iso"]
+page = "https://grml.org/download/"
+category = "rescue"
+family = "grml"
+icon = "disc"
+site = "https://grml.org/"
+
+[entry.source]
+type = 'listing'
+url = 'https://grml.org/download/'
+regex = 'grml-small-(?P<version>\d{4}\.\d{2})-amd64\.iso'
+
+[[entry]]
+id = "ipxe"
+name = "iPXE"
+arch = "x86_64"
+match = 'ipxe\.iso'
+fixed_name = true
+samples = ["ipxe.iso"]
+page = "https://ipxe.org/download"
+category = "rescue"
+family = "ipxe"
+icon = "disc"
+site = "https://ipxe.org/"
+
+[entry.source]
+type = 'manual'
+
+[[entry]]
+id = "hdat2"
+name = "HDAT2"
+arch = "x86_64"
+match = 'hdat2cd_(?P<version>\d+)\.iso'
+samples = ["hdat2cd_77.iso"]
+page = "https://www.hdat2.com/download.html"
+category = "rescue"
+family = "hdat2"
+icon = "disc"
+site = "https://www.hdat2.com/"
+
+[entry.source]
+type = "manual"
+
+[[entry]]
+id = "plop-linux"
+name = "Plop Linux"
+arch = "x86_64"
+match = 'ploplinux-(?P<version>\d+\.\d+)-x86_64\.iso'
+samples = ["ploplinux-26.4-x86_64.iso"]
+page = "https://www.plop.at/en/ploplinux/downloads/full.html"
+category = "rescue"
+family = "ploplinux"
+icon = "disc"
+site = "https://www.plop.at/"
+
+[entry.source]
+type = 'listing'
+url = 'https://www.plop.at/en/ploplinux/downloads/full.html'
+regex = 'ploplinux-(?P<version>\d+\.\d+)-x86_64\.iso'
+
+[[entry]]
+id = "dban"
+name = "DBAN (Darik's Boot and Nuke)"
+arch = "x86_64"
+match = 'dban-(?P<version>\d+\.\d+\.\d+)_i586\.iso'
+samples = ["dban-2.3.0_i586.iso"]
+page = "https://sourceforge.net/projects/dban/"
+category = "rescue"
+family = "dban"
+icon = "disc"
+site = "https://dban.org/"
+caution = "No longer developed, and not made for SSDs. ShredOS is a maintained disk wiper."
+
+[entry.source]
+type = 'manual'
+
+[[entry]]
+id = "redo-backup"
+name = "Redo Backup and Recovery"
+arch = "x86_64"
+match = 'redobackup-livecd-(?P<version>\d+\.\d+\.\d+)\.iso'
+samples = ["redobackup-livecd-1.0.4.iso"]
+page = "https://sourceforge.net/projects/redobackup/"
+category = "rescue"
+family = "redobackup"
+icon = "disc"
+site = "https://sourceforge.net/projects/redobackup/"
+caution = "Old and no longer developed. Rescuezilla continues it."
+
+[entry.source]
+type = 'manual'

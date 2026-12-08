@@ -265,7 +265,7 @@ it keeps itself current from this repository, so new images don't wait for a
 new release. You can also keep your own catalog file, which isoshelf then
 leaves alone.
 
-It currently knows **161 images**, grouped by what they're for:
+It currently knows **177 images**, grouped by what they're for:
 
 - **Desktop:** Ubuntu and its flavors (Kubuntu, Xubuntu, Lubuntu and more), antiX, MiniOS, Trisquel, Gentoo, Linux Mint and LMDE, Debian and
   Debian Live, Fedora, Arch, Omarchy, EndeavourOS, openSUSE Tumbleweed, KDE neon,
@@ -279,9 +279,11 @@ It currently knows **161 images**, grouped by what they're for:
   pfSense, Alpine, Ubuntu Server and Ubuntu Core.
 - **Raspberry Pi and other boards:** Raspberry Pi OS (desktop and Lite), Home
   Assistant OS for the Pi 5, DietPi, Ubuntu Core and Manjaro ARM.
-- **Security and privacy:** Kali, Parrot, Qubes, Tails.
+- **Security and privacy:** Kali, Parrot, Qubes, Tails, Tsurugi, CAINE.
 - **Rescue and tools:** Clonezilla, GParted Live, SystemRescue, Rescuezilla,
-  netboot.xyz, ShredOS, Hiren's BootCD PE.
+  netboot.xyz, ShredOS, Hiren's BootCD PE, Ventoy LiveCD, Super Grub2 Disk,
+  Rescatux, Boot-Repair-Disk, Finnix, Grml, Foxclone, Redo Backup, iPXE,
+  HDAT2, DBAN, Plop Linux.
 - **Windows**, which it recognizes and links to but never downloads.
 
 The list updates itself without a new isoshelf; [CATALOG-CHANGES.md](CATALOG-CHANGES.md)
@@ -318,7 +320,7 @@ signature checking added in v0.14.0 is used.
 **1.0:** an official TrueNAS app, so it installs from the store rather than as
 a custom app.
 
-**Ongoing:** more images in the catalog. 161 so far; the wish list is in
+**Ongoing:** more images in the catalog. 177 so far; the wish list is in
 [docs/catalog-sources.md](docs/catalog-sources.md), and requests go through
 [the catalog form](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml).
 
