@@ -17,8 +17,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   change onto the folder's records rather than saving over them. Keeps a
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
-- **Catalog:** 161 entries (128 downloadable, 12 update-check only, 21 link only),
-  revision `2026120705`. Checked live every Monday by
+- **Catalog:** 177 entries (131 downloadable, 18 update-check only, 28 link only),
+  revision `2026120706`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in
   `docs/catalog-sources.md` and opens one pull request is a scheduled task
@@ -29,7 +29,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   failed that way). It last did the work on 2026-11-03.
 - **Catalog growth (2026-12-07):** batch one of up to 100 more images, 20 of
   them, batch two (22) and batch three (20) are in, each merged on the
-  maintainer's OK; the weekly pull request #133 is superseded by them. What was left out
+  maintainer's OK; the weekly pull request #133 is superseded by them. 16 rescue
+  and security tools are on branch `catalog-helper-tools`, to merge. What was left out
   and why: `docs/catalog-sources.md`.
 - **GitHub:** public; open issues #6 and #7 are the
   roadmap (#1, isoshelf update, #2, older versions with a hold, #3, make bootable, #5, OpenPGP signatures, #10, the phone layout, #54, the simpler shelf, #55, missing

@@ -1,0 +1,524 @@
+[
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz",
+        "digest": "sha256:7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9",
+        "name": "ventoy-1.1.19-linux.tar.gz",
+        "size": 20287824
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-livecd.iso",
+        "digest": "sha256:3ef9d79c62c266f1eaadcd992b7c60fd77f2ec317e47a1fe1ad5359eb8685cc3",
+        "name": "ventoy-1.1.19-livecd.iso",
+        "size": 195952640
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
+        "digest": "sha256:08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00",
+        "name": "ventoy-1.1.19-windows.zip",
+        "size": 16644654
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+    "name": "Ventoy 1.1.19 release",
+    "prerelease": false,
+    "published_at": "2026-12-04T11:46:38Z",
+    "tag_name": "v1.1.19"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+        "digest": "sha256:082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9",
+        "name": "ventoy-1.1.18-windows.zip",
+        "size": 16680699
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
+        "digest": "sha256:d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54",
+        "name": "ventoy-1.1.18-linux.tar.gz",
+        "size": 20320548
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-livecd.iso",
+        "digest": "sha256:ee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5",
+        "name": "ventoy-1.1.18-livecd.iso",
+        "size": 195989504
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
+    "name": "Ventoy 1.1.18 release",
+    "prerelease": false,
+    "published_at": "2026-10-09T05:20:45Z",
+    "tag_name": "v1.1.18"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-windows.zip",
+        "digest": "sha256:d250e97a7595fdac4f97debc630d7a8da942319274a76cb32384596b659dbaeb",
+        "name": "ventoy-1.1.17-windows.zip",
+        "size": 16650853
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-linux.tar.gz",
+        "digest": "sha256:7fb4ed08cef6a6b4d39dd19260d8c80291a78dfdf9af7d461571e23cbbc43805",
+        "name": "ventoy-1.1.17-linux.tar.gz",
+        "size": 20291141
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-livecd.iso",
+        "digest": "sha256:a8c66e94e04ee8c7ec4a8474ea576f4fbf26641e344ad223d711752628d0a814",
+        "name": "ventoy-1.1.17-livecd.iso",
+        "size": 195956736
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.17",
+    "name": "Ventoy 1.1.17 release",
+    "prerelease": false,
+    "published_at": "2026-07-24T13:20:17Z",
+    "tag_name": "v1.1.17"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-windows.zip",
+        "digest": "sha256:7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58",
+        "name": "ventoy-1.1.16-windows.zip",
+        "size": 16652563
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-linux.tar.gz",
+        "digest": "sha256:a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572",
+        "name": "ventoy-1.1.16-linux.tar.gz",
+        "size": 20292474
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-livecd.iso",
+        "digest": "sha256:6bf8e53de52289b8281705610a6a2c47c731e285ce28cfd18efa1b00b45ca535",
+        "name": "ventoy-1.1.16-livecd.iso",
+        "size": 195960832
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.16",
+    "name": "Ventoy 1.1.16 release",
+    "prerelease": false,
+    "published_at": "2026-06-25T12:37:57Z",
+    "tag_name": "v1.1.16"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.15/ventoy-1.1.15-livecd.iso",
+        "digest": "sha256:280cf28305126c6ea73c4be79ea949dc96998d7e7acc31bb8f02ff3eb947620c",
+        "name": "ventoy-1.1.15-livecd.iso",
+        "size": 195948544
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.15/ventoy-1.1.15-linux.tar.gz",
+        "digest": "sha256:dfed601b689fa4f552bc4c44dc0a45ef893226630fb11f43ca3ab618ff429279",
+        "name": "ventoy-1.1.15-linux.tar.gz",
+        "size": 20279418
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.15/ventoy-1.1.15-windows.zip",
+        "digest": "sha256:d5af29281ba8b57d7c398f452d31a5d031f6dcb460bdb0a67b2115dfef372b76",
+        "name": "ventoy-1.1.15-windows.zip",
+        "size": 16639606
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.15",
+    "name": "Ventoy 1.1.15 release",
+    "prerelease": false,
+    "published_at": "2026-06-25T01:20:57Z",
+    "tag_name": "v1.1.15"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.14/ventoy-1.1.14-windows.zip",
+        "digest": "sha256:3dc0baf85a183bb8fc72b49ea0646d259984c37b6a6dc61ce7087fe8ce187075",
+        "name": "ventoy-1.1.14-windows.zip",
+        "size": 16638669
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.14/ventoy-1.1.14-linux.tar.gz",
+        "digest": "sha256:96add45625f7634726bc64633ddaf93851f183e00beabf556c5ab7f1b080a81a",
+        "name": "ventoy-1.1.14-linux.tar.gz",
+        "size": 20278592
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.14/ventoy-1.1.14-livecd.iso",
+        "digest": "sha256:91d6694664e14ff10d73034f6f9c22d1c0a376a0f7889773564c1b7bf948f9c9",
+        "name": "ventoy-1.1.14-livecd.iso",
+        "size": 195944448
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.14",
+    "name": "Ventoy 1.1.14 release",
+    "prerelease": false,
+    "published_at": "2026-06-24T13:28:12Z",
+    "tag_name": "v1.1.14"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.13",
+    "name": "Ventoy 1.1.13 release",
+    "prerelease": false,
+    "published_at": "2026-06-24T11:10:28Z",
+    "tag_name": "v1.1.13"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.12/ventoy-1.1.12-windows.zip",
+        "digest": "sha256:e70c505be08d99c55e506832f596c430a9c36f8d087f25542d3f6d332d9b6473",
+        "name": "ventoy-1.1.12-windows.zip",
+        "size": 16715640
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.12/ventoy-1.1.12-linux.tar.gz",
+        "digest": "sha256:04620b546bcc5eeeb5971767595b3713ee3de71580a82449053c53a7cb32fcd9",
+        "name": "ventoy-1.1.12-linux.tar.gz",
+        "size": 20365279
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.12/ventoy-1.1.12-livecd.iso",
+        "digest": "sha256:c1345277c8f3a8fcc213945687bcad5ff1d680b1d6b7b7a1cdf85f7d4a368406",
+        "name": "ventoy-1.1.12-livecd.iso",
+        "size": 196022272
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.12",
+    "name": "Ventoy 1.1.12 release",
+    "prerelease": false,
+    "published_at": "2026-04-23T10:27:20Z",
+    "tag_name": "v1.1.12"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.11/ventoy-1.1.11-windows.zip",
+        "digest": "sha256:1e56e02fc424c194fc4f33357cb949867854f386d67eaf9764f1c96264561493",
+        "name": "ventoy-1.1.11-windows.zip",
+        "size": 16712614
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.11/ventoy-1.1.11-linux.tar.gz",
+        "digest": "sha256:ddcbcbf3341225d0c5df43f1d7cc65de0b8b2131643184c1a3ea359107789faa",
+        "name": "ventoy-1.1.11-linux.tar.gz",
+        "size": 20361691
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.11/ventoy-1.1.11-livecd.iso",
+        "digest": "sha256:7509a24851f4b198268d868e085c2a016891adc758d2e0d2a554df35d5a23f32",
+        "name": "ventoy-1.1.11-livecd.iso",
+        "size": 196018176
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.11",
+    "name": "Ventoy 1.1.11 release  (6th Anniversary Ver.)",
+    "prerelease": false,
+    "published_at": "2026-04-05T15:50:16Z",
+    "tag_name": "v1.1.11"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.10/ventoy-1.1.10-windows.zip",
+        "digest": "sha256:c65e6bff33a376bd3fd3243eb9cdd923c07f7d051c934c7b6ad72f7bf6c80049",
+        "name": "ventoy-1.1.10-windows.zip",
+        "size": 16721005
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.10/ventoy-1.1.10-linux.tar.gz",
+        "digest": "sha256:1113abe6e1bb712834fe574a966621a912858004f4fefd701666ec97c5beb208",
+        "name": "ventoy-1.1.10-linux.tar.gz",
+        "size": 20370890
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.10/ventoy-1.1.10-livecd.iso",
+        "digest": "sha256:57ae81baf8ba6bd028ca8b335f5a7d59dcb37d2927b55392e8d947d08018f313",
+        "name": "ventoy-1.1.10-livecd.iso",
+        "size": 196026368
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.10",
+    "name": "Ventoy 1.1.10 release",
+    "prerelease": false,
+    "published_at": "2025-12-21T13:13:01Z",
+    "tag_name": "v1.1.10"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.09/ventoy-1.1.09-windows.zip",
+        "digest": "sha256:ff531a78d60c604cee67d56d02102a1147e647d0fb8fb8516f77712d05d5b99d",
+        "name": "ventoy-1.1.09-windows.zip",
+        "size": 16713329
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.09/ventoy-1.1.09-linux.tar.gz",
+        "digest": "sha256:1fef1e804d4d963c1cff7a6dca7758be503a08b101fc8440d85270acd0767493",
+        "name": "ventoy-1.1.09-linux.tar.gz",
+        "size": 20064087
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.09/ventoy-1.1.09-livecd.iso",
+        "digest": "sha256:4bcafc308a8be5bd944255641e63cc3cbb78aaa62de388bc6eb59e5b77dd20f3",
+        "name": "ventoy-1.1.09-livecd.iso",
+        "size": 195719168
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.09",
+    "name": "Ventoy 1.1.09 release",
+    "prerelease": false,
+    "published_at": "2025-12-12T13:06:36Z",
+    "tag_name": "v1.1.09"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.08/ventoy-1.1.08-windows.zip",
+        "digest": "sha256:2eeb7553e62a940449a42b59ede3b4d3550023b2ff864a297dee818086e3564b",
+        "name": "ventoy-1.1.08-windows.zip",
+        "size": 16695386
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.08/ventoy-1.1.08-linux.tar.gz",
+        "digest": "sha256:57689c6ef027eb5994c2aad8a2325c38455249451de3b29107274a30e15e7633",
+        "name": "ventoy-1.1.08-linux.tar.gz",
+        "size": 20045286
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.08/ventoy-1.1.08-livecd.iso",
+        "digest": "sha256:ad312c5a2f0fe65d92ee3e31b428a944ab6a93101f66a005ae494ea6e8c349d4",
+        "name": "ventoy-1.1.08-livecd.iso",
+        "size": 195698688
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.08",
+    "name": "Ventoy 1.1.08 release",
+    "prerelease": false,
+    "published_at": "2025-12-08T10:13:51Z",
+    "tag_name": "v1.1.08"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.07/ventoy-1.1.07-windows.zip",
+        "digest": "sha256:3e7a8db199c7e791e341e6d388d078bfc6b7a77c6f10282edf9c7b82f84f3ad4",
+        "name": "ventoy-1.1.07-windows.zip",
+        "size": 16702267
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.07/ventoy-1.1.07-linux.tar.gz",
+        "digest": "sha256:4ffabce468b03d6357ce5f4594e209714d1509d065da102938096dad6654c36e",
+        "name": "ventoy-1.1.07-linux.tar.gz",
+        "size": 20053578
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.07/ventoy-1.1.07-livecd.iso",
+        "digest": "sha256:737c681af3549ebfb2234abe8dc4a2968a7b29548105b619b04cf9302b897557",
+        "name": "ventoy-1.1.07-livecd.iso",
+        "size": 195706880
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.07",
+    "name": "Ventoy 1.1.07 release",
+    "prerelease": false,
+    "published_at": "2025-08-18T16:13:54Z",
+    "tag_name": "v1.1.07"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.06/ventoy-1.1.06-windows.zip",
+        "digest": "sha256:ce192b6c3bb144f3f5e850b1df3e90457503badcc959581eaa46be9fcc9fa8e6",
+        "name": "ventoy-1.1.06-windows.zip",
+        "size": 16703029
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.06/ventoy-1.1.06-linux.tar.gz",
+        "digest": "sha256:6176cc1ea7c8b822f5ee11fa5c3c71331aa194c72167a35196d8f1380b2feb17",
+        "name": "ventoy-1.1.06-linux.tar.gz",
+        "size": 20053939
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.06/ventoy-1.1.06-livecd.iso",
+        "digest": "sha256:681f8ac9fecdfafeeedce8f55b8758c22a93f76be0284c01a78689ae9f60527f",
+        "name": "ventoy-1.1.06-livecd.iso",
+        "size": 195706880
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.06",
+    "name": "Ventoy 1.1.06 release",
+    "prerelease": false,
+    "published_at": "2025-08-18T03:35:41Z",
+    "tag_name": "v1.1.06"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.05/ventoy-1.1.05-windows.zip",
+        "digest": null,
+        "name": "ventoy-1.1.05-windows.zip",
+        "size": 16697595
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.05/ventoy-1.1.05-linux.tar.gz",
+        "digest": null,
+        "name": "ventoy-1.1.05-linux.tar.gz",
+        "size": 20048535
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.05/ventoy-1.1.05-livecd.iso",
+        "digest": null,
+        "name": "ventoy-1.1.05-livecd.iso",
+        "size": 195702784
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.05",
+    "name": "Ventoy 1.1.05 release",
+    "prerelease": false,
+    "published_at": "2025-02-24T11:53:12Z",
+    "tag_name": "v1.1.05"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.04/ventoy-1.1.04-windows.zip",
+        "digest": null,
+        "name": "ventoy-1.1.04-windows.zip",
+        "size": 16701224
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.04/ventoy-1.1.04-linux.tar.gz",
+        "digest": null,
+        "name": "ventoy-1.1.04-linux.tar.gz",
+        "size": 20051674
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.04/ventoy-1.1.04-livecd.iso",
+        "digest": null,
+        "name": "ventoy-1.1.04-livecd.iso",
+        "size": 195706880
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.04",
+    "name": "Ventoy 1.1.04 release",
+    "prerelease": false,
+    "published_at": "2025-02-22T03:33:32Z",
+    "tag_name": "v1.1.04"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.03",
+    "name": "Ventoy 1.1.03 release",
+    "prerelease": false,
+    "published_at": "2025-02-21T14:08:09Z",
+    "tag_name": "v1.1.03"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.02/ventoy-1.1.02-windows.zip",
+        "digest": null,
+        "name": "ventoy-1.1.02-windows.zip",
+        "size": 16691344
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.02/ventoy-1.1.02-linux.tar.gz",
+        "digest": null,
+        "name": "ventoy-1.1.02-linux.tar.gz",
+        "size": 19948860
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.02/ventoy-1.1.02-livecd.iso",
+        "digest": null,
+        "name": "ventoy-1.1.02-livecd.iso",
+        "size": 195604480
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.02",
+    "name": "Ventoy 1.1.02 release",
+    "prerelease": false,
+    "published_at": "2025-02-12T15:29:04Z",
+    "tag_name": "v1.1.02"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.01/ventoy-1.1.01-windows.zip",
+        "digest": null,
+        "name": "ventoy-1.1.01-windows.zip",
+        "size": 16690935
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.01/ventoy-1.1.01-linux.tar.gz",
+        "digest": null,
+        "name": "ventoy-1.1.01-linux.tar.gz",
+        "size": 19949581
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.01/ventoy-1.1.01-livecd.iso",
+        "digest": null,
+        "name": "ventoy-1.1.01-livecd.iso",
+        "size": 195604480
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.01",
+    "name": "Ventoy 1.1.01 release",
+    "prerelease": false,
+    "published_at": "2025-02-10T13:40:17Z",
+    "tag_name": "v1.1.01"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.00/ventoy-1.1.00-windows.zip",
+        "digest": null,
+        "name": "ventoy-1.1.00-windows.zip",
+        "size": 16723473
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.00/ventoy-1.1.00-linux.tar.gz",
+        "digest": null,
+        "name": "ventoy-1.1.00-linux.tar.gz",
+        "size": 19980935
+      },
+      {
+        "browser_download_url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.00/ventoy-1.1.00-livecd.iso",
+        "digest": null,
+        "name": "ventoy-1.1.00-livecd.iso",
+        "size": 195637248
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.00",
+    "name": "Ventoy 1.1.00 release",
+    "prerelease": false,
+    "published_at": "2025-01-22T12:27:35Z",
+    "tag_name": "v1.1.00"
+  }
+]

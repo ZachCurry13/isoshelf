@@ -11,6 +11,15 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Added: 16 rescue and security tools (revision 2026120706)
+- **Downloads and verifies:** Ventoy LiveCD, Tsurugi Linux and Tsurugi Acquire.
+- **Says when there is a newer one:** Finnix, Foxclone, Grml (full and small),
+  HDAT2 and Plop Linux.
+- **Recognizes and links to:** CAINE, Super Grub2 Disk, Rescatux,
+  Boot-Repair-Disk, iPXE, DBAN and Redo Backup and Recovery.
+
+DBAN and Redo Backup are no longer developed, and say so.
+
 ### Added: 20 more images (revision 2026120705)
 - **Desktop:** Trisquel (full, Mini and netinst), Gentoo (minimal install),
   Debian netinst for ARM64 and the Debian DVD, Ubuntu Desktop for ARM64, and
