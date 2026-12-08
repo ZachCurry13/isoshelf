@@ -110,15 +110,13 @@ in this order, and writes down in "Ruled out" what stopped it for any it
 can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
-1. Tails (`tails-amd64`)
-2. TrueNAS (`truenas-scale`)
-3. NixOS (`nixos-graphical`)
-4. Kali (`kali-live-amd64`)
-5. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-6. Clonezilla (`clonezilla-alternative`)
-7. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-8. PikaOS (`pikaos-kde`, `pikaos-other`)
-9. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+1. NixOS (`nixos-graphical`)
+2. Kali (`kali-live-amd64`)
+3. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
+4. Clonezilla (`clonezilla-alternative`)
+5. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+6. PikaOS (`pikaos-kde`, `pikaos-other`)
+7. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
 ## Torrents
 
@@ -177,19 +175,18 @@ project publishes a checksum there; otherwise it stays manual and the reason
 goes in "Manual entries" above. One of these a week, before the wish list,
 most likely first:
 
-1. EndeavourOS
-2. Zorin OS Core
-3. EasyOS (the release folders are named by codename; a listing that says
+1. Zorin OS Core
+2. EasyOS (the release folders are named by codename; a listing that says
    which is newest would do)
-4. Q4OS install CD (32-bit)
-5. HexOS installer
-6. NiceHash OS
-7. FydeOS for PC
-8. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
+3. Q4OS install CD (32-bit)
+4. HexOS installer
+5. NiceHash OS
+6. FydeOS for PC
+7. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
    would let a known hash say which version a file is)
-9. AtlasOS (archival ISO)
-10. Batocera (32-bit x86, archival)
-11. Tiny Core Linux, all three (http and MD5 only when last checked)
+8. AtlasOS (archival ISO)
+9. Batocera (32-bit x86, archival)
+10. Tiny Core Linux, all three (http and MD5 only when last checked)
 
 Not these: Windows 10, 11 and 11 Insider Preview stay links - isoshelf never
 automates a vendor's download flow - and Pop!_OS 22.04 Raspberry Pi is
@@ -198,6 +195,15 @@ discontinued.
 ### Ruled out
 
 - **KDE neon**: added as update-check only, see below.
+- **Tails** as a download (2026-12-07): the checksum is on tails.net, but only
+  inside `latest.json`, which isoshelf can't read. It would take a change in
+  isoshelf.
+- **TrueNAS** as a download (2026-12-07): `download.truenas.com` has a
+  `.sha256` beside each ISO, but the folder carries a codename
+  (`TrueNAS-SCALE-Goldeye`) the catalog can't work out from the version, and
+  writing one in would hide the next release.
+- **EndeavourOS**, looked at again 2026-12-07: images, checksums and
+  signatures are still only on mirrors, so it stays link-only.
 
 ### Added 2026-10-05, check-only for now
 

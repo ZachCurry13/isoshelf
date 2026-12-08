@@ -11,6 +11,11 @@ requests are looked at every Monday.
 
 ## 2026-12-07
 
+### Changed (revision 2026120708)
+- The discontinued **Nobara (Official), (GNOME) and (KDE)** are no longer
+  listed under Add images. A copy you already have is still recognized, with a
+  note saying Nobara Desktop replaced it.
+
 ### Added: 22 more images (revision 2026120707)
 - **Desktop:** Bluefin; Fedora LXQt, MATE-Compiz, LXDE, Miracle, Sugar on a
   Stick and KDE Mobile; Void Linux with musl (base and Xfce) and for ARM64.

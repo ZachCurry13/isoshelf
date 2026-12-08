@@ -18,7 +18,7 @@ four times in one evening. The releases page on GitHub is the answer, and
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
 - **Catalog:** 199 entries (153 downloadable, 17 update-check only, 29 link only),
-  revision `2026120707`. Checked live every Monday by
+  revision `2026120708`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in
   `docs/catalog-sources.md` and opens one pull request is a scheduled task

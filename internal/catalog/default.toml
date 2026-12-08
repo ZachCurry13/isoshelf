@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026120707 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026120708 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -1943,7 +1943,8 @@ page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
 site = "https://nobaraproject.org/"
-caution = "Nobara stopped publishing this edition in 2026; its download page now offers Nobara Desktop."
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
 
 [entry.source]
 type = "manual"
@@ -1958,7 +1959,8 @@ page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
 site = "https://nobaraproject.org/"
-caution = "Nobara stopped publishing this edition in 2026; its download page now offers Nobara Desktop."
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
 
 [entry.source]
 type = "manual"
@@ -1973,7 +1975,8 @@ page = "https://nobaraproject.org/download.html"
 category = "gaming"
 family = "nobara"
 site = "https://nobaraproject.org/"
-caution = "Nobara stopped publishing this edition in 2026; its download page now offers Nobara Desktop."
+unlisted = true
+caution = "Nobara stopped building this edition in December 2026. Its Desktop image replaces it; the desktop is chosen in the installer."
 
 [entry.source]
 type = "manual"
