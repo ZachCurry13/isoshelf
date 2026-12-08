@@ -39,6 +39,7 @@ type torrentStateJSON struct {
 	TheirPath   string        `json:"their_path,omitempty"`
 	OurPath     string        `json:"our_path,omitempty"`
 	Always      bool          `json:"always,omitempty"`
+	SlowUnder   int           `json:"slow_under,omitempty"`
 	Torrents    []torrentJSON `json:"torrents"`
 	Error       string        `json:"error,omitempty"`
 }
@@ -51,7 +52,7 @@ func (s *Server) torrentStateLocked(saved settings.Settings) torrentStateJSON {
 	}
 	return torrentStateJSON{
 		Address: t.Address, User: t.User, HasPassword: t.Password != "", Tag: t.TagOrDefault(),
-		Mode: settings.CleanTorrentMode(t.Mode), TheirPath: t.TheirPath, OurPath: t.OurPath, Always: t.Always,
+		Mode: settings.CleanTorrentMode(t.Mode), TheirPath: t.TheirPath, OurPath: t.OurPath, Always: t.Always, SlowUnder: t.SlowUnder,
 		Torrents: list, Error: s.torrentErr,
 	}
 }

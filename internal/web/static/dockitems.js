@@ -149,6 +149,7 @@ const OUTCOME = {
   done: ["check-16", "s-ok"],
   failed: ["x-16", "s-bad"],
   stopped: ["stop-16", "s-muted"],
+  moved: ["arrow-up-16", "s-muted"],
 };
 
 function finishedItem(job) {
@@ -163,8 +164,9 @@ function finishedItem(job) {
   if (job.outcome === "failed") what = job.conflict ? job.message : `Failed: ${job.message}`;
   if (job.conflict) [mark, tone] = ["question-16", "s-update"];
   if (job.outcome === "stopped") what = "Stopped. What has downloaded so far is kept, so Resume continues from there.";
+  if (job.outcome === "moved") what = job.message;
   // Only the latest try gets the button, and not once it is queued again.
-  const again = job.outcome !== "done" && jobFor(job.entry).job.id === job.id;
+  const again = job.outcome !== "done" && job.outcome !== "moved" && jobFor(job.entry).job.id === job.id;
   return el("li", { class: "dock-item finished" },
     el("span", { class: `pill ${tone} mark`, "aria-hidden": "true" }, mark ? icon(mark) : null),
     el("div", { class: "info" },

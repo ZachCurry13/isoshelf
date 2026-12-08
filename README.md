@@ -99,8 +99,9 @@ And the rest:
   content agrees first, keeps the original until the result is complete, and
   then archives or keeps it, as you choose.
 - **Torrents, from the project.** An image whose project publishes an official
-  torrent can be sent to a qBittorrent on another computer, one at a time or,
-  as a setting, whenever you add or update; when it finishes,
+  torrent can be sent to a qBittorrent on another computer: one at a time, or
+  as a setting, whenever you add or update, or only when a direct download is
+  slow; when it finishes,
   isoshelf copies the file in, checks it against the project's checksum, and
   if you chose, removes the torrent from qBittorrent. Nothing from a tracker.
 - **Sets.** Keep this folder's images as a named set ("Lab kit") and fill any

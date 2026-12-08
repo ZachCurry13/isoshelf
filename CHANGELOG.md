@@ -6,6 +6,19 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.23.0] - 2026-12-07
+
+### Use the torrent only when a download is slow
+- **A third choice in the qBittorrent settings:** *Download directly, use the
+  torrent if it's slow*. A download that stays under the speed you pick (25
+  Mbit/s to start with) for a full minute is sent to qBittorrent, and the
+  direct download stops once qBittorrent has taken it. The downloads list says
+  it moved and why. If qBittorrent can't take it, the download carries on.
+- It leaves alone a download with under about two minutes left, one held back
+  by your own speed limit, automatic updates, older versions and copies from
+  another isoshelf. Only images with an official torrent can move.
+- It does not know whether the torrent will be faster, and does not move back.
+
 ## [v0.22.1] - 2026-12-07
 
 ### More images built in

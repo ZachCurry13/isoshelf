@@ -146,6 +146,7 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 				}
 				// A report is when the speed of what is running is known, so it
 				// is when there may be room for another (schedule.go).
+				s.watchSlowLocked(r, p)
 				s.startNextLocked()
 			}
 			s.mu.Unlock()

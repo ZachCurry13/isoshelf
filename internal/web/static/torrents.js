@@ -74,14 +74,24 @@ function torrentControl() {
     el("option", { value: "move", selected: t.mode === "move" || undefined }, "Copy it in, then remove it from qBittorrent"));
   const row = (label, control, caption) => el("label", { class: "field-row" },
     el("span", { class: "field-label" }, label), control, caption ? el("span", { class: "muted" }, caption) : null);
+  const use = t.always ? "always" : t.slow_under ? "slow" : "";
+  const option = (value, now, text) => el("option", { value, selected: value === now || undefined }, text);
   fields.use = el("select", { "aria-label": "Adding and updating" },
-    el("option", { value: "", selected: !t.always || undefined }, "Download directly"),
-    el("option", { value: "always", selected: t.always || undefined }, "Use the torrent when there is one"));
+    option("", use, "Download directly"),
+    option("slow", use, "Download directly, use the torrent if it’s slow"),
+    option("always", use, "Use the torrent when there is one"));
+  const under = String(t.slow_under || 25);
+  fields.slow_under = el("select", { "aria-label": "Slow means under" },
+    [...new Set(["5", "10", "25", "50", "100", under])].sort((a, b) => a - b).map((n) => option(n, under, `${n} Mbit/s`)));
+  const slowRow = row("Slow means under", fields.slow_under, "For a full minute. isoshelf then sends the torrent and stops its own download.");
+  slowRow.hidden = use !== "slow";
+  fields.use.addEventListener("change", () => { slowRow.hidden = fields.use.value !== "slow"; });
   const box = el("div", { class: "torrent-form" });
   box.append(
     row("Address", fields.address), row("Username", fields.user), row("Password", fields.password),
     row("Tag", fields.tag, "Marks the torrents isoshelf adds"),
     row("Adding and updating", fields.use, "Images without a torrent still download directly, and so do automatic updates."),
+    slowRow,
     row("When finished", fields.mode),
     row("Finished files folder", fields.our_path,
       "The folder as isoshelf opens it, if that path differs from qBittorrent's. In a container, add the folder to the container."),

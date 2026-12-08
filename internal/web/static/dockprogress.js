@@ -25,6 +25,7 @@ function renderDockProgress() {
       count("done") && `${count("done")} done`,
       count("failed") && `${count("failed")} failed`,
       count("stopped") && `${count("stopped")} stopped`,
+      count("moved") && `${count("moved")} moved to qBittorrent`,
     ].filter(Boolean);
     text = `Finished: ${parts.join(", ")}.`;
     if (scanning()) text += " Looking at the folder again…";

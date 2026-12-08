@@ -30,6 +30,9 @@ type Torrent struct {
 	// Always makes adding and updating from the page use the project's
 	// torrent wherever there is one. Off unless chosen.
 	Always bool `json:"always,omitempty"`
+	// SlowUnder, in megabits a second, moves a direct download that stays
+	// below it to the torrent. 0 is off. Not used with Always.
+	SlowUnder int `json:"slow_under,omitempty"`
 }
 
 const (
