@@ -3,6 +3,7 @@ package web
 import (
 	"encoding/json"
 	"net/http"
+	"strconv"
 	"strings"
 
 	"github.com/ZachCurry13/isoshelf/internal/qbit"
@@ -21,8 +22,10 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		Mode      string `json:"mode"`
 		TheirPath string `json:"their_path"`
 		OurPath   string `json:"our_path"`
-		// Use is "always" to add and update by torrent where there is one.
-		Use string `json:"use"`
+		// Use is "always" to add and update by torrent where there is one, or
+		// "slow" to move a direct download under SlowUnder Mbit/s to it.
+		Use       string `json:"use"`
+		SlowUnder string `json:"slow_under"`
 	}
 	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
 		writeError(w, http.StatusBadRequest, "That request wasn't understood. Reload the page and try again.")
@@ -36,6 +39,14 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	their, our := strings.TrimSpace(req.TheirPath), strings.TrimSpace(req.OurPath)
+	slow := 0
+	if req.Use == "slow" {
+		n, err := strconv.Atoi(req.SlowUnder)
+		if err != nil || n <= 0 {
+			n = 25
+		}
+		slow = settings.CleanDownloadLimit(n)
+	}
 	s.updateSettings(func(st *settings.Settings) {
 		password := req.Password
 		if password == "" {
@@ -52,7 +63,7 @@ func (s *Server) setTorrent(w http.ResponseWriter, r *http.Request) {
 		st.Torrent = settings.Torrent{
 			Address: address, User: strings.TrimSpace(req.User), Password: password,
 			Tag: settings.CleanTorrentTag(req.Tag), Mode: settings.CleanTorrentMode(req.Mode),
-			TheirPath: their, OurPath: our, Always: req.Use == "always",
+			TheirPath: their, OurPath: our, Always: req.Use == "always", SlowUnder: slow,
 		}
 	})
 	s.mu.Lock()

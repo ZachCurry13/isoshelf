@@ -33,6 +33,9 @@ four times in one evening. The releases page on GitHub is the answer, and
   and security tools followed, then 22 more editions, which
   makes the 100. What was left out
   and why: `docs/catalog-sources.md`.
+- **v0.23.0 (2026-12-07):** a direct download that stays slow can move to the
+  torrent. Tested with a stand-in qBittorrent only; the new settings and the
+  downloads list have not been looked at in a browser.
 - **v0.22.1 (2026-12-07):** the same program with the 199-image list built in.
   The page has not been looked at on a phone since the v0.22.0 changes.
 - **v0.22.0 (2026-12-07):** *Use the torrent when there is one*, and the

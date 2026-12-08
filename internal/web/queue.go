@@ -63,7 +63,7 @@ type job struct {
 // finishedJob is a download that ended, and how.
 type finishedJob struct {
 	job
-	outcome string // "done", "failed" or "stopped"
+	outcome string // "done", "failed", "stopped" or "moved"
 	message string
 	// conflict marks the one failure that is really a question: a file of
 	// the same name is already there.
@@ -235,6 +235,8 @@ func (s *Server) executeJob(ctx context.Context, j *job) {
 		f.from = j.run.from
 	}
 	switch {
+	case errors.Is(err, context.Canceled) && j.run != nil && j.run.movedNote != "":
+		f.outcome, f.message = "moved", j.run.movedNote
 	case errors.Is(err, context.Canceled):
 		f.outcome = "stopped"
 		f.message = "Stopped. What has downloaded so far is kept, so Resume continues from there."

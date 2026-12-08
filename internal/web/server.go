@@ -165,6 +165,12 @@ type run struct {
 	// point of setting one up and was invisible while it happened.
 	from   string
 	cancel context.CancelFunc
+	// slowSince is when the download last dropped below the speed Settings
+	// calls slow, and movedNote says it was moved to qBittorrent
+	// (torrentslow.go).
+	slowSince, slowChecked time.Time
+	switchTried            bool
+	movedNote              string
 }
 
 // New creates the server and starts a background check for a newer isoshelf.

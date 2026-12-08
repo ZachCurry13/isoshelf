@@ -225,6 +225,8 @@ function jobButton(entry, idle, fresh) {
         return el("span", { class: "job-done" }, icon("check-16"), at.job.unpack ? "Unpacked" : at.job.update ? "Updated" : "Added");
       }
       return idle;
+    case "moved":
+      return el("button", { type: "button", class: "btn small job-state", title: at.job.message, onclick: openDock }, "In qBittorrent");
     default:
       if (idle instanceof HTMLButtonElement && !idle.disabled) {
         idle.textContent = at.where === "stopped" ? "Resume" : "Try again";

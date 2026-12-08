@@ -74,34 +74,48 @@ func hasTorrent(e *catalog.Entry) bool {
 	return e != nil && e.Artifact != nil && e.Artifact.Torrent != ""
 }
 
-// handTorrent gives qBittorrent the project's own torrent for an image's
-// newest version, tagged with the image and the folder, and answers.
+// handTorrent gives qBittorrent an image's torrent and answers the page.
 func (s *Server) handTorrent(w http.ResponseWriter, ctx context.Context, cfg settings.Torrent, entry *catalog.Entry, target string, extra ...string) {
-	c, err := s.qbitClient(cfg)
-	if err != nil {
-		writeError(w, http.StatusConflict, err.Error())
+	sent, err := s.giveTorrent(ctx, cfg, entry, target, extra...)
+	var missing *noTorrent
+	switch {
+	case errors.As(err, &missing):
+		writeError(w, http.StatusBadGateway, err.Error())
 		return
-	}
-	rel, err := source.Latest(ctx, s.client(), entry)
-	var art *resolve.Artifact
-	if err == nil {
-		art, err = resolve.Resolve(ctx, s.client(), entry, rel)
-	}
-	if err == nil && art.TorrentURL == "" {
-		err = errors.New("no torrent address")
-	}
-	if err != nil {
-		writeError(w, http.StatusBadGateway, "Couldn't find the project's torrent for "+entry.Name+" just now. Try again later.")
-		return
-	}
-	tag := cfg.TagOrDefault()
-	tags := append([]string{tag, tag + "-id:" + entry.ID, tag + "-f:" + folderTag(target)}, extra...)
-	if err := c.Add(ctx, art.TorrentURL, tags...); err != nil {
+	case err != nil:
 		writeError(w, http.StatusBadGateway, "qBittorrent: "+err.Error()+".")
 		return
 	}
 	s.mu.Lock()
 	s.torrentActive = true
 	s.mu.Unlock()
-	writeJSON(w, http.StatusAccepted, map[string]string{"status": "torrent", "sent": art.Filename})
+	writeJSON(w, http.StatusAccepted, map[string]string{"status": "torrent", "sent": sent})
+}
+
+// noTorrent is the project's side failing, not qBittorrent's.
+type noTorrent struct{ name string }
+
+func (e *noTorrent) Error() string {
+	return "Couldn't find the project's torrent for " + e.name + " just now. Try again later."
+}
+
+// giveTorrent hands qBittorrent the project's own torrent for an image's
+// newest version, tagged with the image and the folder, and returns the file
+// name it will arrive as.
+func (s *Server) giveTorrent(ctx context.Context, cfg settings.Torrent, entry *catalog.Entry, target string, extra ...string) (string, error) {
+	c, err := s.qbitClient(cfg)
+	if err != nil {
+		return "", err
+	}
+	rel, err := source.Latest(ctx, s.client(), entry)
+	var art *resolve.Artifact
+	if err == nil {
+		art, err = resolve.Resolve(ctx, s.client(), entry, rel)
+	}
+	if err != nil || art.TorrentURL == "" {
+		return "", &noTorrent{entry.Name}
+	}
+	tag := cfg.TagOrDefault()
+	tags := append([]string{tag, tag + "-id:" + entry.ID, tag + "-f:" + folderTag(target)}, extra...)
+	return art.Filename, c.Add(ctx, art.TorrentURL, tags...)
 }
