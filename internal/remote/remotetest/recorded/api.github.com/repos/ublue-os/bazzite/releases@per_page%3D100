@@ -11,6 +11,15 @@
   {
     "assets": [],
     "draft": false,
+    "html_url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.3",
+    "name": "unstable-45.20261207.3: Unstable (F45.20261207, #3abd1a5)",
+    "prerelease": true,
+    "published_at": "2026-12-08T01:03:55Z",
+    "tag_name": "unstable-45.20261207.3"
+  },
+  {
+    "assets": [],
+    "draft": false,
     "html_url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.2",
     "name": "unstable-45.20261207.2: Unstable (F45.20261207, #0bb1f82)",
     "prerelease": true,
@@ -79,15 +88,6 @@
     "prerelease": true,
     "published_at": "2026-12-05T01:52:42Z",
     "tag_name": "unstable-45.20261205"
-  },
-  {
-    "assets": [],
-    "draft": false,
-    "html_url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261205",
-    "name": "testing-45.20261205: Testing (F45.20261205, #ce94012)",
-    "prerelease": true,
-    "published_at": "2026-12-05T01:04:46Z",
-    "tag_name": "testing-45.20261205"
   },
   {
     "assets": [],

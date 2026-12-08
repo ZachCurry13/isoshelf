@@ -149,24 +149,22 @@ and moves ruled-out ones to "Ruled out" with the reason.
 2. Puppy Linux
 3. PCLinuxOS
 4. SparkyLinux
-5. ZimaOS
-6. Mageia
-7. Linux Lite
-8. pearOS
-9. ChromeOS Flex (Google's own installer; probably link only)
-10. Exton
-11. HackerOS
-12. Linuxfx
-13. KDE Linux
-14. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
-15. Aurora
-16. Bluefin
-17. OPNsense
-18. Talos Linux
-19. Proxmox Datacenter Manager
-20. LibreELEC
-21. Umbrel
-22. Memtest86+
+5. Mageia
+6. Linux Lite
+7. pearOS
+8. ChromeOS Flex (Google's own installer; probably link only)
+9. Exton
+10. HackerOS
+11. Linuxfx
+12. KDE Linux
+13. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+14. Aurora
+15. OPNsense
+16. Talos Linux
+17. Proxmox Datacenter Manager
+18. LibreELEC
+19. Umbrel
+20. Memtest86+
 
 ### Manual entries to look at again
 
@@ -477,3 +475,19 @@ Ventoy or Proxmox folder doesn't list, and what is inside was not checked);
 **Kaspersky Rescue Disk, KNOPPIX, Parted Magic, Ultimate Boot CD** (no current
 file name could be confirmed on the project's site); **Slax** (not a repair
 tool).
+
+## Added 2026-12-07: batch four
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Fedora LXQt, MATE-Compiz, LXDE, Miracle, SoaS, KDE Mobile | endoflife `fedora` | `Fedora-Spins-…-CHECKSUM` | |
+| Void musl, ARM64, Raspberry Pi | listing of the live `sha256sum.txt` | the same file | |
+| Home Assistant OS Pi 3, Pi 4, Yellow | github | asset digest | |
+| Raspberry Pi OS full, 32-bit | listing of the image folders | `{file}.sha256` | |
+| Kali netinst, ARM64 installer | as the installer | `SHA256SUMS` | |
+| Alpine ARM64 | endoflife `alpine-linux` | `{file}.sha256` | |
+| Bluefin | github `ublue-os/bluefin` (version label) | `{file}-CHECKSUM` | Fixed name: an update is a changed checksum. |
+| ZimaOS installer | github `IceWhaleTech/ZimaOS` | asset digest | |
+
+Left out the same day: **Aurora, LibreELEC** (no current image address found in a
+quick look), **Umbrel** (its GitHub release holds no image).

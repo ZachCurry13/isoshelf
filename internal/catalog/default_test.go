@@ -52,7 +52,6 @@ func TestDefaultCatalog(t *testing.T) {
 		test{"proxmox-ve_9.2-1-arm64.iso", "", ""},
 		test{"TrueNAS-26.0.0-BETA.3.iso", "", ""},
 		test{"Qubes-R4.3.1-rc1-x86_64.iso", "", ""},
-		test{"kali-linux-2026.2-installer-netinst-amd64.iso", "", ""},
 		test{"debian-edu-13.7.0-amd64-netinst.iso", "", ""},
 		test{"rescuezilla-2.6.1-32bit.bionic.iso", "", ""},
 	)

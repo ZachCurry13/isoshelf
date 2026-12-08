@@ -1,0 +1,430 @@
+[
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.1/zimaos-x86_64-1.8.1_installer.img",
+        "digest": "sha256:cac2fe96ef5207ee3af2cc3c947119cf4ce35356a980615e32e730c27b1b8ec8",
+        "name": "zimaos-x86_64-1.8.1_installer.img",
+        "size": 1833979904
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.1/zimaos-x86_64-1.8.1_installer.iso",
+        "digest": "sha256:f90a1982328bce0579adc448ae075772526f6bf416b534df3a6ee3452fb3eabf",
+        "name": "zimaos-x86_64-1.8.1_installer.iso",
+        "size": 1855707136
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.8.1",
+    "name": "1.8.1",
+    "prerelease": false,
+    "published_at": "2026-12-02T06:49:54Z",
+    "tag_name": "1.8.1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.1-beta1/zimaos-x86_64-1.8.1-beta1_installer.img",
+        "digest": "sha256:536ef42d8235cff0d5f1e841c7be75934c75942f141c4b4a1dfbafed875ee841",
+        "name": "zimaos-x86_64-1.8.1-beta1_installer.img",
+        "size": 1836077056
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.1-beta1/zimaos-x86_64-1.8.1-beta1_installer.iso",
+        "digest": "sha256:0edd2c0316e1ee524dd2d158bdfcd349e0f5db3ab5fbc130cc31e4f4d6213f59",
+        "name": "zimaos-x86_64-1.8.1-beta1_installer.iso",
+        "size": 1857241088
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.8.1-beta1",
+    "name": "1.8.1-beta1",
+    "prerelease": false,
+    "published_at": "2026-11-23T11:08:35Z",
+    "tag_name": "1.8.1-beta1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0/zimaos-x86_64-1.8.0_installer.img",
+        "digest": "sha256:a3ae7a0c60a70d8282af9a057a9b289a179dbea27ef9a564df0b0da1de215b16",
+        "name": "zimaos-x86_64-1.8.0_installer.img",
+        "size": 1781551104
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0/zimaos-x86_64-1.8.0_installer.iso",
+        "digest": "sha256:79ec927de0b3c26fbdadb324db637e27ee8b67e855e3e11ab2b2fba1b582a895",
+        "name": "zimaos-x86_64-1.8.0_installer.iso",
+        "size": 1806032896
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.8.0",
+    "name": "1.8.0",
+    "prerelease": false,
+    "published_at": "2026-10-15T11:10:39Z",
+    "tag_name": "1.8.0"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0-beta2/zimaos-x86_64-1.8.0-beta2_installer.img",
+        "digest": "sha256:8c4acd2f08abbc38eb249e44516618503ef4f731d2c99f14a64014395d6c78ba",
+        "name": "zimaos-x86_64-1.8.0-beta2_installer.img",
+        "size": 1712345088
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0-beta2/zimaos-x86_64-1.8.0-beta2_installer.iso",
+        "digest": "sha256:80446107fc5904d22708640d1f552a18a804377ad779ca9453a880b313781436",
+        "name": "zimaos-x86_64-1.8.0-beta2_installer.iso",
+        "size": 1739614208
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.8.0-beta2",
+    "name": "1.8.0-beta2",
+    "prerelease": false,
+    "published_at": "2026-10-06T16:53:03Z",
+    "tag_name": "1.8.0-beta2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0-beta1/zimaos-x86_64-1.8.0-beta1_installer.img",
+        "digest": "sha256:02ba2342fb53978cd5358a231f8f96fb63c930eb219395bb384201fc88eb5928",
+        "name": "zimaos-x86_64-1.8.0-beta1_installer.img",
+        "size": 1702907904
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.8.0-beta1/zimaos-x86_64-1.8.0-beta1_installer.iso",
+        "digest": "sha256:09af2901ee854047cb114a93efea299f814de80459b86cea263efbef39d2c29b",
+        "name": "zimaos-x86_64-1.8.0-beta1_installer.iso",
+        "size": 1730119680
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.8.0-beta1",
+    "name": "1.8.0-beta1",
+    "prerelease": false,
+    "published_at": "2026-09-24T11:10:14Z",
+    "tag_name": "1.8.0-beta1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1/zimaos-x86_64-1.7.1_installer.img",
+        "digest": "sha256:601cc24ae777b25176f38556dfd8eff62f8303bbf52c3e8cd4e9d7514996ee74",
+        "name": "zimaos-x86_64-1.7.1_installer.img",
+        "size": 2023804928
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1/zimaos-x86_64-1.7.1_installer.iso",
+        "digest": "sha256:41ba9c6b3b9b6609f4ad30a8402b2b153036680fd5d2a9475057c846275e3372",
+        "name": "zimaos-x86_64-1.7.1_installer.iso",
+        "size": 1954752512
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.1",
+    "name": "1.7.1",
+    "prerelease": false,
+    "published_at": "2026-08-21T08:32:01Z",
+    "tag_name": "1.7.1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1-beta2/zimaos-x86_64-1.7.1-beta2_installer.img",
+        "digest": "sha256:db13899eae8d2e1a7c90cbd096c9419b9d3c7b376b8c1128bfbedeea841cf0c9",
+        "name": "zimaos-x86_64-1.7.1-beta2_installer.img",
+        "size": 2012270592
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1-beta2/zimaos-x86_64-1.7.1-beta2_installer.iso",
+        "digest": "sha256:66f5221543379ca6d9e9a4cba61695e2883fe3506b98d66656079c184133398d",
+        "name": "zimaos-x86_64-1.7.1-beta2_installer.iso",
+        "size": 1943549952
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.1-beta2",
+    "name": "1.7.1-beta2",
+    "prerelease": false,
+    "published_at": "2026-08-17T10:27:46Z",
+    "tag_name": "1.7.1-beta2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1-beta1/zimaos-x86_64-1.7.1-beta1_installer.img",
+        "digest": "sha256:ffc8bb8714c6212e868f63156afbf20603434451701acb8ac5d921321939b512",
+        "name": "zimaos-x86_64-1.7.1-beta1_installer.img",
+        "size": 2026950656
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.1-beta1/zimaos-x86_64-1.7.1-beta1_installer.iso",
+        "digest": "sha256:5bd0879f4d2fe38d4a488655b39929a7cdc7d5a908e0473fd68bd77e31393304",
+        "name": "zimaos-x86_64-1.7.1-beta1_installer.iso",
+        "size": 1957783552
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.1-beta1",
+    "name": "1.7.1-beta1",
+    "prerelease": false,
+    "published_at": "2026-08-11T11:55:17Z",
+    "tag_name": "1.7.1-beta1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0/zimaos-x86_64-1.7.0_installer.img",
+        "digest": "sha256:f00999bd606053563c393370f424e828fa3e5c042f5a991d78147858e6ef3a18",
+        "name": "zimaos-x86_64-1.7.0_installer.img",
+        "size": 2029047808
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0/zimaos-x86_64-1.7.0_installer.iso",
+        "digest": "sha256:448988caefa321804466a436591bffc24d4c183569f484671408898938f223ca",
+        "name": "zimaos-x86_64-1.7.0_installer.iso",
+        "size": 1959319552
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.0",
+    "name": "1.7.0",
+    "prerelease": false,
+    "published_at": "2026-07-28T12:43:28Z",
+    "tag_name": "1.7.0"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0-beta2/zimaos-x86_64-1.7.0-beta2_installer.img",
+        "digest": "sha256:362d182a6f054db7bbdac5d20770c0cb86a8decdc9016456d67e40a6aea36ed2",
+        "name": "zimaos-x86_64-1.7.0-beta2_installer.img",
+        "size": 2020659200
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0-beta2/zimaos-x86_64-1.7.0-beta2_installer.iso",
+        "digest": "sha256:c441796c776b8ed37061e80fcba94724c81dec0ebde2b91071eb59d66f1d07ba",
+        "name": "zimaos-x86_64-1.7.0-beta2_installer.iso",
+        "size": 1952606208
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.0-beta2",
+    "name": "1.7.0-beta2",
+    "prerelease": false,
+    "published_at": "2026-07-22T12:38:33Z",
+    "tag_name": "1.7.0-beta2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0-beta1/zimaos-x86_64-1.7.0-beta1_installer.img",
+        "digest": "sha256:34c516922205d6fcf1135ee5177d2b607817247a38e50eee85497e23fc7b2010",
+        "name": "zimaos-x86_64-1.7.0-beta1_installer.img",
+        "size": 2027999232
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.7.0-beta1/zimaos-x86_64-1.7.0-beta1_installer.iso",
+        "digest": "sha256:d694cd5c51c0622070c4bce7781dd097ddc59e78a031197dd7482e56b8cc2cbb",
+        "name": "zimaos-x86_64-1.7.0-beta1_installer.iso",
+        "size": 1958508544
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.7.0-beta1",
+    "name": "1.7.0-beta1",
+    "prerelease": false,
+    "published_at": "2026-07-17T13:17:16Z",
+    "tag_name": "1.7.0-beta1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2/zimaos-x86_64-1.6.2_installer.img",
+        "digest": "sha256:4018a8517a9ef144cc481b8cade41c7cfdf6fffadb261132f55d2a3ccba9b0b4",
+        "name": "zimaos-x86_64-1.6.2_installer.img",
+        "size": 2015416320
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2/zimaos-x86_64-1.6.2_installer.iso",
+        "digest": "sha256:99087b7eb8cbce99edb2f8b364c742b4255485e32cbb497370edc9d8ef6eb016",
+        "name": "zimaos-x86_64-1.6.2_installer.iso",
+        "size": 1946847232
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.2",
+    "name": "1.6.2",
+    "prerelease": false,
+    "published_at": "2026-07-09T10:37:54Z",
+    "tag_name": "1.6.2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2-beta3/zimaos-x86_64-1.6.2-beta3_installer.img",
+        "digest": "sha256:2a0aa4203ae4c258910223677c663a63912e11f3451b451b19d712187e804f37",
+        "name": "zimaos-x86_64-1.6.2-beta3_installer.img",
+        "size": 2015416320
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2-beta3/zimaos-x86_64-1.6.2-beta3_installer.iso",
+        "digest": "sha256:5d934bf36edef8e7fb262a0fcf995ff07e3704025a521220f8029fb8ea2724c2",
+        "name": "zimaos-x86_64-1.6.2-beta3_installer.iso",
+        "size": 1946847232
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.2-beta3",
+    "name": "1.6.2-beta3",
+    "prerelease": false,
+    "published_at": "2026-07-08T11:17:29Z",
+    "tag_name": "1.6.2-beta3"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2-beta2/zimaos-x86_64-1.6.2-beta2_installer.img",
+        "digest": "sha256:9c0b1fa513860fb7226c2410c2e84a747b2a742b9a40bab412f936f80ec57e44",
+        "name": "zimaos-x86_64-1.6.2-beta2_installer.img",
+        "size": 2016464896
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.2-beta2",
+    "name": "1.6.2-beta2",
+    "prerelease": false,
+    "published_at": "2026-07-02T11:01:13Z",
+    "tag_name": "1.6.2-beta2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.2-beta1/zimaos-x86_64-1.6.2-beta1_installer.img",
+        "digest": "sha256:f553ffeeec1bc1a18bc7d32922f44f5b96220fc86ab491a604f39370d23477b0",
+        "name": "zimaos-x86_64-1.6.2-beta1_installer.img",
+        "size": 2016464896
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.2-beta1",
+    "name": "1.6.2-beta1",
+    "prerelease": false,
+    "published_at": "2026-07-01T11:45:17Z",
+    "tag_name": "1.6.2-beta1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.1/zimaos-x86_64-1.6.1_installer.img",
+        "digest": "sha256:445272f844ad4c53a463b29b549ba1ffbc5f5006b3a0cbc7ea9d882e7f585fd9",
+        "name": "zimaos-x86_64-1.6.1_installer.img",
+        "size": 1500565504
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.1/zimaos-x86_64-1.6.1_installer.iso",
+        "digest": "sha256:2c74b6198290d89ff53903e846db48be1734fb27e96b5198e6473273c2b6f0d6",
+        "name": "zimaos-x86_64-1.6.1_installer.iso",
+        "size": 1479309312
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.1",
+    "name": "1.6.1",
+    "prerelease": false,
+    "published_at": "2026-04-21T12:33:33Z",
+    "tag_name": "1.6.1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0/zimaos-x86_64-1.6.0_installer.img",
+        "digest": "sha256:61a9aae47fa369f6ebea5067574c9bae2939cd5ee77586fe02ba2f68b817aa17",
+        "name": "zimaos-x86_64-1.6.0_installer.img",
+        "size": 1498468352
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0/zimaos-x86_64-1.6.0_installer.iso",
+        "digest": "sha256:3d4279dfc0f1e09f1f7480b936b33949c3f9f5ca58b6c71c3dacd19230aaeb1f",
+        "name": "zimaos-x86_64-1.6.0_installer.iso",
+        "size": 1477720064
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.0",
+    "name": "1.6.0",
+    "prerelease": false,
+    "published_at": "2026-04-17T10:11:38Z",
+    "tag_name": "1.6.0"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta3/zimaos-x86_64-1.6.0-beta3_installer.img",
+        "digest": "sha256:d272fa8ab78f12957c0d80a530ea8f483afc7b67fbab55cd282051a24dec7884",
+        "name": "zimaos-x86_64-1.6.0-beta3_installer.img",
+        "size": 1498468352
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta3/zimaos-x86_64-1.6.0-beta3_installer.iso",
+        "digest": "sha256:25c62e533ebe44e1fb0fd27086c153e671b149343eff2c4658ee3c5912ea35b6",
+        "name": "zimaos-x86_64-1.6.0-beta3_installer.iso",
+        "size": 1477720064
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.0-beta3",
+    "name": "1.6.0-beta3",
+    "prerelease": false,
+    "published_at": "2026-04-14T11:12:45Z",
+    "tag_name": "1.6.0-beta3"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta2/zimaos-x86_64-1.6.0-beta2_installer.img",
+        "digest": "sha256:bba391c33956e70ab98ce1a6cc8f42714b276089372e0dacfc9b0bbcc9c96d50",
+        "name": "zimaos-x86_64-1.6.0-beta2_installer.img",
+        "size": 1486934016
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta2/zimaos-x86_64-1.6.0-beta2_installer.iso",
+        "digest": "sha256:3febaf18d425e23b2dbcdb29f72e40ab790ff9b2cdddf2fffc5312cc3af5b6b7",
+        "name": "zimaos-x86_64-1.6.0-beta2_installer.iso",
+        "size": 1466476544
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.0-beta2",
+    "name": "1.6.0-beta2",
+    "prerelease": false,
+    "published_at": "2026-04-01T11:31:37Z",
+    "tag_name": "1.6.0-beta2"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta1/zimaos-x86_64-1.6.0-beta1_installer.img",
+        "digest": "sha256:9311a8c52d4c5f1c1726794579ed60d5bd6b6addea43c6b0b140dcd73a988483",
+        "name": "zimaos-x86_64-1.6.0-beta1_installer.img",
+        "size": 1478545408
+      },
+      {
+        "browser_download_url": "https://github.com/IceWhaleTech/ZimaOS/releases/download/1.6.0-beta1/zimaos-x86_64-1.6.0-beta1_installer.iso",
+        "digest": "sha256:8593b46261c8bbc15d2481c5abcbfc0b0a08de848044b837a9be6bcd0ce069c3",
+        "name": "zimaos-x86_64-1.6.0-beta1_installer.iso",
+        "size": 1460123648
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/IceWhaleTech/ZimaOS/releases/tag/1.6.0-beta1",
+    "name": "1.6.0-beta1",
+    "prerelease": false,
+    "published_at": "2026-03-27T11:26:43Z",
+    "tag_name": "1.6.0-beta1"
+  }
+]
