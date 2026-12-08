@@ -18,6 +18,22 @@ function formatBytes(bytes) {
   return `${bytes.toFixed(i === 0 || bytes >= 100 ? 0 : 1)} ${units[i]}`;
 }
 
+// Speeds and the speed limit on the downloads bar are said in one unit,
+// bytes or bits a second. Clicking them switches, and the browser remembers.
+let speedInBits = false;
+try { speedInBits = localStorage.getItem("isoshelf.speed") === "bits"; } catch { /* no storage: bytes */ }
+
+function formatSpeed(bytesPerSecond) {
+  if (!speedInBits) return `${formatBytes(bytesPerSecond)}/s`;
+  const mbit = bytesPerSecond * 8 / 1e6;
+  return `${mbit.toFixed(mbit >= 100 ? 0 : 1)} Mbit/s`;
+}
+
+function switchSpeedUnit() {
+  speedInBits = !speedInBits;
+  try { localStorage.setItem("isoshelf.speed", speedInBits ? "bits" : "bytes"); } catch { /* not remembered */ }
+}
+
 // plainDate is a day as people write it, "12 Mar 2025", leaving the year off
 // when it is this one.
 function plainDate(date) {

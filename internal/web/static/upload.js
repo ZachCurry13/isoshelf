@@ -202,7 +202,7 @@ function renderUploads() {
     if (fraction !== null) text += ` · ${Math.floor(fraction * 100)}%`;
     // The same words the downloads dock uses for the same thing.
     if (sending.rate > 0) {
-      text += ` · ${formatBytes(sending.rate)}/s`;
+      text += ` · ${formatSpeed(sending.rate)}`;
       const left = (sending.total - sending.loaded) / sending.rate;
       if (left > 0 && left < 86400) text += ` · ${duration(left)} left`;
     }
