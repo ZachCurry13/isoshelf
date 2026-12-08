@@ -88,7 +88,7 @@ No usable update source. Download pages:
 - FydeOS for PC: `https://fydeos.io/download/`
 - HexOS installer: `https://hexos.com/`
 - Hiren's BootCD PE: `https://www.hirensbootcd.org/download/`
-- CAINE, Super Grub2 Disk, Rescatux, Boot-Repair-Disk, iPXE, DBAN, Redo Backup:
+- CAINE, HDAT2, Super Grub2 Disk, Rescatux, Boot-Repair-Disk, iPXE, DBAN, Redo Backup:
   see "Added 2026-12-07: rescue tools" below
 - NiceHash OS: `https://www.nicehash.com/nhos`
 - Pop!_OS 22.04 Raspberry Pi: discontinued
@@ -465,8 +465,9 @@ Left out the same day:
 |---|---|---|---|
 | Ventoy LiveCD | github `ventoy/Ventoy` | asset digest | |
 | Tsurugi Linux, Acquire | listing of `tsurugi-linux.org/signed_hashes.sha512` | the same file | The image comes from `ftp.nluug.nl`, a mirror the project's mirror page lists. |
-| Finnix, Foxclone, Grml, HDAT2, Plop Linux | listing of the project's own page | none | Update check only: no checksum on the project's own site that isoshelf can use. |
+| Finnix, Foxclone, Grml, Plop Linux | listing of the project's own page | none | Update check only: no checksum on the project's own site that isoshelf can use. |
 | CAINE, Rescatux, Boot-Repair-Disk, iPXE | manual | none | |
+| HDAT2 | manual | none | Its site does not answer GitHub's runners, so no update check. |
 | Super Grub2 Disk | manual | none | Its SourceForge feed doesn't always list the disc, so no update check. |
 | DBAN, Redo Backup | manual | none | No longer developed; file names from SourceForge. |
 

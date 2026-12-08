@@ -17,7 +17,7 @@ four times in one evening. The releases page on GitHub is the answer, and
   change onto the folder's records rather than saving over them. Keeps a
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
-- **Catalog:** 177 entries (131 downloadable, 18 update-check only, 28 link only),
+- **Catalog:** 177 entries (131 downloadable, 17 update-check only, 29 link only),
   revision `2026120706`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in

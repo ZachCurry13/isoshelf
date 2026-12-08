@@ -13,9 +13,9 @@ requests are looked at every Monday.
 
 ### Added: 16 rescue and security tools (revision 2026120706)
 - **Downloads and verifies:** Ventoy LiveCD, Tsurugi Linux and Tsurugi Acquire.
-- **Says when there is a newer one:** Finnix, Foxclone, Grml (full and small),
-  HDAT2 and Plop Linux.
-- **Recognizes and links to:** CAINE, Super Grub2 Disk, Rescatux,
+- **Says when there is a newer one:** Finnix, Foxclone, Grml (full and small)
+  and Plop Linux.
+- **Recognizes and links to:** CAINE, HDAT2, Super Grub2 Disk, Rescatux,
   Boot-Repair-Disk, iPXE, DBAN and Redo Backup and Recovery.
 
 DBAN and Redo Backup are no longer developed, and say so.

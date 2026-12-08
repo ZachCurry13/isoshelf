@@ -4008,9 +4008,7 @@ icon = "disc"
 site = "https://www.hdat2.com/"
 
 [entry.source]
-type = 'listing'
-url = 'https://www.hdat2.com/download.html'
-regex = 'hdat2cd_(?P<version>\d+)\.iso'
+type = "manual"
 
 [[entry]]
 id = "plop-linux"
