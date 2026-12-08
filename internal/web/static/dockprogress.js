@@ -10,14 +10,12 @@ function renderDockProgress() {
   if ($("dock").hidden) return;
   const many = d.running.length > 1;
   const first = d.running[0];
-  const running = first ? downloadProgress(first) : null;
+  // Its speed is left off here: the button beside the text says it.
+  const running = first ? downloadProgress(first, false) : null;
   const count = (outcome) => d.finished.filter((job) => job.outcome === outcome).length;
   let text;
   if (many) {
-    const total = d.running.reduce((sum, run) => sum + downloadRate(run), 0);
     text = `${d.running.length} at once`;
-    if (total > 0) text += ` · ${formatBytes(total)}/s`;
-    if (state.download_limit > 0) text += ` · limit ${state.download_limit} Mbit/s`;
   } else if (first) {
     text = `${first.update ? "Updating" : "Adding"} ${first.name} — ${running.text}`;
   } else if (d.queued.length) {
@@ -32,6 +30,7 @@ function renderDockProgress() {
     if (scanning()) text += " Looking at the folder again…";
   }
   $("dock-text").textContent = text;
+  renderDockSpeed(d.running);
   // With thirty images queued, "30 waiting" doesn't answer the question
   // anyone actually has, which is how long and how much room.
   const left = pendingBytes();
@@ -60,6 +59,21 @@ function renderDockProgress() {
   }
   fitDock();
 }
+
+// renderDockSpeed is the total speed and the limit, in the same unit.
+function renderDockSpeed(running) {
+  const total = running.reduce((sum, run) => sum + downloadRate(run), 0);
+  const limit = running.length && state.download_limit > 0 ? state.download_limit * 125000 : 0;
+  const button = $("dock-speed");
+  button.hidden = !total && !limit;
+  button.textContent = [total && formatSpeed(total), limit && `limit ${formatSpeed(limit)}`].filter(Boolean).join(" · ");
+  button.title = `Show speeds in ${speedInBits ? "MB/s" : "Mbit/s"}`;
+}
+
+$("dock-speed").addEventListener("click", () => {
+  switchSpeedUnit();
+  renderDockProgress();
+});
 
 // renderRunRows keeps a row on the bar for each download while more than one
 // is running: its name, how far it is, and its own Stop. The rows are only
