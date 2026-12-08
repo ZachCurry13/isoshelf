@@ -20,7 +20,7 @@ const maxServerTest = 2 * time.Hour
 // only this machine can reach (a private folder, on Windows a port on
 // 127.0.0.1), and waits until the screen is there. The folder goes when the
 // test ends. s.mu must be held.
-func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session, error) {
+func (s *Server) startHeadlessLocked(image string, uefi, network bool) (*testboot.Session, error) {
 	dir, err := os.MkdirTemp("", "isoshelf-screen-")
 	if err != nil {
 		return nil, err
@@ -41,7 +41,7 @@ func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session
 		sock := filepath.Join(dir, "screen.sock")
 		addr, vnc = screenAddr{"unix", sock}, "unix:"+sock
 	}
-	session, err := testboot.StartHeadless(findQEMU(), image, uefi, vnc, s.testScratch())
+	session, err := testboot.Start(findQEMU(), image, uefi, testboot.Options{VNC: vnc, Network: network}, s.testScratch())
 	if err != nil {
 		os.RemoveAll(dir)
 		return nil, err
@@ -50,7 +50,7 @@ func (s *Server) startHeadlessLocked(image string, uefi bool) (*testboot.Session
 		<-session.Done()
 		os.RemoveAll(dir)
 	}()
-	// A test somebody forgot about would hold two gigabytes of this server's
+	// A test somebody forgot about would hold gigabytes of this server's
 	// memory for ever.
 	time.AfterFunc(maxServerTest, session.Stop)
 	deadline := time.Now().Add(8 * time.Second)

@@ -6,6 +6,24 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.24.0] - 2026-12-07
+
+### Test boot: closer to a real PC
+- The test computer is bigger: 4 processors, and 4 or 8 GB of memory when
+  that much is free (2 GB otherwise).
+- It has an empty drive of up to 32 GB, so an installer can be tried. It takes
+  real room only as it is written, is thrown away when the test ends, and is
+  left out when the disk is too full.
+- It is still pretend hardware: it can't show whether an image works with your
+  own PC's Wi-Fi, graphics or sound.
+- A disk image (`.img`) is now plugged into the test computer as a 16 GB USB
+  stick. It was only as big as the file, so Tails refused to start. The image
+  is never written to, and what the test writes is thrown away.
+- **Connect to the internet** is a box in the Test boot dialog, off every
+  time. Ticked, the image can reach the internet, and also the computer
+  isoshelf runs on and your home network, so use it only with images you
+  trust. On a server, everyone who can sign in can tick it.
+
 ## [v0.23.0] - 2026-12-07
 
 ### Use the torrent only when a download is slow

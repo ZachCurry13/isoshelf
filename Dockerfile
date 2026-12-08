@@ -40,6 +40,13 @@ RUN apk add --no-cache ca-certificates tzdata
 ARG TARGETARCH
 RUN apk add --no-cache qemu-system-x86_64 \
     && if [ "$TARGETARCH" = "amd64" ]; then apk add --no-cache ovmf; fi
+# The build stops here if this QEMU lacks what a test asks for: the pretend USB
+# stick a disk image is plugged in as, and the optional network.
+RUN if [ "$TARGETARCH" = "amd64" ]; then \
+      qemu-system-x86_64 -device help | grep -q '"usb-storage"' \
+      && qemu-system-x86_64 -device help | grep -q '"qemu-xhci"' \
+      && qemu-system-x86_64 -netdev help | grep -qx user; \
+    fi
 
 COPY --from=build /out/isoshelf /usr/local/bin/isoshelf
 
