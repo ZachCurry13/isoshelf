@@ -30,12 +30,11 @@ four times in one evening. The releases page on GitHub is the answer, and
 - **Catalog growth (2026-12-07):** batch one of up to 100 more images, 20 of
   them, batch two (22) and batch three (20) are in, each merged on the
   maintainer's OK; the weekly pull request #133 is superseded by them. 16 rescue
-  and security tools are on branch `catalog-helper-tools`, to merge. What was left out
+  and security tools followed. What was left out
   and why: `docs/catalog-sources.md`.
-- **Torrent setting (2026-12-07):** *Use the torrent when there is one* is
-  built for v0.22.0, in a pull request, with a second on top of it making the
-  downloads bar's speed and limit one unit that a click switches. Not released; not tried against a real
-  qBittorrent. Next: the release, when the maintainer says so.
+- **v0.22.0 (2026-12-07):** *Use the torrent when there is one*, and the
+  downloads bar's speed and limit in one unit that a click switches. Not tried
+  against a real qBittorrent: that is the thing to check after updating.
 - **GitHub:** public; open issues #6 and #7 are the
   roadmap (#1, isoshelf update, #2, older versions with a hold, #3, make bootable, #5, OpenPGP signatures, #10, the phone layout, #54, the simpler shelf, #55, missing
   images, #56, dismissing an update, #57, duplicates, #58, where to find
