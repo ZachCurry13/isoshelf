@@ -50,7 +50,7 @@ func (s *Server) startHeadlessLocked(image string, uefi, network bool) (*testboo
 		<-session.Done()
 		os.RemoveAll(dir)
 	}()
-	// A test somebody forgot about would hold two gigabytes of this server's
+	// A test somebody forgot about would hold gigabytes of this server's
 	// memory for ever.
 	time.AfterFunc(maxServerTest, session.Stop)
 	deadline := time.Now().Add(8 * time.Second)

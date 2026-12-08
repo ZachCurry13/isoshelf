@@ -113,7 +113,9 @@ And the rest:
   the computer isoshelf runs on. On a NAS or server (switched on in Settings)
   the screen appears in the page instead, with the keyboard and mouse. The file is never written to, and whatever
   happens in the test is thrown away when it ends. A disk image (`.img`) is
-  plugged in as a 16 GB USB stick. There is no network unless you tick
+  plugged in as a 16 GB USB stick. The test computer has up to 4 processors
+  and 8 GB of memory, as can be spared, and an empty drive to try an installer
+  on; it is not your PC's hardware. There is no network unless you tick
   *Connect to the internet* for that test, which also lets the image reach
   your own computer and home network. isoshelf doesn't install QEMU; it says where to get it if it's
   missing. The container image already has it.

@@ -40,8 +40,9 @@ async function testBoot(item) {
   const how = await ask(
     "Start test boot",
     `${baseName(item.path)}: ` + (inPage
-      ? "the image starts in a pretend computer on this server, with 2 GB of memory, and its screen appears in this page. "
-      : "a window opens and the image starts in a pretend computer with 2 GB of memory. ") +
+      ? "the image starts in a pretend computer on this server, and its screen appears in this page. "
+      : "a window opens and the image starts in a pretend computer. ") +
+    "It gets up to 8 GB of memory, as much as can be spared, and an empty drive to try installing onto. " +
     "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you stop it." +
     (tb.uefi ? " Start with UEFI to start it the way a newer computer would." : ""),
     buttons, extra);

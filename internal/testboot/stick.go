@@ -36,17 +36,23 @@ func newStick(image, dir string) (string, error) {
 	if dir == "" {
 		dir = os.TempDir()
 	}
+	return throwaway(dir, stickPrefix, image, size)
+}
+
+// throwaway writes a qcow2 in dir for one test, after removing any with the
+// same prefix that a stopped isoshelf left behind.
+func throwaway(dir, prefix, backing string, size int64) (string, error) {
 	// shortcut: one test at a time per isoshelf; two sharing a folder would
-	// remove each other's stick, which only matters on Windows.
-	old, _ := filepath.Glob(filepath.Join(dir, stickPrefix+"*.qcow2"))
+	// remove each other's file, which only matters on Windows.
+	old, _ := filepath.Glob(filepath.Join(dir, prefix+"*.qcow2"))
 	for _, p := range old {
 		os.Remove(p)
 	}
-	f, err := os.CreateTemp(dir, stickPrefix+"*.qcow2")
+	f, err := os.CreateTemp(dir, prefix+"*.qcow2")
 	if err != nil {
 		return "", err
 	}
-	_, err = f.Write(overlay(image, size))
+	_, err = f.Write(overlay(backing, size))
 	if cerr := f.Close(); err == nil {
 		err = cerr
 	}
@@ -57,8 +63,8 @@ func newStick(image, dir string) (string, error) {
 	return f.Name(), nil
 }
 
-// overlay is an empty qcow2 (version 3) of size bytes backed by the raw file
-// at backing: four clusters holding the header, the reference table, one
+// overlay is an empty qcow2 (version 3) of size bytes, laid over the raw file
+// at backing unless that is "": four clusters holding the header, the reference table, one
 // reference block and the first-level table.
 func overlay(backing string, size int64) []byte {
 	b := make([]byte, 4*cluster)
@@ -68,8 +74,6 @@ func overlay(backing string, size int64) []byte {
 
 	copy(b, "QFI\xfb")
 	be.PutUint32(b[4:], 3)
-	be.PutUint64(b[8:], nameAt)
-	be.PutUint32(b[16:], uint32(len(backing)))
 	be.PutUint32(b[20:], clusterBits)
 	be.PutUint64(b[24:], uint64(size))
 	be.PutUint32(b[36:], uint32((size+perEntry-1)/perEntry))
@@ -78,11 +82,15 @@ func overlay(backing string, size int64) []byte {
 	be.PutUint32(b[56:], 1)
 	be.PutUint32(b[96:], 4) // 16-bit reference counts
 	be.PutUint32(b[100:], header)
-	// Says the file underneath is raw, so QEMU never guesses from its bytes.
-	be.PutUint32(b[header:], 0xE2792ACA)
-	be.PutUint32(b[header+4:], 3)
-	copy(b[header+8:], "raw")
-	copy(b[nameAt:], backing)
+	if backing != "" {
+		be.PutUint64(b[8:], nameAt)
+		be.PutUint32(b[16:], uint32(len(backing)))
+		// Says the file underneath is raw, so QEMU never guesses from its bytes.
+		be.PutUint32(b[header:], 0xE2792ACA)
+		be.PutUint32(b[header+4:], 3)
+		copy(b[header+8:], "raw")
+		copy(b[nameAt:], backing)
+	}
 
 	be.PutUint64(b[cluster:], 2*cluster)
 	for i := range 4 {

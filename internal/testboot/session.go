@@ -44,9 +44,8 @@ type Session struct {
 
 // Start runs QEMU on image (absolute path), without a shell, and returns at
 // once. The test ends when its window is closed or Stop is called. With uefi
-// it starts the way a newer computer does; o.Firmware and o.Stick are filled
-// in here. tmp is where a disk image's pretend stick is kept while the test
-// runs ("" for the system's temporary folder).
+// it starts the way a newer computer does; the rest of o about the machine is
+// filled in here. tmp is where its throwaway drives are kept while it runs ("" for the system's temporary folder).
 func Start(qemu, image string, uefi bool, o Options, tmp string) (*Session, error) {
 	if qemu == "" {
 		return nil, ErrNoQEMU
@@ -64,9 +63,19 @@ func Start(qemu, image string, uefi bool, o Options, tmp string) (*Session, erro
 		}
 		o.Stick = stick
 	}
-	args, err := ArgsWith(image, o)
+	disk, err := newDisk(tmp)
 	if err != nil {
 		os.Remove(o.Stick)
+		return nil, err
+	}
+	o.Disk, o.MemoryMB, o.CPUs = disk, memoryFor(freeMemory()), cpus()
+	throwAway := func() {
+		os.Remove(o.Stick)
+		os.Remove(o.Disk)
+	}
+	args, err := ArgsWith(image, o)
+	if err != nil {
+		throwAway()
 		return nil, err
 	}
 	cmd := exec.Command(qemu, args...)
@@ -76,13 +85,13 @@ func Start(qemu, image string, uefi bool, o Options, tmp string) (*Session, erro
 	said := &tail{}
 	cmd.Stderr = said
 	if err := cmd.Start(); err != nil {
-		os.Remove(o.Stick)
+		throwAway()
 		return nil, err
 	}
 	s := &Session{Image: image, cmd: cmd, said: said, done: make(chan struct{})}
 	go func() {
 		err := cmd.Wait()
-		os.Remove(o.Stick)
+		throwAway()
 		s.mu.Lock()
 		s.err = err
 		s.mu.Unlock()

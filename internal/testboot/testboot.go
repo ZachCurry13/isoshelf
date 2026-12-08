@@ -3,18 +3,20 @@
 //
 // Nothing here writes to the image: a CD image is attached read-only, a disk
 // image is plugged in as a pretend USB stick laid over it (stick.go), whose
-// writes are thrown away when the test ends. The virtual computer has no
-// other disk, and no network unless the person asks for one. isoshelf never
+// writes are thrown away when the test ends. An empty throwaway drive lets an
+// installer be tried (machine.go). There is no network unless asked for. isoshelf never
 // installs QEMU; it only looks for it.
 package testboot
 
 import (
+	"cmp"
 	"errors"
 	"fmt"
 	"os"
 	"os/exec"
 	"path/filepath"
 	"runtime"
+	"strconv"
 	"strings"
 )
 
@@ -90,6 +92,10 @@ type Options struct {
 	Network bool
 	// Stick is the overlay a disk image is plugged in as (see newStick).
 	Stick string
+	// Disk is an empty drive for an installer to use, "" for none.
+	Disk string
+	// MemoryMB and CPUs size the computer; 0 is 2048 and 2.
+	MemoryMB, CPUs int
 }
 
 // ArgsWith is the argument list that starts image in a virtual computer. image
@@ -125,12 +131,16 @@ func ArgsWith(image string, o Options) ([]string, error) {
 	firmware, vnc := o.Firmware, o.VNC
 	args := []string{
 		"-name", "isoshelf test: " + strings.ReplaceAll(filepath.Base(image), ",", " "),
-		"-m", "2048", "-smp", "2", "-cpu", "max", "-nic", nic,
+		"-m", strconv.Itoa(cmp.Or(o.MemoryMB, 2048)), "-smp", strconv.Itoa(cmp.Or(o.CPUs, 2)), "-cpu", "max", "-nic", nic,
 		// A tablet says where the pointer is, which is what a screen seen from
 		// somewhere else needs; a plain mouse only says how far it moved.
 		"-usb", "-device", "usb-tablet",
 	}
 	args = append(args, media...)
+	if o.Disk != "" {
+		// After a CD in the boot order: it is empty until something installs.
+		args = append(args, "-drive", "format=qcow2,if=ide,index=1,file="+escape(o.Disk))
+	}
 	switch runtime.GOOS {
 	case "linux":
 		args = append(args, "-accel", "kvm", "-accel", "tcg")

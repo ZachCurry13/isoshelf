@@ -185,3 +185,23 @@ func TestTheTestComputerHasATabletAndWritesWhereItIsTold(t *testing.T) {
 		t.Errorf("TMPDIR = %q, want %q", got, tmp)
 	}
 }
+
+func TestTheMachineIsSizedToWhatCanBeSpared(t *testing.T) {
+	const g = 1 << 30
+	for free, want := range map[int64]int{0: 2048, 5 * g: 2048, 6 * g: 4096, 20 * g: 8192} {
+		if got := memoryFor(free); got != want {
+			t.Errorf("%d GB free: %d MB, want %d", free/g, got, want)
+		}
+	}
+	for left, want := range map[int64]int64{100 * g: DiskSize, 20 * g: 16 * g, 11 * g: 0} {
+		if got := diskFor(left); got != want {
+			t.Errorf("%d GB of room: a %d GB drive, want %d", left/g, got/g, want/g)
+		}
+	}
+	args, _ := argsFor(filepath.Join(t.TempDir(), "a.iso"), Options{Disk: "/tmp/d,1.qcow2", MemoryMB: 4096, CPUs: 4})
+	for _, want := range []string{"4096", "4", "format=qcow2,if=ide,index=1,file=/tmp/d,,1.qcow2"} {
+		if !slices.Contains(args, want) {
+			t.Errorf("%q missing from %v", want, args)
+		}
+	}
+}
