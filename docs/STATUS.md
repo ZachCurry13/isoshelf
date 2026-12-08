@@ -33,6 +33,9 @@ four times in one evening. The releases page on GitHub is the answer, and
   and security tools followed, then 22 more editions, which
   makes the 100. What was left out
   and why: `docs/catalog-sources.md`.
+- **v0.24.0 (2026-12-07, not released):** Test boot plugs a disk image in as a
+  16 GB USB stick and can connect it to the internet. Checked in QEMU with a
+  tiny boot image only: not Tails, not UEFI from the stick, not in a browser.
 - **v0.23.0 (2026-12-07):** a direct download that stays slow can move to the
   torrent. Tested with a stand-in qBittorrent only; the new settings and the
   downloads list have not been looked at in a browser.

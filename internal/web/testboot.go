@@ -38,6 +38,8 @@ type testBootJSON struct {
 type testBootRequest struct {
 	Path string `json:"path"`
 	UEFI bool   `json:"uefi"`
+	// Network is asked for each time; nothing remembers it.
+	Network bool `json:"network"`
 }
 
 // screenAddr is where a headless test's screen can be reached.
@@ -53,7 +55,7 @@ func (s *Server) testBootLocked() testBootJSON {
 		out.Why = "QEMU isn't installed in this isoshelf, so it can't start a test. The container image has it from v0.20.0; a copy installed some other way needs QEMU installed beside it."
 	case s.cfg.AnyHost && !s.loadSettings().TestBootOnServer:
 		out.Mode = "browser"
-		out.Why = "Test boot is switched off on this server. It starts a virtual computer here, using this server's memory and processor, and shows its screen to everyone who can sign in. Switch it on in Settings, Other isoshelfs."
+		out.Why = "Test boot is switched off on this server. It starts a virtual computer here, using this server's memory and processor, and shows its screen to everyone who can sign in, who can also connect it to this server's network. Switch it on in Settings, Other isoshelfs."
 	case s.cfg.AnyHost:
 		out.Mode, out.Available, out.UEFI = "browser", true, testboot.Firmware(qemu) != ""
 	case qemu == "":
@@ -101,9 +103,9 @@ func (s *Server) startTestBoot(w http.ResponseWriter, r *http.Request) {
 	var session *testboot.Session
 	var err error
 	if s.cfg.AnyHost {
-		session, err = s.startHeadlessLocked(full, req.UEFI)
+		session, err = s.startHeadlessLocked(full, req.UEFI, req.Network)
 	} else {
-		session, err = testboot.Start(findQEMU(), full, req.UEFI, s.testScratch())
+		session, err = testboot.Start(findQEMU(), full, req.UEFI, testboot.Options{Network: req.Network}, s.testScratch())
 	}
 	if err != nil {
 		writeError(w, http.StatusConflict, "Couldn't start the test ("+err.Error()+").")

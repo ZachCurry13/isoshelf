@@ -2,10 +2,10 @@
 // be a computer, so it can be tried before it goes on a USB stick.
 //
 // Nothing here writes to the image: a CD image is attached read-only, a disk
-// image is attached as a throwaway copy (QEMU's "snapshot" mode, so whatever
-// the test writes is thrown away when the window closes), and the virtual
-// computer has no network and no other disk. isoshelf never installs QEMU;
-// it only looks for it.
+// image is plugged in as a pretend USB stick laid over it (stick.go), whose
+// writes are thrown away when the test ends. The virtual computer has no
+// other disk, and no network unless the person asks for one. isoshelf never
+// installs QEMU; it only looks for it.
 package testboot
 
 import (
@@ -77,44 +77,60 @@ func Firmware(qemu string) string {
 	return ""
 }
 
-// Args is the argument list that starts image in a virtual computer with its
-// own window. image must be an absolute path to a file; firmware is empty for
-// BIOS. A comma in a QEMU option's value ends it, so one in a file name is
-// doubled.
-func Args(image, firmware string) ([]string, error) {
-	return ArgsWith(image, firmware, "")
+// Options is how one test is to be run.
+type Options struct {
+	// Firmware is a UEFI firmware file, empty to start the old way (BIOS).
+	Firmware string
+	// VNC, when set, offers the screen at that address instead of opening a
+	// window: "unix:/path" for a socket only this machine's isoshelf can
+	// reach, or "127.0.0.1:N" for a port on this machine.
+	VNC string
+	// Network connects the virtual computer through this one. It can then
+	// reach this computer and its network too, not only the internet.
+	Network bool
+	// Stick is the overlay a disk image is plugged in as (see newStick).
+	Stick string
 }
 
-// ArgsWith is Args, and with a VNC address the virtual computer has no window
-// of its own: its screen is offered at that address instead ("unix:/path" for
-// a socket only this machine's isoshelf can reach, or "127.0.0.1:N" for a
-// port on this machine), which isoshelf then carries to a page in a browser.
-func ArgsWith(image, firmware, vnc string) ([]string, error) {
+// ArgsWith is the argument list that starts image in a virtual computer. image
+// must be an absolute path to a file. A comma in a QEMU option's value ends
+// it, so one in a file name is doubled.
+func ArgsWith(image string, o Options) ([]string, error) {
 	if !filepath.IsAbs(image) {
 		return nil, fmt.Errorf("testboot: %q is not an absolute path", image)
 	}
-	drive := "file=" + strings.ReplaceAll(image, ",", ",,")
+	escape := func(s string) string { return strings.ReplaceAll(s, ",", ",,") }
+	var media []string
 	switch strings.ToLower(filepath.Ext(image)) {
 	case ".iso":
-		drive += ",media=cdrom,readonly=on"
+		media = []string{"-drive", "file=" + escape(image) + ",media=cdrom,readonly=on", "-boot", "d"}
 	case ".img", ".raw":
-		drive += ",format=raw,snapshot=on"
+		if o.Stick == "" {
+			return nil, errors.New("testboot: a disk image needs its pretend stick")
+		}
+		media = []string{
+			"-drive", "if=none,id=stick,format=qcow2,file=" + escape(o.Stick),
+			"-device", "qemu-xhci,id=xhci",
+			"-device", "usb-storage,bus=xhci.0,drive=stick,removable=on,bootindex=0",
+		}
 	case ".xz", ".gz", ".zip":
 		return nil, ErrUnpack
 	default:
 		return nil, ErrKind
 	}
+	nic := "none"
+	if o.Network {
+		nic = "user"
+	}
+	firmware, vnc := o.Firmware, o.VNC
 	args := []string{
 		"-name", "isoshelf test: " + strings.ReplaceAll(filepath.Base(image), ",", " "),
-		"-m", "2048", "-smp", "2", "-cpu", "max", "-nic", "none",
+		"-m", "2048", "-smp", "2", "-cpu", "max", "-nic", nic,
 		// A tablet says where the pointer is, which is what a screen seen from
 		// somewhere else needs; a plain mouse only says how far it moved.
 		"-usb", "-device", "usb-tablet",
-		"-drive", drive,
 	}
-	if strings.EqualFold(filepath.Ext(image), ".iso") {
-		args = append(args, "-boot", "d")
-	}
+	args = append(args, media...)
 	switch runtime.GOOS {
 	case "linux":
 		args = append(args, "-accel", "kvm", "-accel", "tcg")
@@ -126,14 +142,14 @@ func ArgsWith(image, firmware, vnc string) ([]string, error) {
 	case strings.Contains(strings.ToLower(filepath.Base(firmware)), "code"):
 		// Half of a pair: QEMU can't load it as a BIOS ("could not load PC
 		// BIOS", #134), only as the flash chip it is.
-		args = append(args, "-drive", "if=pflash,format=raw,readonly=on,file="+strings.ReplaceAll(firmware, ",", ",,"))
+		args = append(args, "-drive", "if=pflash,format=raw,readonly=on,file="+escape(firmware))
 	default:
 		args = append(args, "-bios", firmware)
 	}
 	if vnc != "" {
 		// No window, and no way in but the screen: the console that QEMU
 		// would otherwise open on its own is switched off.
-		args = append(args, "-display", "none", "-vnc", strings.ReplaceAll(vnc, ",", ",,"), "-monitor", "none", "-serial", "none", "-parallel", "none")
+		args = append(args, "-display", "none", "-vnc", escape(vnc), "-monitor", "none", "-serial", "none", "-parallel", "none")
 	}
 	return args, nil
 }

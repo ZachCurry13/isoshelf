@@ -2,7 +2,10 @@ package testboot
 
 import (
 	"errors"
+	"os"
 	"os/exec"
+	"path/filepath"
+	"strings"
 	"sync"
 )
 
@@ -40,33 +43,30 @@ type Session struct {
 }
 
 // Start runs QEMU on image (absolute path), without a shell, and returns at
-// once. The test ends when its window is closed or Stop is called. tmp, when
-// set, is the folder QEMU keeps its throwaway layer in: whatever a disk image
-// writes during the test goes there instead of over the image. QEMU unlinks
-// that file as soon as it has made it, so the room is given back when the test
-// ends however it ends, and nothing is left behind to pile up.
-func Start(qemu, image string, uefi bool, tmp string) (*Session, error) {
-	return start(qemu, image, uefi, "", tmp)
-}
-
-// StartHeadless runs QEMU with no window of its own: the screen is at the VNC
-// address (see ArgsWith) for as long as it runs.
-func StartHeadless(qemu, image string, uefi bool, vnc, tmp string) (*Session, error) {
-	return start(qemu, image, uefi, vnc, tmp)
-}
-
-func start(qemu, image string, uefi bool, vnc, tmp string) (*Session, error) {
+// once. The test ends when its window is closed or Stop is called. With uefi
+// it starts the way a newer computer does; o.Firmware and o.Stick are filled
+// in here. tmp is where a disk image's pretend stick is kept while the test
+// runs ("" for the system's temporary folder).
+func Start(qemu, image string, uefi bool, o Options, tmp string) (*Session, error) {
 	if qemu == "" {
 		return nil, ErrNoQEMU
 	}
-	firmware := ""
 	if uefi {
-		if firmware = Firmware(qemu); firmware == "" {
+		if o.Firmware = Firmware(qemu); o.Firmware == "" {
 			return nil, errors.New("no UEFI firmware was found for QEMU; start the test without UEFI")
 		}
 	}
-	args, err := ArgsWith(image, firmware, vnc)
+	switch strings.ToLower(filepath.Ext(image)) {
+	case ".img", ".raw":
+		stick, err := newStick(image, tmp)
+		if err != nil {
+			return nil, err
+		}
+		o.Stick = stick
+	}
+	args, err := ArgsWith(image, o)
 	if err != nil {
+		os.Remove(o.Stick)
 		return nil, err
 	}
 	cmd := exec.Command(qemu, args...)
@@ -76,11 +76,13 @@ func start(qemu, image string, uefi bool, vnc, tmp string) (*Session, error) {
 	said := &tail{}
 	cmd.Stderr = said
 	if err := cmd.Start(); err != nil {
+		os.Remove(o.Stick)
 		return nil, err
 	}
 	s := &Session{Image: image, cmd: cmd, said: said, done: make(chan struct{})}
 	go func() {
 		err := cmd.Wait()
+		os.Remove(o.Stick)
 		s.mu.Lock()
 		s.err = err
 		s.mu.Unlock()

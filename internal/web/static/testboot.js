@@ -2,8 +2,8 @@
 
 // Test boot: start an image in QEMU, a free program that pretends to be a
 // computer, to see it come up before it goes on a USB stick. The window opens
-// on the computer isoshelf runs on; the file is never written to and the test
-// has no network. The server says whether this can work from here
+// on the computer isoshelf runs on; the file is never written to, and the test
+// has no network unless the box asking for one is ticked. The server says whether this can work from here
 // (state.test_boot); where it can't, the button explains instead of hiding.
 
 // testBootable says whether a file is the kind a virtual computer can start.
@@ -32,17 +32,22 @@ async function testBoot(item) {
   const buttons = [{ label: "Start test", value: "bios", primary: true }];
   if (tb.uefi) buttons.push({ label: "Start with UEFI", value: "uefi" });
   buttons.push({ label: "Cancel", value: null });
+  // Never remembered: each test starts with no network.
+  const network = el("input", { type: "checkbox" });
+  const extra = el("div", null,
+    el("label", { class: "check" }, network, "Connect to the internet"),
+    el("p", { class: "muted" }, `The image could then also reach ${inPage ? "this server" : "this computer"} and your home network. Tick it only for an image you trust.`));
   const how = await ask(
     "Start test boot",
     `${baseName(item.path)}: ` + (inPage
-      ? "the image starts in a pretend computer on this server, with 2 GB of memory and no network, and its screen appears in this page. "
-      : "a window opens and the image starts in a pretend computer with 2 GB of memory and no network. ") +
+      ? "the image starts in a pretend computer on this server, with 2 GB of memory, and its screen appears in this page. "
+      : "a window opens and the image starts in a pretend computer with 2 GB of memory. ") +
     "Nothing is saved: the file doesn't change, and whatever happens in the test is thrown away when you stop it." +
     (tb.uefi ? " Start with UEFI to start it the way a newer computer would." : ""),
-    buttons);
+    buttons, extra);
   if (!how) return;
   try {
-    await api("POST", "/api/testboot", { path: item.path, uefi: how === "uefi" });
+    await api("POST", "/api/testboot", { path: item.path, uefi: how === "uefi", network: network.checked });
   } catch (err) {
     showNotice(err.message, true);
     return;
@@ -163,5 +168,5 @@ const TESTBOOT_SERVER_SETTING = {
   words: "test boot qemu virtual machine try live cd iso screen vnc",
   available: () => state && state.server,
   control: () => switchRow("Test boot on this server", state.test_boot_on_server, (on) => ({ test_boot_on_server: on })),
-  note: () => "Uses this server's memory and processor while a test runs, and everyone who can sign in can see and type into it.",
+  note: () => "Uses this server's memory and processor while a test runs. Everyone who can sign in can see and type into it, and can connect it to this server's network.",
 };

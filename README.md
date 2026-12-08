@@ -111,9 +111,11 @@ And the rest:
 - **Test boot.** Try an image before it goes on a USB stick: a button starts
   it in QEMU, a free program that pretends to be a computer, in a window on
   the computer isoshelf runs on. On a NAS or server (switched on in Settings)
-  the screen appears in the page instead, with the keyboard and mouse. The file is never written to, the test has
-  no network, and whatever happens in it is thrown away when the window
-  closes. isoshelf doesn't install QEMU; it says where to get it if it's
+  the screen appears in the page instead, with the keyboard and mouse. The file is never written to, and whatever
+  happens in the test is thrown away when it ends. A disk image (`.img`) is
+  plugged in as a 16 GB USB stick. There is no network unless you tick
+  *Connect to the internet* for that test, which also lets the image reach
+  your own computer and home network. isoshelf doesn't install QEMU; it says where to get it if it's
   missing. The container image already has it.
 - **Checks that only read.** A file that looks unlikely to boot (empty, or an
   `.iso` that doesn't start like a CD image) says so in its details. *Save
