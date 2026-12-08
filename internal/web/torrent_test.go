@@ -163,3 +163,35 @@ func TestATorrentIsSentCopiedInCheckedAndOnlyThenRemoved(t *testing.T) {
 		})
 	}
 }
+
+func TestAddingUsesTheTorrentOnlyWhenSettingsSaysSo(t *testing.T) {
+	q := &qb{}
+	srv := httptest.NewServer(q)
+	defer srv.Close()
+	cat, err := catalog.Load(fstest.MapFS{"c.toml": {Data: []byte(torrentCatalog)}}, "c.toml")
+	if err != nil {
+		t.Fatal(err)
+	}
+	s := New(Config{
+		Dirs: testDirs(t), Catalog: cat, Version: "dev", Token: testToken, Target: t.TempDir(),
+		HTTP: &http.Client{Transport: site{"example.org/isos/SHA256SUMS": strings.Repeat("a", 64) + "  example-2.iso\n"}},
+	})
+	request(t, s, http.MethodPost, "/api/scan", nil)
+	waitIdle(t, s)
+	add := map[string]string{"entry": "ex", "removal": "keep"}
+	config := map[string]string{"address": srv.URL}
+
+	request(t, s, http.MethodPost, "/api/torrent/config", config)
+	request(t, s, http.MethodPost, "/api/update", add)
+	waitIdle(t, s)
+	if tags, _ := q.state(); tags != "" {
+		t.Fatalf("sent a torrent without being asked: %q", tags)
+	}
+
+	config["use"] = "always"
+	request(t, s, http.MethodPost, "/api/torrent/config", config)
+	rec := request(t, s, http.MethodPost, "/api/update", add)
+	if tags, _ := q.state(); rec.Code != http.StatusAccepted || !strings.Contains(rec.Body.String(), "example-2.iso") || !strings.Contains(tags, "isoshelf-r:keep") {
+		t.Fatalf("add: %d %s, tags %q", rec.Code, rec.Body, tags)
+	}
+}

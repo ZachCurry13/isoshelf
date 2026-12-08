@@ -27,6 +27,9 @@ type Torrent struct {
 	// TheirPath is only what was typed before v0.20.1, and still honored.
 	TheirPath string `json:"their_path,omitempty"`
 	OurPath   string `json:"our_path,omitempty"`
+	// Always makes adding and updating from the page use the project's
+	// torrent wherever there is one. Off unless chosen.
+	Always bool `json:"always,omitempty"`
 }
 
 const (

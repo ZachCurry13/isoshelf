@@ -2,17 +2,12 @@ package web
 
 import (
 	"context"
-	"crypto/sha256"
-	"encoding/hex"
-	"encoding/json"
 	"errors"
 	"net/http"
 	"time"
 
 	"github.com/ZachCurry13/isoshelf/internal/qbit"
-	"github.com/ZachCurry13/isoshelf/internal/resolve"
 	"github.com/ZachCurry13/isoshelf/internal/settings"
-	"github.com/ZachCurry13/isoshelf/internal/source"
 	"github.com/ZachCurry13/isoshelf/internal/update"
 )
 
@@ -43,6 +38,7 @@ type torrentStateJSON struct {
 	Mode        string        `json:"mode"`
 	TheirPath   string        `json:"their_path,omitempty"`
 	OurPath     string        `json:"our_path,omitempty"`
+	Always      bool          `json:"always,omitempty"`
 	Torrents    []torrentJSON `json:"torrents"`
 	Error       string        `json:"error,omitempty"`
 }
@@ -55,7 +51,7 @@ func (s *Server) torrentStateLocked(saved settings.Settings) torrentStateJSON {
 	}
 	return torrentStateJSON{
 		Address: t.Address, User: t.User, HasPassword: t.Password != "", Tag: t.TagOrDefault(),
-		Mode: settings.CleanTorrentMode(t.Mode), TheirPath: t.TheirPath, OurPath: t.OurPath,
+		Mode: settings.CleanTorrentMode(t.Mode), TheirPath: t.TheirPath, OurPath: t.OurPath, Always: t.Always,
 		Torrents: list, Error: s.torrentErr,
 	}
 }
@@ -65,61 +61,6 @@ func (s *Server) qbitClient(t settings.Torrent) (*qbit.Client, error) {
 		return nil, errors.New("Set up qBittorrent in Settings first.")
 	}
 	return qbit.New(t.Address, t.User, t.Password)
-}
-
-// folderTag names a folder in a tag without spelling its path out.
-func folderTag(target string) string {
-	sum := sha256.Sum256([]byte(target))
-	return hex.EncodeToString(sum[:4])
-}
-
-// sendTorrent hands qBittorrent the project's own torrent for an image's
-// newest version.
-func (s *Server) sendTorrent(w http.ResponseWriter, r *http.Request) {
-	var req struct {
-		Entry string `json:"entry"`
-	}
-	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
-		writeError(w, http.StatusBadRequest, "That request wasn't understood. Reload the page and try again.")
-		return
-	}
-	cfg := s.loadSettings().Torrent
-	c, err := s.qbitClient(cfg)
-	if err != nil {
-		writeError(w, http.StatusConflict, err.Error())
-		return
-	}
-	s.mu.Lock()
-	target := s.target
-	entry := s.cat.Entry(req.Entry)
-	s.mu.Unlock()
-	if target == "" {
-		writeError(w, http.StatusBadRequest, "Choose a folder first.")
-		return
-	}
-	if entry == nil || entry.Artifact == nil || entry.Artifact.Torrent == "" {
-		writeError(w, http.StatusConflict, "This image's project doesn't publish a torrent isoshelf knows about.")
-		return
-	}
-	ctx := r.Context()
-	rel, err := source.Latest(ctx, s.client(), entry)
-	var art *resolve.Artifact
-	if err == nil {
-		art, err = resolve.Resolve(ctx, s.client(), entry, rel)
-	}
-	if err != nil || art.TorrentURL == "" {
-		writeError(w, http.StatusBadGateway, "Couldn't find the project's torrent for "+entry.Name+" just now. Try again later.")
-		return
-	}
-	tag := cfg.TagOrDefault()
-	if err := c.Add(ctx, art.TorrentURL, tag, tag+"-id:"+entry.ID, tag+"-f:"+folderTag(target)); err != nil {
-		writeError(w, http.StatusBadGateway, "qBittorrent: "+err.Error()+".")
-		return
-	}
-	s.mu.Lock()
-	s.torrentActive = true
-	s.mu.Unlock()
-	writeJSON(w, http.StatusAccepted, map[string]string{"sent": art.Filename})
 }
 
 // testTorrent checks the address and the sign-in.
@@ -205,6 +146,11 @@ func (s *Server) queueTorrentLocked(cfg settings.Torrent, t qbit.Torrent) bool {
 			old = append(old, item.Path)
 			removal = removalFor(item, s.loadSettings().OldFiles)
 		}
+	}
+	// What the page asked for when it was sent, which "keep" must never lose.
+	switch r := update.Removal(t.TagValue(cfg.TagOrDefault() + "-r:")); r {
+	case update.Keep, update.MoveAside, update.DeleteNow:
+		removal = r
 	}
 	s.nextJob++
 	s.queue = append(s.queue, &job{
