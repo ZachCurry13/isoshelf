@@ -1,46 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-  <meta charset="utf-8">
+  <head><meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="  ">
-  <meta name="keywords" content="">
   <meta name="copyright" content="1995-2026 The FreeBSD Project">
   <link rel="canonical" href="https://www.freebsd.org/where/">
+  <link rel="alternate" hreflang="en" href="https://www.freebsd.org/where/">
+  <link rel="alternate" hreflang="ru" href="https://www.freebsd.org/ru/where/">
+  <link rel="alternate" hreflang="zh-tw" href="https://www.freebsd.org/zh-tw/where/">
+  <link rel="alternate" hreflang="x-default" href="https://www.freebsd.org/where/">
 
-  <title>
-    Get FreeBSD |
-    The FreeBSD Project
-  </title>
+  <title>Get FreeBSD | The FreeBSD Project</title>
 
   <meta name="theme-color" content="#790000">
   <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const s = localStorage.getItem('color-scheme');
+      if (s === 'light' || s === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch (e) {}
+  </script>
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/styles/main.min.min.b647a07a0367cf873f0f0a2aca45a50679f686c5467831d3d7e408870882872f.css" integrity="sha256-tkegegNnz4c/DwoqykWlBnn2hsVGeDHT1&#43;QIhwiChy8=">
+  <link rel="alternate" type="application/rss+xml" href="https://www.freebsd.org/news/feed.xml" title="FreeBSD News Flash">
+  <link rel="alternate" type="application/rss+xml" href="https://www.freebsd.org/security/feed.xml" title="FreeBSD Security Advisories">
+  <link rel="alternate" type="application/rss+xml" href="https://www.freebsd.org/events/feed.xml" title="FreeBSD Upcoming Events">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://www.freebsd.org/opensearch/man.xml" title="FreeBSD Man">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://www.freebsd.org/opensearch/man-freebsd-release-ports.xml" title="FreeBSD Man+P">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://www.freebsd.org/opensearch/ports.xml" title="FreeBSD Ports">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://www.freebsd.org/opensearch/message-id.xml" title="FreeBSD M-ID">
+  <link rel="stylesheet" href="/styles/main.min.min.7c21c285cceb5dcf26b29780087791f0ac0ccf0e25abf7a34a5cd8f51bd07c60.css" integrity="sha256-fCHChczrXc8mspeACHeR8KwMzw4lq/ejSlzY9RvQfGA=">
   <link rel="stylesheet" href="/css/font-awesome-min.css">
 
-  <meta property="og:title" content=" Get FreeBSD ">
-  <meta property="og:description" content="  ">
-  <meta property="og:type" content="website">
+  <meta property="og:title" content="Get FreeBSD">
+  <meta property="og:type" content="article">
   <meta property="og:image" content="https://www.freebsd.org/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="FreeBSD Logo">
-  <meta property="og:locale" content="en">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://www.freebsd.org/where/">
   <meta property="og:site_name" content="The FreeBSD Project">
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Article",
-      "url": "https:\/\/www.freebsd.org\/where\/",
-      "name": "The FreeBSD Project",
-      "headline": "The FreeBSD Project",
-      "description": ""
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","dateModified":"2026-11-13T00:02:42Z","inLanguage":"en","isPartOf":{"@id":"https://www.freebsd.org/#website"},"name":"Get FreeBSD","publisher":{"@id":"https://www.freebsd.org/#organization"},"url":"https://www.freebsd.org/where/"}</script>
   
-  <script defer src="/js/theme-chooser.min.min.c7896fb003663599d8b18c0d279bf34eedb4b808d26b809d2ecc121ec830faec.js" integrity="sha256-x4lvsANmNZnYsYwNJ5vzTu20uAjSa4CdLswSHsgw&#43;uw="></script>
+  <script defer src="/js/theme-chooser.min.min.8092532efdb609053066fc22b0c17b181c34d26bf70462c8c786714097331134.js" integrity="sha256-gJJTLv22CQUwZvwisMF7GBw00mv3BGLIx4ZxQJczETQ="></script>
     <script async src="https://plausible.io/js/pa-QLSHWxEIso-L-cKLRNOUO.js" ></script>
     <script>
       ((window.plausible =
@@ -57,8 +62,8 @@
     </script></head>
 
   <body>
-    <input type="checkbox" class="theme-switch" id="theme-switch">
     <div id="page">
+      <a href="#main-content" class="skip-link">Skip to main content</a>
       
 <header>
   <div class="header-container">
@@ -71,7 +76,7 @@
       </label>
     </div>
     <input id="menu-bars" type="checkbox">
-    <nav>
+    <nav aria-label="Primary">
       <ul class="menu">
         <li class="menu-item">
           <input id="header-about-title" type="checkbox">
@@ -269,7 +274,7 @@
       </form>
       <details class="i18n">
         <summary class="lang-toggle">
-          <img src="/images/language.png" class="language-image" alt="">
+          <img src="/images/language.png" class="language-image" width="24" height="24" alt="">
         </summary>
         <ul class="lang-dropdown">
           <li>
@@ -296,12 +301,13 @@
   </div>
 </header>
 
-      <main>
+      <main id="main-content">
         
 <div id="content">
   <aside id="sidewrap">
     <div id="sidenav">
       
+<nav aria-label="Section">
 
 <ul>
   <li><a href=/where></a></li>
@@ -331,6 +337,7 @@
   </li>
 </ul>
 
+</nav>
 
     </div>
   </aside>
@@ -936,13 +943,18 @@ or the <a href="http://ftp-archive.FreeBSD.org/pub/FreeBSD-Archive/old-releases/
 <footer>
   <div class="footer-container">
     <div class="logo-column">
-      <img src="/images/beastie-right.svg" width="160" height="250" alt="FreeBSD logo">
+      <img src="/images/beastie-right.svg" width="160" height="250" loading="lazy" alt="FreeBSD logo">
       <div class="theme-container">
-        <label for="theme-switch" class="theme-switch-label">
-          <span class="visually-hidden">Switch color theme</span>
-          <i class="fa fa-moon-o theme-icon theme-icon-dark" aria-hidden="true"></i>
-          <i class="fa fa-sun-o theme-icon theme-icon-light" aria-hidden="true"></i>
-        </label>
+        <button type="button" id="theme-switch" class="theme-switch-button">
+          <span class="theme-icon-dark">
+            <span class="visually-hidden">Switch to dark theme</span>
+            <i class="fa fa-moon-o theme-icon" aria-hidden="true"></i>
+          </span>
+          <span class="theme-icon-light">
+            <span class="visually-hidden">Switch to light theme</span>
+            <i class="fa fa-sun-o theme-icon" aria-hidden="true"></i>
+          </span>
+        </button>
       </div>
       </div>
       <div class="about-column">

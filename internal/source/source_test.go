@@ -52,7 +52,7 @@ func TestLatestRecorded(t *testing.T) {
 		{"popos-2204-intel", "58", "", ""},
 		{"cachyos-desktop", "261123", "", ""},
 		{"manjaro-xfce", "26.1.0", "", ""},
-		{"clonezilla-alternative", "20261126", "", ""},
+		{"clonezilla-alternative", "20261203", "", ""},
 	}
 	client := recordedClient()
 	for _, tt := range tests {

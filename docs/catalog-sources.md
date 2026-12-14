@@ -110,13 +110,11 @@ in this order, and writes down in "Ruled out" what stopped it for any it
 can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
-1. NixOS (`nixos-graphical`)
-2. Kali (`kali-live-amd64`)
-3. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-4. Clonezilla (`clonezilla-alternative`)
-5. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-6. PikaOS (`pikaos-kde`, `pikaos-other`)
-7. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+1. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
+2. Clonezilla (`clonezilla-alternative`)
+3. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+4. PikaOS (`pikaos-kde`, `pikaos-other`)
+5. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
 ## Torrents
 
@@ -146,23 +144,21 @@ and moves ruled-out ones to "Ruled out" with the reason.
    replay one, so it needs a code change first.
 2. Puppy Linux
 3. PCLinuxOS
-4. SparkyLinux
-5. Mageia
-6. Linux Lite
-7. pearOS
-8. ChromeOS Flex (Google's own installer; probably link only)
-9. Exton
-10. HackerOS
-11. Linuxfx
-12. KDE Linux
-13. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
-14. Aurora
-15. OPNsense
-16. Talos Linux
-17. Proxmox Datacenter Manager
-18. LibreELEC
-19. Umbrel
-20. Memtest86+
+4. Mageia
+5. pearOS
+6. ChromeOS Flex (Google's own installer; probably link only)
+7. Exton
+8. HackerOS
+9. Linuxfx
+10. KDE Linux
+11. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+12. Aurora
+13. OPNsense
+14. Talos Linux
+15. Proxmox Datacenter Manager
+16. LibreELEC
+17. Umbrel
+18. Memtest86+
 
 ### Manual entries to look at again
 
@@ -194,6 +190,18 @@ discontinued.
 
 ### Ruled out
 
+- **NixOS** as a download (2026-12-14): the `latest-` image and its `.sha256`
+  on channels.nixos.org both redirect to a folder named after a build
+  (`releases.nixos.org/nixos/26.05/nixos-26.05.NNNNN.HASH/`), and the only
+  listing of those folders is a script-drawn page. Catalog addresses must be
+  final, so it needs a change in isoshelf (following one redirect).
+- **Kali live** as a download (2026-12-14): `SHA256SUMS` on kali.download lists
+  it and there is an official `.torrent`, but the image itself still answers
+  404, so there is nothing to download over HTTPS. Stays update-check only.
+- **SparkyLinux** and **Linux Lite** (2026-12-14): the checksum is printed on
+  the project's download page, not in a file, and the images sit on
+  archive.org and SourceForge. Needs page-text checksum reading first (as
+  Garuda's redirect needs a code change).
 - **KDE neon**: added as update-check only, see below.
 - **Tails** as a download (2026-12-07): the checksum is on tails.net, but only
   inside `latest.json`, which isoshelf can't read. It would take a change in
