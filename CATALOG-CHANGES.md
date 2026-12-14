@@ -9,6 +9,13 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-12-14
+
+### Changed (revision 2026121401)
+- Nothing was added this week. Clonezilla's alternative build moved on to
+  `20261203`, and the other answers from each project's site were refreshed.
+  Every image in the list still answered the live check.
+
 ## 2026-12-07
 
 ### Changed (revision 2026120708)
