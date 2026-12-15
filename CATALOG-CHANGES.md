@@ -9,6 +9,81 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-12-14
+
+### Changed (revision 2026121401)
+- Nothing was added this week. Clonezilla's alternative build moved on to
+  `20261203`, and the other answers from each project's site were refreshed.
+  Every image in the list still answered the live check.
+
+## 2026-12-07
+
+### Changed (revision 2026120708)
+- The discontinued **Nobara (Official), (GNOME) and (KDE)** are no longer
+  listed under Add images. A copy you already have is still recognized, with a
+  note saying Nobara Desktop replaced it.
+
+### Added: 22 more images (revision 2026120707)
+- **Desktop:** Bluefin; Fedora LXQt, MATE-Compiz, LXDE, Miracle, Sugar on a
+  Stick and KDE Mobile; Void Linux with musl (base and Xfce) and for ARM64.
+- **Boards:** Raspberry Pi OS full (64-bit) and 32-bit (desktop and Lite), Void
+  Linux for Raspberry Pi, Home Assistant OS for Raspberry Pi 3, 4 and Yellow.
+- **Server:** ZimaOS, Alpine Linux for ARM64 (standard and virtual).
+- **Security:** Kali netinst and the Kali installer for ARM64.
+
+### Added: 16 rescue and security tools (revision 2026120706)
+- **Downloads and verifies:** Ventoy LiveCD, Tsurugi Linux and Tsurugi Acquire.
+- **Says when there is a newer one:** Finnix, Foxclone, Grml (full and small)
+  and Plop Linux.
+- **Recognizes and links to:** CAINE, HDAT2, Super Grub2 Disk, Rescatux,
+  Boot-Repair-Disk, iPXE, DBAN and Redo Backup and Recovery.
+
+DBAN and Redo Backup are no longer developed, and say so.
+
+### Added: 20 more images (revision 2026120705)
+- **Desktop:** Trisquel (full, Mini and netinst), Gentoo (minimal install),
+  Debian netinst for ARM64 and the Debian DVD, Ubuntu Desktop for ARM64, and
+  Fedora Silverblue, Kinoite and Everything (netinst).
+- **Server:** XCP-ng (and netinstall), NetBSD, FreeBSD disc1 and memory stick,
+  Ubuntu Server for ARM64, and the boot and DVD images of Rocky Linux and
+  AlmaLinux.
+
+Trisquel, Debian and the ARM64 Ubuntu images name their official torrents.
+
+### Added: 22 more images (revision 2026120704)
+- **Ubuntu flavors (LTS):** Lubuntu, Ubuntu Budgie, Cinnamon, Unity, Studio,
+  Edubuntu and Ubuntu Kylin.
+- **Debian Live:** Xfce, Cinnamon, MATE, LXDE, LXQt, and the one with no desktop.
+- **Fedora:** Xfce, Cinnamon, COSMIC, Budgie and Sway, and Fedora Server (DVD
+  and netinst).
+- **antiX** (full, 64-bit) and **MiniOS** (Standard).
+
+The Ubuntu flavors and Debian Live editions name their official torrents.
+
+### Added: 20 images (revision 2026120703)
+- **Desktop:** Linux Mint MATE, Manjaro KDE Plasma and GNOME, Solus (Plasma,
+  GNOME, Budgie and Xfce), TUXEDO OS, AerynOS (GNOME), Devuan (netinstall and
+  desktop), openSUSE Leap (offline installer).
+- **Gaming:** Bazzite KDE, GNOME, and the NVIDIA builds of both.
+- **Server and boards:** CentOS Stream 10 (DVD), DietPi (PC installer for UEFI,
+  and Raspberry Pi 2, 3 and 4).
+- **Rescue and tools:** ShredOS.
+
+Linux Mint MATE, Manjaro, Solus, TUXEDO OS and openSUSE Leap also name the
+project's official torrent. The size hints of Parrot (Home and Security), Rocky
+Linux and Raspberry Pi OS (desktop) were measured again.
+
+### Changed: Nobara
+Nobara now publishes one **Desktop** image, which is added. The Official (KDE),
+GNOME and KDE editions are no longer on its download page, so they are links
+only now, with a note saying so; files you already have are still recognized.
+
+### Added: official torrents
+Ubuntu Desktop, Ubuntu Server, Kubuntu, Xubuntu, Debian netinst and Debian live
+(GNOME and KDE) now name the torrent their project publishes, so isoshelf can
+send them to qBittorrent. A copy of isoshelf older than v0.19.0 refuses this
+catalog and keeps the one it already has: update to get new images again.
+
 ## 2026-11-30
 
 ### Added

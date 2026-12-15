@@ -6,6 +6,178 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.24.0] - 2026-12-07
+
+### Test boot: closer to a real PC
+- The test computer is bigger: 4 processors, and 4 or 8 GB of memory when
+  that much is free (2 GB otherwise).
+- It has an empty drive of up to 32 GB, so an installer can be tried. It takes
+  real room only as it is written, is thrown away when the test ends, and is
+  left out when the disk is too full.
+- It is still pretend hardware: it can't show whether an image works with your
+  own PC's Wi-Fi, graphics or sound.
+- A disk image (`.img`) is now plugged into the test computer as a 16 GB USB
+  stick. It was only as big as the file, so Tails refused to start. The image
+  is never written to, and what the test writes is thrown away.
+- **Connect to the internet** is a box in the Test boot dialog, off every
+  time. Ticked, the image can reach the internet, and also the computer
+  isoshelf runs on and your home network, so use it only with images you
+  trust. On a server, everyone who can sign in can tick it.
+
+## [v0.23.0] - 2026-12-07
+
+### Use the torrent only when a download is slow
+- **A third choice in the qBittorrent settings:** *Download directly, use the
+  torrent if it's slow*. A download that stays under the speed you pick (25
+  Mbit/s to start with) for a full minute is sent to qBittorrent, and the
+  direct download stops once qBittorrent has taken it. The downloads list says
+  it moved and why. If qBittorrent can't take it, the download carries on.
+- It leaves alone a download with under about two minutes left, one held back
+  by your own speed limit, automatic updates, older versions and copies from
+  another isoshelf. Only images with an official torrent can move.
+- It does not know whether the torrent will be faster, and does not move back.
+
+## [v0.22.1] - 2026-12-07
+
+### More images built in
+- The list of images that comes with the program now holds 199: the rescue and
+  security tools and 22 more editions added since v0.22.0. Copies already
+  installed get them from the catalog's own update, without this release. What
+  changed in the list: [CATALOG-CHANGES.md](CATALOG-CHANGES.md).
+- Nothing else about the program changed.
+
+## [v0.22.0] - 2026-12-07
+
+### Add and update by torrent
+- **A choice in the qBittorrent settings:** *Use the torrent when there is
+  one*. Adding and updating then send the project's own torrent to
+  qBittorrent instead of downloading, and the finished file is copied in and
+  checked as before, doing with the old file what you chose. It is off unless
+  you turn it on. Images without a torrent, older versions and automatic
+  updates still download directly. If qBittorrent can't be reached, isoshelf
+  says so rather than downloading some other way.
+
+### Speeds in one unit
+- The downloads bar said the speed in MB/s and the limit in Mbit/s. Both are
+  now in the same unit: click them to switch between the two, and your
+  browser remembers which you chose.
+
+## [v0.21.0] - 2026-12-07
+
+### The test screen is a window you can work around
+- **Move, resize and minimize it.** The screen of a test on a server no longer
+  takes over the page: drag it by its title bar, size it from its corner, or
+  press *Minimize* and keep using isoshelf while the test boots. On a phone it
+  fills the screen or shrinks to a bar. *Close* still only hides it, and *Stop
+  test* ends it.
+- The Test boot confirm is titled *Start test boot*, and a refused qBittorrent
+  address is marked in its box.
+- The catalog gains **Nobara Desktop**; Nobara's Official, GNOME and KDE
+  editions are links now, with a note, because Nobara stopped publishing them.
+- **Not tried:** a real finger drag, and a long boot while using the page on a
+  NAS.
+
+## [v0.20.2] - 2026-12-07
+
+### Test boot: the keyboard and mouse, and where it writes
+- **The mouse works.** The test computer now has a tablet, which says where
+  the pointer is; the old plain mouse only said how far it moved, which doesn't
+  work for a screen seen from somewhere else.
+- **A phone or tablet can use it.** A finger works as the mouse, and a new
+  *Keyboard* button brings up the on-screen keyboard and types into the test.
+- The screen no longer moves under your finger when you touch it, and the
+  dialog fills a phone's screen properly.
+- **What a test writes goes in the config folder** (`test-boot` there), not the
+  system's temporary folder, so on a NAS it lands on the drive that holds the
+  app's config. QEMU removes the file as soon as it has made it: the room comes
+  back when the test ends, however it ends, and nothing piles up. A `.iso` is
+  read-only and writes nothing; a `.img` can write at most its own size.
+- **Tidied to the design rules (Primer).** The test screen has a close button
+  (it hides the screen; the test keeps running) and shorter buttons, *Stop
+  test* the one that ends it. The qBittorrent form has short labels above
+  each box, with *Save* last. Sets say *Save as set*, *Save set* and *Delete
+  set*, with a labeled name box. The style guide page shows the new pieces.
+- **Not tried:** a graphical live system, where the mouse shows. The keyboard
+  was tried in the firmware's menus, and the tap's position checked.
+
+## [v0.20.1] - 2026-12-07
+
+### Test boot as a newer computer (UEFI) works in the container
+- **Fixed: "QEMU stopped at once ... could not load PC BIOS"** when starting a
+  test with UEFI on a NAS (#134). The container has two kinds of firmware
+  file, and isoshelf picked the one that is only half of a pair. It now takes
+  the complete one, and attaches a half the right way where that is all there
+  is. CI now starts QEMU with the image's own firmware on every change.
+- The error shown when QEMU stops no longer starts with its notes about there
+  being no KVM: it carries on without it (only slower), so they hid the line
+  that mattered.
+- **Fixed: qBittorrent 5.2 "didn't accept the username and password"** when
+  they were right. That version answers a login, and an added torrent, in a new
+  way; isoshelf reads both the old way and the new.
+- **qBittorrent needs one folder box, not two.** qBittorrent already says where
+  each finished torrent is, so isoshelf only asks where it finds that folder
+  itself, and only if the path differs.
+- The switch in Settings no longer says QEMU "has to be installed here", which
+  read as an error when nothing was wrong.
+
+## [v0.20.0] - 2026-12-08
+
+### Test boot on a NAS or server, shown in your browser
+- **Test boot works on a server now.** Where isoshelf runs on a NAS or in a
+  container, QEMU starts the image with no window, and its screen appears in a
+  dialog in the page, with the keyboard and mouse working in it and a button
+  for Ctrl+Alt+Del. *Hide, keep it running* leaves it going; *Close the test*
+  stops it and throws away everything it did.
+- **Off until you switch it on.** Settings, Other isoshelfs, *Test boot on this
+  server*. It starts a virtual computer on the server, using about 2 GB of its
+  memory and its processor, and everyone who can sign in can see and type into
+  it, so it is the server's owner who says yes. A test stops by itself after
+  two hours, and when isoshelf stops.
+- **How the screen gets to you.** QEMU offers its screen on a private socket
+  that only isoshelf can reach (on Windows, a port on 127.0.0.1); isoshelf
+  carries it to the page over a WebSocket that is checked like everything else
+  here: signed in, and from this page's own address. Nothing is open to the
+  network that wasn't.
+- **The container image has QEMU** (and the UEFI firmware on Intel builds). It
+  is much bigger for that. Pass `/dev/kvm` in (`--device /dev/kvm`) for a
+  fast test; without it the test works but slowly, and on an ARM machine it is
+  always emulated, so slowly.
+- **The image is built on every change** now, so a missing package fails a pull
+  request, not a release.
+- **Not tried:** the container image itself (it was built by CI, not run), a real
+  bootable image through the browser screen (only QEMU's own start-up screen, with
+  Ctrl+Alt+Del and the picture checked), and the Windows port path. The
+  viewer shows raw pixels, which is fine on a home network and heavy over a
+  slow link.
+
+## [v0.19.0] - 2026-12-08
+
+### Send a project's own torrent to qBittorrent
+- **Send to qBittorrent.** In an image's details, for an image whose project
+  publishes an official torrent: isoshelf hands the torrent to a qBittorrent
+  on another computer through its web page's API, tagged so isoshelf knows it.
+  Set it up in Settings, Other isoshelfs, *qBittorrent*: its address, login,
+  the tag, and the same folder as each machine sees it.
+- **When it finishes,** isoshelf copies the file into the folder through the
+  same check as any download: the checksum the project publishes must match,
+  and nothing is replaced until it does. It shows in the downloads bar.
+  *Copy it in and keep seeding* leaves the torrent in qBittorrent. *Copy it
+  in, then remove it from qBittorrent* removes that torrent and its files, but
+  only when the project's checksum matched, only for a torrent isoshelf
+  tagged, and only if you chose it. Seeding is up to qBittorrent.
+- **Only official torrents** from the project's own HTTPS site, never from a
+  tracker or an indexing site. A torrent doesn't replace a checksum: where
+  the project publishes none, the file is placed as unverified and nothing is
+  removed in qBittorrent.
+- **Not in the built-in catalog yet.** The catalog field is there
+  (`artifact.torrent`), but a copy older than this version refuses a catalog
+  that uses it, so the built-in one waits a release or two.
+- Password and URL boxes get the same look as the others.
+- **Not tried:** the real qBittorrent. It was tested against a stand-in for its
+  web API. qBittorrent's login is kept in the settings file in the clear,
+  the way the other isoshelf's login is. The downloads bar shows the copy, not
+  the torrent's own progress, which Settings lists instead.
+
 ## [v0.18.0] - 2026-12-07
 
 ### Test boot is easy to find, and no more silent gaps where Update should be

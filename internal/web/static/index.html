@@ -55,6 +55,8 @@
 <script src="/static/dismiss.js" defer></script>
 <script src="/static/older.js" defer></script>
 <script src="/static/bootable.js" defer></script>
+<script src="/static/rfb.js" defer></script>
+<script src="/static/screenwindow.js" defer></script>
 <script src="/static/testboot.js" defer></script>
 <script src="/static/duplicates.js" defer></script>
 <script src="/static/folders.js" defer></script>
@@ -67,6 +69,7 @@
 <script src="/static/settinglist.js" defer></script>
 <script src="/static/updatesettings.js" defer></script>
 <script src="/static/access.js" defer></script>
+<script src="/static/torrents.js" defer></script>
 <script src="/static/records.js" defer></script>
 <script src="/static/upload.js" defer></script>
 <script src="/static/report.js" defer></script>
@@ -369,6 +372,22 @@
   <div class="drop-sign">Drop to add to this folder</div>
 </div>
 
+<!-- The screen of a Test boot that runs on a server: a window that floats over
+     the page without blocking it (testboot.js, screenwindow.js, rfb.js). -->
+<dialog id="screen" class="screen" aria-labelledby="screen-title">
+  <div class="ask-form">
+    <div class="ask-head" id="screen-bar"><h1 id="screen-title">Test boot</h1><button type="button" class="btn small" id="screen-min">Minimize</button><button type="button" id="screen-hide" class="btn small icon dialog-close" aria-label="Hide the screen" data-tooltip="Hide, the test keeps running" data-tooltip-end><svg class="octicon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="/static/octicons.svg#x-16"/></svg></button></div>
+    <p id="screen-status" role="status"></p>
+    <div class="screen-wrap"><canvas id="screen-canvas" tabindex="0" aria-label="The test computer's screen. Click it to type and use the mouse in it."></canvas></div>
+    <div class="ask-buttons">
+      <textarea id="screen-type" class="screen-type" rows="1" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type into the test computer"></textarea>
+      <button type="button" class="btn" id="screen-keyboard">Keyboard</button>
+      <button type="button" class="btn" id="screen-keys">Ctrl+Alt+Del</button>
+      <button type="button" class="btn danger" id="screen-stop">Stop test</button>
+    </div>
+  </div>
+</dialog>
+
 <dialog id="ask" class="ask" aria-labelledby="ask-title">
   <form method="dialog" class="ask-form">
     <div class="ask-head"><h1 id="ask-title"></h1><button type="submit" class="btn small icon dialog-close" aria-label="Close dialog" data-tooltip="Close" data-tooltip-end><svg class="octicon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="/static/octicons.svg#x-16"/></svg></button></div>
@@ -506,6 +525,7 @@
     <div class="dock-summary">
       <strong>Downloads</strong>
       <span id="dock-text" aria-live="polite"></span>
+      <button type="button" class="linkish" id="dock-speed" hidden></button>
     </div>
     <div class="bar" id="dock-bar"><div class="bar-fill" id="dock-fill"></div></div>
     <span class="muted" id="dock-waiting"></span>

@@ -49,6 +49,13 @@ const autoUpdateTick = 15 * time.Minute
 // test that waits for a real clock is a test nobody runs.
 func (s *Server) Run(ctx context.Context) {
 	s.watchForUpdates(ctx)
+	// A test boot is a program of its own: it stops with isoshelf, not after.
+	s.mu.Lock()
+	b := s.boot
+	s.mu.Unlock()
+	if b != nil {
+		b.Stop()
+	}
 }
 
 // watchForUpdates runs until ctx ends, updating the images when the schedule
@@ -56,10 +63,18 @@ func (s *Server) Run(ctx context.Context) {
 func (s *Server) watchForUpdates(ctx context.Context) {
 	tick := time.NewTicker(autoUpdateTick)
 	defer tick.Stop()
+	torrents := time.NewTicker(torrentPoll)
+	defer torrents.Stop()
+	// A torrent sent before isoshelf last stopped may have finished since.
+	s.mu.Lock()
+	s.torrentActive = s.loadSettings().Torrent.Configured()
+	s.mu.Unlock()
 	for {
 		select {
 		case <-ctx.Done():
 			return
+		case <-torrents.C:
+			s.pullTorrents(ctx)
 		case <-tick.C:
 			s.autoUpdateIfDue()
 			// Same tick, because both are "has enough time passed?" and

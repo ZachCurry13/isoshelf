@@ -22,7 +22,7 @@ function flashNotice(message) {
 // maintainer as "I clicked That's it and nothing happened", and reproduced:
 // the message was there, underneath.
 function topDialog() {
-  const open = document.querySelectorAll("dialog[open]");
+  const open = document.querySelectorAll("dialog:modal");
   return open.length ? open[open.length - 1] : null;
 }
 

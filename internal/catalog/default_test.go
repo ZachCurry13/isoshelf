@@ -43,7 +43,6 @@ func TestDefaultCatalog(t *testing.T) {
 		test{"clonezilla-live-3.3.3-15-amd64.iso", "clonezilla-stable", "3.3.3-15"},
 		test{"archlinux-x86_64.iso", "", ""},              // the unversioned copy
 		test{"xubuntu-26.04.1-minimal-amd64.iso", "", ""}, // minimal is another track
-		test{"linuxmint-22.3-mate-64bit.iso", "", ""},     // Mint MATE is not in the catalog
 		test{"MX-25.2_Xfce_ahs_x64.iso", "", ""},
 		test{"manjaro-xfce-26.1.0-minimal-260812-linux71.iso", "", ""},
 		test{"netboot.xyz-arm64.iso", "", ""},
@@ -53,7 +52,6 @@ func TestDefaultCatalog(t *testing.T) {
 		test{"proxmox-ve_9.2-1-arm64.iso", "", ""},
 		test{"TrueNAS-26.0.0-BETA.3.iso", "", ""},
 		test{"Qubes-R4.3.1-rc1-x86_64.iso", "", ""},
-		test{"kali-linux-2026.2-installer-netinst-amd64.iso", "", ""},
 		test{"debian-edu-13.7.0-amd64-netinst.iso", "", ""},
 		test{"rescuezilla-2.6.1-32bit.bionic.iso", "", ""},
 	)

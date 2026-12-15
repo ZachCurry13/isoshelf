@@ -84,6 +84,11 @@ broken is a security report, not a feature request.
   isoshelf copying from another one still checks every file against the
   project's own published checksum, so a wrong copy is thrown away, never
   placed.
+- **A Test boot has no network unless you ask, each time.** Ticking *Connect
+  to the internet* lets the image under test reach the internet, the computer
+  isoshelf runs on (including services only that computer can see) and your
+  network. On a server, everyone who can sign in can tick it once the owner
+  has switched Test boot on.
 - **No telemetry.** isoshelf talks to the sites in the catalog, to GitHub for
   release information and its own list of images, to another isoshelf on
   your network if you point it at one, and nowhere else.

@@ -17,8 +17,8 @@ four times in one evening. The releases page on GitHub is the answer, and
   change onto the folder's records rather than saving over them. Keeps a
   catalog that updates itself from this repository. Web page and CLI;
   Windows and Linux builds.
-- **Catalog:** 98 entries (68 downloadable, 12 update-check only, 18 link only),
-  revision `2026113001`. Checked live every Monday by
+- **Catalog:** 199 entries (153 downloadable, 17 update-check only, 29 link only),
+  revision `2026120708`. Checked live every Monday by
   `.github/workflows/catalog-check.yml` and on every catalog pull request. The
   weekly Claude task that works through `catalog` issues and the wish list in
   `docs/catalog-sources.md` and opens one pull request is a scheduled task
@@ -27,6 +27,24 @@ four times in one evening. The releases page on GitHub is the answer, and
   time until one run finishes: a run that hits the account's 5-hour usage
   limit dies at once, so the next hour is the retry (2026-11-16's single run
   failed that way). It last did the work on 2026-11-03.
+- **Catalog growth (2026-12-07):** batch one of up to 100 more images, 20 of
+  them, batch two (22) and batch three (20) are in, each merged on the
+  maintainer's OK; the weekly pull request #133 is superseded by them. 16 rescue
+  and security tools followed, then 22 more editions, which
+  makes the 100. What was left out
+  and why: `docs/catalog-sources.md`.
+- **v0.24.0 (2026-12-07):** Test boot is closer to a real PC: a disk image as a
+  16 GB USB stick, more memory and processors, an empty drive, optional
+  internet. Checked in QEMU with a tiny boot image only: not Tails or any live
+  system, not UEFI, not Windows, not in a browser. Sound was left out.
+- **v0.23.0 (2026-12-07):** a direct download that stays slow can move to the
+  torrent. Tested with a stand-in qBittorrent only; the new settings and the
+  downloads list have not been looked at in a browser.
+- **v0.22.1 (2026-12-07):** the same program with the 199-image list built in.
+  The page has not been looked at on a phone since the v0.22.0 changes.
+- **v0.22.0 (2026-12-07):** *Use the torrent when there is one*, and the
+  downloads bar's speed and limit in one unit that a click switches. Not tried
+  against a real qBittorrent: that is the thing to check after updating.
 - **GitHub:** public; open issues #6 and #7 are the
   roadmap (#1, isoshelf update, #2, older versions with a hold, #3, make bootable, #5, OpenPGP signatures, #10, the phone layout, #54, the simpler shelf, #55, missing
   images, #56, dismissing an update, #57, duplicates, #58, where to find
@@ -319,6 +337,17 @@ Earlier releases, v0.9.2 back to the start, are written up in
   update.go and queue.go (they write to drives); about 30 files just over 200
   lines are split when next changed.
 
+- **v0.21.0:** the test screen floats (move, resize, minimize); Nobara Desktop.
+- **v0.20.2:** Test boot has a tablet (the mouse works), touch and a phone
+  keyboard, and keeps what a test writes in `test-boot` in the config folder.
+- **v0.20.0 (on branch `test-boot-in-browser`):** Test boot on a server: QEMU
+  headless, its screen over a WebSocket to a small viewer in the page
+  (`rfb.js`), behind a setting that is off by default. QEMU is in the container
+  image, and CI builds the image on every change.
+- **v0.19.0:** send a project's official
+  torrent to qBittorrent, copy the finished file in through the usual checksum
+  check, optionally remove the torrent. The built-in catalog uses the field since revision 2026120701 (decided
+  2026-12-07): copies older than v0.19.0 no longer get catalog updates.
 - **v0.18.0:** Test boot on every row, and an explanation instead of a missing
   button on a network install; a Download page button, a reason and a "Can't be
   downloaded here" filter for the 30 images isoshelf can't fetch (the weekly

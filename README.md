@@ -98,16 +98,27 @@ And the rest:
   (`.img.xz`, `.iso.gz`, or a `.zip` holding one image) is unpacked beside it. isoshelf checks the file's
   content agrees first, keeps the original until the result is complete, and
   then archives or keeps it, as you choose.
+- **Torrents, from the project.** An image whose project publishes an official
+  torrent can be sent to a qBittorrent on another computer: one at a time, or
+  as a setting, whenever you add or update, or only when a direct download is
+  slow; when it finishes,
+  isoshelf copies the file in, checks it against the project's checksum, and
+  if you chose, removes the torrent from qBittorrent. Nothing from a tracker.
 - **Sets.** Keep this folder's images as a named set ("Lab kit") and fill any
-  other folder from it later: Settings, This folder, *Keep as set*, then pick
+  other folder from it later: Settings, This folder, *Save as set*, then pick
   the set under *Fill from*. A set holds only the names of the images; each
   file still comes from its project's own site and is checked as any download is.
 - **Test boot.** Try an image before it goes on a USB stick: a button starts
   it in QEMU, a free program that pretends to be a computer, in a window on
-  the computer isoshelf runs on. The file is never written to, the test has
-  no network, and whatever happens in it is thrown away when the window
-  closes. isoshelf doesn't install QEMU; it says where to get it if it's
-  missing, and the button isn't offered when isoshelf is open to a network.
+  the computer isoshelf runs on. On a NAS or server (switched on in Settings)
+  the screen appears in the page instead, with the keyboard and mouse. The file is never written to, and whatever
+  happens in the test is thrown away when it ends. A disk image (`.img`) is
+  plugged in as a 16 GB USB stick. The test computer has up to 4 processors
+  and 8 GB of memory, as can be spared, and an empty drive to try an installer
+  on; it is not your PC's hardware. There is no network unless you tick
+  *Connect to the internet* for that test, which also lets the image reach
+  your own computer and home network. isoshelf doesn't install QEMU; it says where to get it if it's
+  missing. The container image already has it.
 - **Checks that only read.** A file that looks unlikely to boot (empty, or an
   `.iso` that doesn't start like a CD image) says so in its details. *Save
   record* in Settings, This folder, writes a spreadsheet of every image with
@@ -259,22 +270,25 @@ it keeps itself current from this repository, so new images don't wait for a
 new release. You can also keep your own catalog file, which isoshelf then
 leaves alone.
 
-It currently knows **98 images**, grouped by what they're for:
+It currently knows **199 images**, grouped by what they're for:
 
-- **Desktop:** Ubuntu, Kubuntu and Xubuntu, Linux Mint and LMDE, Debian and
+- **Desktop:** Ubuntu and its flavors (Kubuntu, Xubuntu, Lubuntu and more), antiX, MiniOS, Trisquel, Gentoo, Linux Mint and LMDE, Debian and
   Debian Live, Fedora, Arch, Omarchy, EndeavourOS, openSUSE Tumbleweed, KDE neon,
   NixOS, Zorin OS, Pop!_OS, CachyOS, MX, Manjaro, Q4OS, Tiny Core, FydeOS,
-  AnduinOS, BigLinux, Void Linux, elementary OS.
-- **Gaming and handhelds:** Bazzite, Nobara (including its KDE, Steam Handheld and
-  Steam HTPC editions), Batocera, PikaOS.
-- **Server and homelab:** Proxmox VE, Backup Server and Mail Gateway,
-  TrueNAS, Home Assistant OS, Rocky Linux, AlmaLinux, CentOS, FreeBSD,
+  AnduinOS, BigLinux, Void Linux, elementary OS, openSUSE Leap, Solus,
+  TUXEDO OS, Devuan, AerynOS, Bluefin.
+- **Gaming and handhelds:** Bazzite, Nobara (Desktop, Steam Handheld and Steam
+  HTPC), Batocera, PikaOS.
+- **Server and homelab:** XCP-ng, NetBSD, CentOS Stream, DietPi, Proxmox VE, Backup Server and Mail Gateway,
+  TrueNAS, ZimaOS, Home Assistant OS, Rocky Linux, AlmaLinux, CentOS, FreeBSD,
   pfSense, Alpine, Ubuntu Server and Ubuntu Core.
-- **Raspberry Pi and other boards:** Raspberry Pi OS (desktop and Lite), Home
-  Assistant OS for the Pi 5, Ubuntu Core and Manjaro ARM.
-- **Security and privacy:** Kali, Parrot, Qubes, Tails.
+- **Raspberry Pi and other boards:** Raspberry Pi OS (full, desktop and Lite),
+  Home Assistant OS, DietPi, Void Linux, Ubuntu Core and Manjaro ARM.
+- **Security and privacy:** Kali, Parrot, Qubes, Tails, Tsurugi, CAINE.
 - **Rescue and tools:** Clonezilla, GParted Live, SystemRescue, Rescuezilla,
-  netboot.xyz, Hiren's BootCD PE.
+  netboot.xyz, ShredOS, Hiren's BootCD PE, Ventoy LiveCD, Super Grub2 Disk,
+  Rescatux, Boot-Repair-Disk, Finnix, Grml, Foxclone, Redo Backup, iPXE,
+  HDAT2, DBAN, Plop Linux.
 - **Windows**, which it recognizes and links to but never downloads.
 
 The list updates itself without a new isoshelf; [CATALOG-CHANGES.md](CATALOG-CHANGES.md)
@@ -311,7 +325,7 @@ signature checking added in v0.14.0 is used.
 **1.0:** an official TrueNAS app, so it installs from the store rather than as
 a custom app.
 
-**Ongoing:** more images in the catalog. 98 so far; the wish list is in
+**Ongoing:** more images in the catalog. 199 so far; the wish list is in
 [docs/catalog-sources.md](docs/catalog-sources.md), and requests go through
 [the catalog form](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml).
 

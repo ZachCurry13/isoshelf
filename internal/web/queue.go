@@ -50,6 +50,11 @@ type job struct {
 	// copy, when set, is a file to copy from the server rather than an
 	// image to download (fromserver.go).
 	copy *peer.SharedFile
+	// local is a finished torrent's file, as isoshelf reads it, to place
+	// instead of downloading; localFrom says where it came from, and
+	// torrentHash is the torrent in qBittorrent, settled afterwards
+	// (torrent.go).
+	local, localFrom, torrentHash string
 	// run is the download in progress, once it has started; it is where this
 	// job's progress and speed are kept, since more than one run at a time.
 	run *run
@@ -58,7 +63,7 @@ type job struct {
 // finishedJob is a download that ended, and how.
 type finishedJob struct {
 	job
-	outcome string // "done", "failed" or "stopped"
+	outcome string // "done", "failed", "stopped" or "moved"
 	message string
 	// conflict marks the one failure that is really a question: a file of
 	// the same name is already there.
@@ -230,6 +235,8 @@ func (s *Server) executeJob(ctx context.Context, j *job) {
 		f.from = j.run.from
 	}
 	switch {
+	case errors.Is(err, context.Canceled) && j.run != nil && j.run.movedNote != "":
+		f.outcome, f.message = "moved", j.run.movedNote
 	case errors.Is(err, context.Canceled):
 		f.outcome = "stopped"
 		f.message = "Stopped. What has downloaded so far is kept, so Resume continues from there."

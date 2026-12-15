@@ -88,6 +88,8 @@ No usable update source. Download pages:
 - FydeOS for PC: `https://fydeos.io/download/`
 - HexOS installer: `https://hexos.com/`
 - Hiren's BootCD PE: `https://www.hirensbootcd.org/download/`
+- CAINE, HDAT2, Super Grub2 Disk, Rescatux, Boot-Repair-Disk, iPXE, DBAN, Redo Backup:
+  see "Added 2026-12-07: rescue tools" below
 - NiceHash OS: `https://www.nicehash.com/nhos`
 - Pop!_OS 22.04 Raspberry Pi: discontinued
 - Q4OS: `https://www.q4os.org/downloads2.html`
@@ -108,15 +110,21 @@ in this order, and writes down in "Ruled out" what stopped it for any it
 can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
-1. Tails (`tails-amd64`)
-2. TrueNAS (`truenas-scale`)
-3. NixOS (`nixos-graphical`)
-4. Kali (`kali-live-amd64`)
-5. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-6. Clonezilla (`clonezilla-alternative`)
-7. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-8. PikaOS (`pikaos-kde`, `pikaos-other`)
-9. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+1. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
+2. Clonezilla (`clonezilla-alternative`)
+3. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+4. PikaOS (`pikaos-kde`, `pikaos-other`)
+5. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+
+## Torrents
+
+`artifact.torrent` names the project's own `.torrent` for an image (relative
+to `artifact.base`, or https), and isoshelf can send it to qBittorrent. The
+maintainer decided on 2026-12-07 to use it in the built-in catalog, knowing
+that a copy older than v0.19.0 refuses such a catalog and keeps the one it
+has. Add it to a new entry whenever the project publishes a torrent on its own
+HTTPS site, never from a tracker or an index of torrents. It never replaces the
+checksum: the image still needs a checksum from the project's own site.
 
 ## Wish list
 
@@ -131,40 +139,26 @@ and moves ruled-out ones to "Ruled out" with the reason.
    link points to counts as the release, never a newer folder on the build
    server (those can be test builds). Version and file from where that link
    points, checksum from the `.sha256` beside it on `iso.builds.garudalinux.org`.
-   If the catalog can't follow that link, leave it out and say so.
-2. antiX
-3. MiniOS
-4. TUXEDO OS
-5. Puppy Linux
-6. AerynOS
-7. PCLinuxOS
-8. SparkyLinux
-9. ZimaOS
-10. Devuan
-11. Mageia
-12. Linux Lite
-13. Solus
-14. pearOS
-15. ChromeOS Flex (Google's own installer; probably link only)
-16. Exton
-17. CentOS Stream
-18. HackerOS
-19. Linuxfx
-20. KDE Linux
-21. Linux Mint MATE
-22. openSUSE Leap
-23. Manjaro KDE and GNOME
-24. Bazzite's KDE, desktop and NVIDIA variants
-25. Aurora
-26. Bluefin
-27. OPNsense
-28. Talos Linux
-29. Proxmox Datacenter Manager
-30. LibreELEC
-31. DietPi
-32. Umbrel
-33. Memtest86+
-34. ShredOS
+   If the catalog can't follow that link, leave it out and say so. Left out
+   2026-12-07: `latest.iso.sha256` is a redirect, and the recorder can't
+   replay one, so it needs a code change first.
+2. Puppy Linux
+3. PCLinuxOS
+4. Mageia
+5. pearOS
+6. ChromeOS Flex (Google's own installer; probably link only)
+7. Exton
+8. HackerOS
+9. Linuxfx
+10. KDE Linux
+11. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+12. Aurora
+13. OPNsense
+14. Talos Linux
+15. Proxmox Datacenter Manager
+16. LibreELEC
+17. Umbrel
+18. Memtest86+
 
 ### Manual entries to look at again
 
@@ -177,19 +171,18 @@ project publishes a checksum there; otherwise it stays manual and the reason
 goes in "Manual entries" above. One of these a week, before the wish list,
 most likely first:
 
-1. EndeavourOS
-2. Zorin OS Core
-3. EasyOS (the release folders are named by codename; a listing that says
+1. Zorin OS Core
+2. EasyOS (the release folders are named by codename; a listing that says
    which is newest would do)
-4. Q4OS install CD (32-bit)
-5. HexOS installer
-6. NiceHash OS
-7. FydeOS for PC
-8. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
+3. Q4OS install CD (32-bit)
+4. HexOS installer
+5. NiceHash OS
+6. FydeOS for PC
+7. Hiren's BootCD PE (also: whether it publishes per-release SHA-256s that
    would let a known hash say which version a file is)
-9. AtlasOS (archival ISO)
-10. Batocera (32-bit x86, archival)
-11. Tiny Core Linux, all three (http and MD5 only when last checked)
+8. AtlasOS (archival ISO)
+9. Batocera (32-bit x86, archival)
+10. Tiny Core Linux, all three (http and MD5 only when last checked)
 
 Not these: Windows 10, 11 and 11 Insider Preview stay links - isoshelf never
 automates a vendor's download flow - and Pop!_OS 22.04 Raspberry Pi is
@@ -197,7 +190,28 @@ discontinued.
 
 ### Ruled out
 
+- **NixOS** as a download (2026-12-14): the `latest-` image and its `.sha256`
+  on channels.nixos.org both redirect to a folder named after a build
+  (`releases.nixos.org/nixos/26.05/nixos-26.05.NNNNN.HASH/`), and the only
+  listing of those folders is a script-drawn page. Catalog addresses must be
+  final, so it needs a change in isoshelf (following one redirect).
+- **Kali live** as a download (2026-12-14): `SHA256SUMS` on kali.download lists
+  it and there is an official `.torrent`, but the image itself still answers
+  404, so there is nothing to download over HTTPS. Stays update-check only.
+- **SparkyLinux** and **Linux Lite** (2026-12-14): the checksum is printed on
+  the project's download page, not in a file, and the images sit on
+  archive.org and SourceForge. Needs page-text checksum reading first (as
+  Garuda's redirect needs a code change).
 - **KDE neon**: added as update-check only, see below.
+- **Tails** as a download (2026-12-07): the checksum is on tails.net, but only
+  inside `latest.json`, which isoshelf can't read. It would take a change in
+  isoshelf.
+- **TrueNAS** as a download (2026-12-07): `download.truenas.com` has a
+  `.sha256` beside each ISO, but the folder carries a codename
+  (`TrueNAS-SCALE-Goldeye`) the catalog can't work out from the version, and
+  writing one in would hide the next release.
+- **EndeavourOS**, looked at again 2026-12-07: images, checksums and
+  signatures are still only on mirrors, so it stays link-only.
 
 ### Added 2026-10-05, check-only for now
 
@@ -342,8 +356,8 @@ Checked live the same day, and all of them resolve in a full recorder run.
 ### Entries with a release number written in
 
 These need a catalog edit when the project ships a new release, because the
-file name carries a number no version source reports and the folder can't be
-listed to find it. None is left. Fedora was one until 2026-11-03 (#6) and now
+catalog's addresses carry the release's number or name: Devuan (`excalibur`),
+CentOS Stream (`10`), XCP-ng (`8.3`) and both DietPi images (`Trixie`). Fedora was one until 2026-11-03 (#6) and now
 follows its newest release; PikaOS KDE was another until it became check-only.
 
 ### Sizes
@@ -389,3 +403,105 @@ runs is a server, because that's how people look for it.
   `files.kde.org/neon/images/desk/user/`, each with a `.sha256sum`, but that
   host redirects every file to a mirror, so no checksum can be read from the
   project's own site. The folder listing gives the version.
+
+## Added 2026-12-07: the first batch from the wish list
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Linux Mint MATE | endoflife `linuxmint` | `sha256sum.txt`, as the other editions | Torrent on `www.linuxmint.com/torrents/`. |
+| Manjaro KDE, GNOME | listing of `manjaro.org/products/download/x86/` | `{file}.sha256` on `download.manjaro.org` | Torrent beside the image. The same shape should make `manjaro-xfce` downloadable. |
+| Solus (four editions) | listing of `getsol.us/download/` (not the folders, which hold test builds) | `{file}.sha256sum` | Torrents under `downloads.getsol.us/torrents/`. |
+| TUXEDO OS | listing of `os.tuxedocomputers.com` | `checksums/{file}.sha256` | Torrent beside the image. |
+| AerynOS GNOME | listing of `aerynos.com/download/` | `{file}.sha256sum` on `cdn.aerynos.dev` | Magnet link only, so no torrent. |
+| Devuan netinstall, desktop | listing of `files.devuan.org/devuan_excalibur/installer-iso/SHA256SUMS.txt` | the same file | The project's torrent holds the whole release, not one image, so none is named. |
+| openSUSE Leap | endoflife `opensuse` | `{file}.sha512` | endoflife.date still said 16.0 on 2026-12-07, with a 16.1 folder already on the server. |
+| Bazzite KDE, GNOME, NVIDIA | github `ublue-os/bazzite` | `…-CHECKSUM` | As the Deck GNOME entry. |
+| CentOS Stream 10 DVD | listing of `mirror.stream.centos.org` | `{file}.SHA256SUM` | The boot image only has a `latest` name. |
+| DietPi (PC UEFI installer, Raspberry Pi 2/3/4) | github `MichaIng/DietPi` (version label) | `{file}.sha256` | Fixed names: an update is a changed checksum. |
+| ShredOS (64-bit) | github `PartialVolume/shredos.x86_64` | asset digest | |
+
+Left out the same day:
+
+- **Torrent-only** (needs a code change and a release first): the one worth
+  adding is Kali's live image, already an update-check entry, with its checksum
+  in `SHA256SUMS` on `kali.download`.
+- **OPNsense**: images are `.iso.bz2`, which isoshelf can't unpack.
+- **Memtest86+**: the `.iso.zip` unpacks to `memtest.iso`, which isoshelf would
+  not recognize afterwards.
+- **Talos Linux**: its GitHub release list is over the 8 MiB isoshelf reads.
+- **Proxmox Datacenter Manager** (SHA256SUMS and torrent are fine): with a
+  fourth Proxmox entry, a renamed Proxmox VE disc labeled `PVE` no longer gets
+  a suggestion (`internal/identify`).
+- **SparkyLinux, Linux Lite** (and antiX, added in batch two): images on SourceForge or mirrors, and no
+  checksum file on the project's own site was found.
+- **Mageia, ZimaOS, LibreELEC, KDE Linux, Aurora, Bluefin**: one quick
+  look found no download address (some pages are built by script); not looked
+  at closely.
+- **PCLinuxOS, Puppy, pearOS, ChromeOS Flex, Exton, HackerOS, Linuxfx,
+  Umbrel**: not looked at.
+
+## Added 2026-12-07: batch two
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Lubuntu, Ubuntu Budgie, Cinnamon, Unity, Studio, Edubuntu, Kylin (LTS) | endoflife `ubuntu`, channel `lts` | `cdimage.ubuntu.com/{flavour}/releases/{cycle}/release/SHA256SUMS` | Torrent beside each image. Ubuntu MATE has no 26.04 folder there. `family` keeps a dash (`ubuntu-cinnamon`): without it the word matches "ubuntu" and the guess for a renamed Ubuntu disc goes to the flavor. |
+| Debian Live Xfce, Cinnamon, MATE, LXDE, LXQt, standard | endoflife `debian` | the live `SHA256SUMS` | Torrents in `bt-hybrid/`, as GNOME and KDE. |
+| Fedora Xfce, Cinnamon, COSMIC, Budgie, Sway; Server DVD and netinst | endoflife `fedora` | `Fedora-Spins-…-CHECKSUM`, `Fedora-Server-…-CHECKSUM` | No torrent for a single image was found. |
+| antiX (full, 64-bit) | listing of `antixlinux.com/download/` | the SHA-256 lines on that same page | The image comes from `ftp.gwdg.de`, a mirror that page lists. If the page's layout changes, the weekly check fails for it. Taken from the weekly pull request. |
+| MiniOS (Standard) | github `minios-linux/minios-live` | asset digest | The file name carries the Debian codename it is built on. Taken from the weekly pull request. |
+
+## Added 2026-12-07: batch three
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Trisquel, Mini, netinst | listing of `cdimage.trisquel.info/trisquel-images/` | `{file}.sha256` | Torrent beside each image. |
+| XCP-ng, netinstall | listing of `updates.xcp-ng.org/isos/8.3/SHA256SUMS` | the same file | `mirrors.xcp-ng.org` redirects here. |
+| NetBSD amd64 | listing of `cdn.netbsd.org/pub/NetBSD/` | `images/{version}/SHA512` | |
+| Gentoo minimal | listing of `latest-install-amd64-minimal.txt` | `{file}.sha256` | Weekly builds, versioned by timestamp. |
+| FreeBSD disc1, memstick | the release links on `www.freebsd.org/where/` | the release's `CHECKSUM.SHA256-…` | |
+| Debian netinst ARM64, DVD-1 | endoflife `debian` | `SHA256SUMS` | Torrents in `bt-cd/`, `bt-dvd/`. |
+| Ubuntu Desktop and Server ARM64 | endoflife `ubuntu`, channel `lts` | `cdimage.ubuntu.com/ubuntu/releases/{cycle}/release/SHA256SUMS` | The torrents answer only under `/releases/`. |
+| Fedora Silverblue, Kinoite, Everything | endoflife `fedora` | each folder's `CHECKSUM` | Fedora 45 renamed Silverblue's and Kinoite's `-ostree-` ISOs to `-Installer-`; a 44 file with the old name isn't recognized. |
+| Rocky and Alma boot, DVD | endoflife | `CHECKSUM` | Rocky's torrents carry dated file names, Alma's holds the whole set, so none is named. |
+
+Left out the same day:
+
+- **Grml**: `download.grml.org` sends the checksum to a third-party mirror.
+- **IPFire**: no checksum file found beside its images.
+- **OpenBSD**: the file is `install80.iso`, which doesn't match the version
+  `8.0` any source gives.
+
+## Added 2026-12-07: rescue tools
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Ventoy LiveCD | github `ventoy/Ventoy` | asset digest | |
+| Tsurugi Linux, Acquire | listing of `tsurugi-linux.org/signed_hashes.sha512` | the same file | The image comes from `ftp.nluug.nl`, a mirror the project's mirror page lists. |
+| Finnix, Foxclone, Grml, Plop Linux | listing of the project's own page | none | Update check only: no checksum on the project's own site that isoshelf can use. |
+| CAINE, Rescatux, Boot-Repair-Disk, iPXE | manual | none | |
+| HDAT2 | manual | none | Its site does not answer GitHub's runners, so no update check. |
+| Super Grub2 Disk | manual | none | Its SourceForge feed doesn't always list the disc, so no update check. |
+| DBAN, Redo Backup | manual | none | No longer developed; file names from SourceForge. |
+
+Left out the same day: **Memtest86+, MemTest86, FreeDOS, Plop Boot Manager,
+rEFInd, the offline NT password editor** (published only as `.zip`, which a
+Ventoy or Proxmox folder doesn't list, and what is inside was not checked);
+**Kaspersky Rescue Disk, KNOPPIX, Parted Magic, Ultimate Boot CD** (no current
+file name could be confirmed on the project's site); **Slax** (not a repair
+tool).
+
+## Added 2026-12-07: batch four
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Fedora LXQt, MATE-Compiz, LXDE, Miracle, SoaS, KDE Mobile | endoflife `fedora` | `Fedora-Spins-…-CHECKSUM` | |
+| Void musl, ARM64, Raspberry Pi | listing of the live `sha256sum.txt` | the same file | |
+| Home Assistant OS Pi 3, Pi 4, Yellow | github | asset digest | |
+| Raspberry Pi OS full, 32-bit | listing of the image folders | `{file}.sha256` | |
+| Kali netinst, ARM64 installer | as the installer | `SHA256SUMS` | |
+| Alpine ARM64 | endoflife `alpine-linux` | `{file}.sha256` | |
+| Bluefin | github `ublue-os/bluefin` (version label) | `{file}-CHECKSUM` | Fixed name: an update is a changed checksum. |
+| ZimaOS installer | github `IceWhaleTech/ZimaOS` | asset digest | |
+
+Left out the same day: **Aurora, LibreELEC** (no current image address found in a
+quick look), **Umbrel** (its GitHub release holds no image).

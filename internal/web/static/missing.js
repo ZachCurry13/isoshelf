@@ -99,7 +99,7 @@ async function downloadMissing() {
   if (!answer) return;
   for (const entry of answer.ids) {
     try {
-      await api("POST", "/api/update", { entry, removal: "keep" });
+      await askForDownload(entry, "keep");
     } catch (err) {
       showNotice(err.message, true);
     }

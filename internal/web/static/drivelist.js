@@ -30,7 +30,7 @@ function driveListControl() {
   return el("div", { class: "setting-controls" },
     el("a", { class: "btn small", href: "/api/list", download: "" }, "Save list"),
     el("a", { class: "btn small", href: "/api/record.csv", download: "" }, "Save record"),
-    el("button", { type: "button", class: "btn small", onclick: saveAsSet }, "Keep as set"),
+    el("button", { type: "button", class: "btn small", onclick: saveAsSet }, "Save as set"),
     el("div", { class: "version-set" }, from,
       el("button", {
         type: "button", class: "btn small", disabled: cantSwitch(),

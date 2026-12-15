@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"net/http"
+	"strings"
 
 	"github.com/ZachCurry13/isoshelf/internal/fetch"
 	"github.com/ZachCurry13/isoshelf/internal/inventory"
@@ -30,6 +31,19 @@ func (s *Server) startUpdate(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	// The page sends "keep" when the replace switch is off. It asks instead
+	// for images whose filename never changes, where keeping both is
+	// impossible, and that answer is the one to follow.
+	removal := update.Removal(req.Removal)
+	if removal != update.Keep && removal != update.MoveAside && removal != update.DeleteNow {
+		writeError(w, http.StatusBadRequest, "Say what to do with the old file.")
+		return
+	}
+	// An older version has no torrent; the newest one may (torrentsend.go).
+	if req.Version == "" && s.updateByTorrent(w, r, req.Entry, removal) {
+		return
+	}
+
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	entry := s.cat.Entry(req.Entry)
@@ -42,15 +56,6 @@ func (s *Server) startUpdate(w http.ResponseWriter, r *http.Request) {
 		return
 	case s.queuedLocked(entry.ID):
 		writeError(w, http.StatusConflict, entry.Name+" is already in the downloads.")
-		return
-	}
-
-	// The page sends "keep" when the replace switch is off. It asks instead
-	// for images whose filename never changes, where keeping both is
-	// impossible, and that answer is the one to follow.
-	removal := update.Removal(req.Removal)
-	if removal != update.Keep && removal != update.MoveAside && removal != update.DeleteNow {
-		writeError(w, http.StatusBadRequest, "Say what to do with the old file.")
 		return
 	}
 
@@ -120,6 +125,7 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 	res, err := update.Run(ctx, update.Options{
 		Target: j.target, Entry: s.catalog().Entry(j.entry), Client: client, Fetcher: fetcher,
 		State: st, Old: j.old, Removal: j.removal, Version: j.version, Now: s.cfg.Now,
+		Local: j.local, LocalFrom: j.localFrom,
 		Pinned: pinnedAmong(st, j.old),
 		// Somewhere closer than the internet, when one is set up.
 		Nearer: nearer(near, s.noteAboutPeer),
@@ -140,6 +146,7 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 				}
 				// A report is when the speed of what is running is known, so it
 				// is when there may be room for another (schedule.go).
+				s.watchSlowLocked(r, p)
 				s.startNextLocked()
 			}
 			s.mu.Unlock()
@@ -158,7 +165,11 @@ func (s *Server) runUpdate(ctx context.Context, j *job) (string, error) {
 	if err == nil {
 		err = saveErr
 	}
-	return unverifiedNote(res, err), err
+	note := unverifiedNote(res, err)
+	if j.torrentHash != "" {
+		note = strings.TrimSpace(note + " " + s.afterTorrent(ctx, j, res, err))
+	}
+	return note, err
 }
 
 // unverifiedNote explains a download nothing could check, which is why the

@@ -118,6 +118,7 @@ function renderDetails() {
   }
   buttons.push(bootableButton(item, false));
   buttons.push(testBootButton(item));
+  buttons.push(torrentButton(item));
   if (item.path && item.assigned) {
     buttons.push(el("button", {
       type: "button", class: "btn", disabled: scanning(),

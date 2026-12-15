@@ -29,3 +29,23 @@ func TestCredentials(t *testing.T) {
 		}
 	}
 }
+
+// An official torrent address is relative to the artifact's base or https,
+// and a plain http one is refused.
+func TestTorrentAddress(t *testing.T) {
+	anchor := `manifest = "SHA256SUMS"`
+	with := func(line string) error {
+		_, err := load(t, strings.Replace(validCatalog, anchor, anchor+"\n"+line, 1))
+		return err
+	}
+	for _, ok := range []string{`torrent = "{file}.torrent"`, `torrent = "https://example.org/torrents/{file}.torrent"`} {
+		if err := with(ok); err != nil {
+			t.Errorf("%s: %v", ok, err)
+		}
+	}
+	for _, bad := range []string{`torrent = "http://example.org/{file}.torrent"`, `torrent = "{nothing}.torrent"`} {
+		if err := with(bad); err == nil || !strings.Contains(err.Error(), "torrent") {
+			t.Errorf("%s loaded (%v)", bad, err)
+		}
+	}
+}

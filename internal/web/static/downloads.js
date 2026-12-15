@@ -65,7 +65,7 @@ function pendingBytes() {
 // downloadProgress describes a download that is running, in words and as a
 // fraction (null when there's no telling). With none given, the one that has
 // been running longest.
-function downloadProgress(run = downloads().running[0]) {
+function downloadProgress(run = downloads().running[0], withSpeed = true) {
   // The download carries its own progress, so the page can draw it and a
   // scan's card at the same time.
   if (!run) return { text: "Starting…", fraction: null, short: "Starting" };
@@ -75,7 +75,7 @@ function downloadProgress(run = downloads().running[0]) {
     let text = `${formatBytes(run.done)} of ${formatBytes(run.total)}`;
     const rate = downloadRate(run);
     if (rate > 0) {
-      text += ` · ${formatBytes(rate)}/s`;
+      if (withSpeed) text += ` · ${formatSpeed(rate)}`;
       const left = (run.total - run.done) / rate;
       if (left > 0 && left < 86400) text += ` · ${duration(left)} left`;
     }
@@ -127,11 +127,18 @@ function openDock() {
   $("dock-toggle").focus();
 }
 
+// askForDownload asks for an image's newest file. Settings may have it go to
+// qBittorrent instead of the downloads, which the answer says.
+async function askForDownload(entry, removal) {
+  const answer = await api("POST", "/api/update", { entry, removal });
+  if (answer.sent) flashNotice(`Sent ${answer.sent} to qBittorrent. It will be copied in when it finishes.`);
+}
+
 // queueDownload adds an image to the downloads. It starts at once when
 // nothing else is downloading.
 async function queueDownload(entry, removal) {
   try {
-    await api("POST", "/api/update", { entry, removal });
+    await askForDownload(entry, removal);
   } catch (err) {
     showNotice(err.message, true);
   }
@@ -218,6 +225,8 @@ function jobButton(entry, idle, fresh) {
         return el("span", { class: "job-done" }, icon("check-16"), at.job.unpack ? "Unpacked" : at.job.update ? "Updated" : "Added");
       }
       return idle;
+    case "moved":
+      return el("button", { type: "button", class: "btn small job-state", title: at.job.message, onclick: openDock }, "In qBittorrent");
     default:
       if (idle instanceof HTMLButtonElement && !idle.disabled) {
         idle.textContent = at.where === "stopped" ? "Resume" : "Try again";

@@ -9,6 +9,7 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
 - `internal/{scan,sniff,state,inventory,check,identify}`: read a folder, keep its records, work out statuses
 - `internal/testboot`: starts an image in QEMU for Test boot; changes nothing
 - `internal/notice`: posts one short message to an address the user chose
+- `internal/qbit`: a qBittorrent on another machine, through its Web API (add, list, tag, remove by hash)
 - `internal/upload`: places a file dragged onto the page or picked from the user's own computer
 - `internal/{catupdate,usercat}`: the catalog refreshing itself from this repository; images the user named themselves
 - `internal/{settings,appdir,drives,space,lastcheck,version}`: this computer's choices; where isoshelf keeps its own files; drive names; room left; the last answer from each project; comparing versions
@@ -21,11 +22,11 @@ Go app (Windows, Linux) that inventories, update-checks, downloads and verifies 
   (the downloads bar), `notices.js`, `actions.js`, `catalog.js` (Add images),
   `identify.js` (What is this?), `missing.js` (getting a missing image back),
   `origin.js` (where a file came from, and Check it), `fromserver.js`
-  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list), `testboot.js` (Test boot: trying an image in QEMU),
+  (copying from your server), `dismiss.js` (dismissing an update), `older.js` (installing an older version, and the hold), `bootable.js` (Make bootable: renaming or unpacking a file the boot menu won't list), `rfb.js` (the screen viewer for a test on a server), `screenwindow.js` (the floating test window: move, resize, minimize), `testboot.js` (Test boot: trying an image in QEMU),
   `duplicates.js` (copies of one image),
   `folders.js`, `drivelist.js` (saving a folder's list, and filling a folder from one), `sets.js` (named sets of images), `thisfolder.js` (the This folder group in Settings),
   `archive.js`, `settings.js` (the panel), `settinglist.js`, `updatesettings.js` (what each
-  setting is), `access.js` (sign-in and sharing), `records.js` (where a
+  setting is), `torrents.js` (sending torrents to qBittorrent), `access.js` (sign-in and sharing), `records.js` (where a
   folder's records live), `upload.js`, `report.js`, `selfupdate.js`
   (isoshelf updating its own program), `history.js` (what arrived, was
   updated and left), `system.js` (where isoshelf runs), plus `css/` (the stylesheets, one file per part of the page; `css/tokens.css` is the look)
@@ -109,7 +110,7 @@ people have downloaded. Work never happens directly on it.
   task reviews and merges its own catalog pull request** when it passes the
   checklist in its instructions (checks green, only catalog files changed (tests only where an expected version follows the new recordings),
   nothing left for a decision, checksums on the project's own domain, no
-  field a released isoshelf can't read); otherwise it leaves it open with a
+  field isoshelf v0.19.0 or newer can't read); otherwise it leaves it open with a
   comment saying which item held it back. It never tags, releases, or merges
   anything else. Everything else (a major version, a base image or Go
   line jump, anything that changes behavior) is reported in plain words:

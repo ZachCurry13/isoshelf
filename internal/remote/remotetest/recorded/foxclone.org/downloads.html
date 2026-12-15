@@ -1,0 +1,61 @@
+ <!DOCTYPE html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Foxclone</title>
+	<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+	<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="navbar">
+  <a  href="index.html">Home</a>
+  <a href="screenshot.html">Screenshots</a>
+  <a class="active" href="downloads.html">Downloads</a>
+  <a href="uguide.html">User guide</a>
+  <a href="index-old.html">Archive</a>
+  <a href="issues.html">Issues</a>
+  <a href="about.html">About</a></div>
+
+<div class="content">
+    <h1><img src='images/favicon.ico' style='vertical-align:middle;' />
+    	Foxclone downloads</h1>
+        <h2>ISO download (latest version foxclone55)</h2>  
+		<p><a href='/downloads/foxclone55-noble.iso' download>Download</a> the ISO for the noble version (1.3GB). The md5sum for the noble version is:</p>
+     		<ul><p id="term">d89be745b9354e9e8e24f4788bfc0966</p></ul>
+     	<p>The noble version, based on ubuntu 24.04, has a 6.14 kernel.</p> 
+     	<p>To verify the iso, open a terminal in the folder it was downloaded to and:</p>
+      		<ul><p id="term">md5sum foxclone55-noble.iso</p></ul>
+      	<p>Replace <span id="term">foxclone55-noble.iso</span> with the name of the file downloaded. Example:</p>
+     	<img src="images/terminal.png" alt="terminal" title="md5sum" />
+		<p>Older versions of the iso can be found on the archive page. The focal version of foxclone54 has the same functionality (subject to fixing a bug specific to the noble version) as the latest version but ships with a 5.15 kernel and is a slightly smaller download at 1.0GB.</p>
+        <h2>Burning the ISO to a stick</h2>
+        <p>Some linux distributions provide a utility for burning an iso to a stick, Linux Mint is one. There are also third party utilities such as <a href='https://www.balena.io/etcher'>balena etcher</a> and <a href='https://unetbootin.github.io/'>UNetbootin</a>.</p>
+        <p>A multi-boot solution is Ventoy, available for linux and windows. It can be downloaded <a href='https://www.ventoy.net/en/download.html'>here</a>. You install ventoy to a stick and then you <b>copy</b> (not burn) an iso to the stick. You can copy multiple isos to the stick. When you boot from the stick Ventoy shows you a list of isos and asks which one you want to boot. Foxclone is "Ventoy aware". This is a good <a href='https://forums.linuxmint.com/viewtopic.php?p=2389786&hilit=ventoy#p2389786'>guide</a>.</p>
+     	<h2  id="deb">Deb file download </h2>       		
+   		<p>The .deb file should be installed in another debian based linux system. It <span style="color:red;">should not</span> be installed in the system that you want to backup. More information on its use can be found <a href='/downloads/Using the foxclonexx deb file.pdf' inline>here</a>.</p>
+   		<p><a href='/downloads/foxclone55_amd64.deb' download>Download</a> the deb file. The md5sum is:</p>
+     	<ul><p id="term">d2ce1a491603816c796c86aa8445c6ed</p></ul>
+		<h2>User Guide download</h2>
+		<p>Right click when viewing the user guide and select "save as" or download the user guide <a href="/downloads/foxcloneV55.pdf" download>here</a>. Note there is a copy of the user guide in the iso.</p>
+
+
+ </div>
+
+<script>
+window.onscroll = function() {myFunction()};
+
+var navbar = document.getElementById("navbar");
+var sticky = navbar.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky")
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
+</script>
+
+</body>
+</html>

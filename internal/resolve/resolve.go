@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"html"
+	"maps"
 	"net/url"
 	"path"
 	"regexp"
@@ -40,6 +41,9 @@ type Artifact struct {
 	// or (with ImageSignature) the one the image itself must carry; empty
 	// when the project signs neither.
 	Signed string
+	// TorrentURL is the project's own .torrent for Filename, when the catalog
+	// names one.
+	TorrentURL string
 	// ImageSignature is a detached signature over the image, checked once it
 	// has downloaded and before it is placed (signature = "image").
 	ImageSignature []byte
@@ -149,6 +153,22 @@ func Resolve(ctx context.Context, client *remote.Client, e *catalog.Entry, rel *
 	if spec.Signature == catalog.SignatureImage {
 		if err := fetchImageSignature(ctx, client, spec, base, vars, a); err != nil {
 			return nil, err
+		}
+	}
+
+	if spec.Torrent != "" {
+		tv := maps.Clone(vars)
+		tv["file"] = a.Filename
+		if m := fileRE.FindStringSubmatch(a.Filename); m != nil {
+			for i, name := range groups {
+				if name != "" {
+					tv[name] = m[i]
+				}
+			}
+		}
+		// An address that can't be built just means no torrent for this one.
+		if u, err := expandURL(base, spec.Torrent, tv); err == nil {
+			a.TorrentURL = u.String()
 		}
 	}
 

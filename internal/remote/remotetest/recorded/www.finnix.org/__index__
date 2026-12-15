@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8"/>
+<title>Finnix</title>
+<meta property="og:title" content="Finnix" />
+<meta property="og:description" content="Finnix is the original utility live Linux distribution. Write it to a USB flash drive or burn it to a CD, boot it, and you're seconds from a root prompt with hundreds of utilities available for recovery, maintenance, testing and more." />
+<meta property="og:site_name" content="Finnix" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.finnix.org/" />
+<meta property="og:image" content="https://www.finnix.org/finnix-boot.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:alt" content="A screenshot of Finnix's bootloader prompt" />
+<style>
+body {
+  background: #202124;
+  color: #e8eaed;
+  font-family: 'Fira Code', monospace;
+  line-height: 1.5;
+  font-size: 24px;
+  margin: 2em;
+}
+a:link, a:visited {
+  color: #8fb2e5;
+  text-decoration: none;
+}
+a:hover {
+  color: #8fd7e5;
+}
+img.banner {
+  width: 40em;
+  max-width: 100%;
+}
+.ytbanner {
+  max-width: 100%;
+}
+.title-firstword {
+  font-size: 2em;
+}
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+.floatright {
+  float: right;
+}
+.wordsize-image {
+  height: 1em;
+  display: inline-block;
+}
+.hidden {
+  display: none;
+}
+.title-logo {
+  height: 1.5em;
+}
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_A9sFVc.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_NprFVc.ttf) format('truetype');
+}
+</style>
+</head>
+<body>
+
+<h1>
+<span class="hidden">Finnix</span>
+<picture>
+  <source srcset="finnix-inline.svg"  media="(prefers-color-scheme: dark)"/>
+  <source srcset="finnix-inline-black.svg" media="(prefers-color-scheme: light)"/>
+  <img src="finnix-inline.svg" alt="Finnix logo" class="wordsize-image title-logo"/>
+</picture>
+</h1>
+<p>Finnix is the <em>original</em> utility live Linux distribution. Write it to a USB flash drive or burn it to a CD, boot it, and you're seconds from a root prompt with hundreds of utilities available for recovery, maintenance, testing and more.</p>
+
+<h2 class="download">
+<a href="https://www.finnix.org/releases/251/finnix-251.iso">
+Download Finnix 251
+<img src="usbthumbdrive-blue.svg" class="wordsize-image" alt="USB thumb drive icon">
+<img src="cd-blue.svg" class="wordsize-image" alt="CD icon">
+</a>
+</h2>
+<p>
+577 MiB AMD64 ISO image, released 2025-11-17<br/>
+<a href="https://www.finnix.org/releases/251/finnix-251.iso">ISO download</a> &bull;
+<a href="https://www.finnix.org/releases/251/finnix-251.iso.torrent">BitTorrent download</a> &bull;
+<a href="https://blog.finnix.org/2025/11/17/finnix-251-released/">Release announcement</a>
+</p>
+
+<video width="640" height="360" controls poster="finnix-boot.png">
+  <source src="finnix-demo.webm" type="video/webm">
+  <source src="finnix-demo.mp4" type="video/mp4">
+</video>
+
+<!--
+<iframe style="border: 0" width="640" height="360" class="ytbanner" src="https://www.youtube.com/embed/8J45JKkg4xk" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+-->
+
+<h2>Support</h2>
+<p>For Finnix documentation, please see:</p>
+<ul>
+<li><a href="https://forge.colobox.com/finnix/finnix-docs">Finnix documentation at Colobox Forge (Forgejo)</a></li>
+</ul>
+<p>To get help with Finnix or for discussions about Finnix, please visit the <a href="https://forge.colobox.com/finnix/finnix/issues?labels=39">Finnix discussions area at Colobox Forge (Forgejo)</a>.</p>
+<p>For development-related issues (bug reports, package suggestions, etc), please see the <a href="https://forge.colobox.com/finnix/finnix/issues">Finnix issue tracker at Colobox Forge (Forgejo)</a>.</p>
+
+<h2>More Finnix</h2>
+<p>
+<a href="https://blog.finnix.org/">Blog</a> &bull;
+<a href="https://forge.colobox.com/finnix">Colobox Forge (Forgejo)</a> &bull;
+<a rel="me" href="https://m29.us/@finnix">Mastodon</a>
+</p>
+
+<p><em>Note: All Finnix infrastructure on GitHub has been moved over to <a href="https://forge.colobox.com/finnix">Colobox Forge (Forgejo)</a> as of May 2026. The old <a href="https://github.com/finnix">GitHub repositories</a> still exist as push mirrors, but Colobox Forge is now the canonical location.</em></p>
+
+<div class="clearfix">
+<p class="floatright">
+<a href="https://www.linode.com/">
+<picture>
+  <source srcset="Linode-Logo-White.svg"  media="(prefers-color-scheme: dark)"/>
+  <source srcset="Linode-Logo-Black.svg" media="(prefers-color-scheme: light)"/>
+  <img src="Linode-Logo-White.svg" alt="Linode logo" style="width: 200px"/>
+</picture>
+</a>
+</p>
+<h2>Supporters</h2>
+<p>Thank you to our major sponsor <a href="https://www.linode.com/">Linode</a>, our <a href="https://mirrors.finnix.org/">download mirror</a> sponsors, our users and everyone who helps support Finnix!</p>
+<p>
+If you would like to financially support Finnix, a donation of any amount is appreciated!
+People who donate $20 USD or more will receive a set of Finnix stickers, if you choose to share your mailing address.
+</p>
+<form action="https://www.paypal.com/donate" method="post" target="_top">
+<input type="hidden" name="hosted_button_id" value="73P7F2VC77QH4" />
+<input type="image" src="btn_donateCC_LG.gif" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
+</form>
+<!--
+<p>If you would like to receive some free stickers, simply send a Self-Addressed Stamped Envelope to:</p>
+<p>
+Finnix Stickers<br/>
+c/o VAD<br/>
+PO Box 401253<br/>
+Hesperia, CA 92340-1253
+</p>
+-->
+<p style="font-size: 50%">(Please note that Finnix is a part of Velociraptor Aerospace Dynamics LLC, a Nevada limited liability company owned by Ryan Finnie, and is not a 501(c)(3) nonprofit.)</p>
+</div>
+</body>
+</html>

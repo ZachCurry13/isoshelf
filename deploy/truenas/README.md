@@ -124,3 +124,11 @@ somebody's files on the network:
 3. Write the two missing files, render them, and install from a local catalog
    before opening a pull request against somebody else's repository. An icon
    too — see above.
+
+## Test boot, optional
+
+The image has QEMU in it for Test boot (off until Settings says so). To make a
+test fast rather than merely work, the container needs the host's `/dev/kvm`
+passed in as a device. Nothing in these files does that yet, because it hasn't
+been tried on a TrueNAS box, and a device that isn't there stops a container
+from starting.

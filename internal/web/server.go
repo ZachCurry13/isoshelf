@@ -101,6 +101,12 @@ type Server struct {
 	// autoNotify marks the same scan as one whose result is posted to the
 	// notice address, whether or not it also updates.
 	autoNotify bool
+	// torrents are the ones sent to qBittorrent that are still going, and
+	// torrentActive whether any are being waited for; torrentErr why the last
+	// look failed (torrent.go).
+	torrents      []torrentJSON
+	torrentActive bool
+	torrentErr    string
 	// noticeErr is why the last notice wasn't delivered, for Settings.
 	noticeErr string
 	// autoOffset is added to the schedule, a different amount in each
@@ -124,6 +130,9 @@ type Server struct {
 	// boot is the test boot in its window right now, if any (testboot.go).
 	boot     *testboot.Session
 	bootPath string
+	// bootScreen is where the running test's screen is offered, on this
+	// machine only (testboot.go).
+	bootScreen screenAddr
 	// runJob downloads one queued image. Tests replace it.
 	runJob   func(context.Context, *job) (note string, err error)
 	lastErr  string
@@ -156,6 +165,12 @@ type run struct {
 	// point of setting one up and was invisible while it happened.
 	from   string
 	cancel context.CancelFunc
+	// slowSince is when the download last dropped below the speed Settings
+	// calls slow, and movedNote says it was moved to qBittorrent
+	// (torrentslow.go).
+	slowSince, slowChecked time.Time
+	switchTried            bool
+	movedNote              string
 }
 
 // New creates the server and starts a background check for a newer isoshelf.
@@ -223,11 +238,15 @@ func New(cfg Config) *Server {
 	mux.HandleFunc("GET /api/versions", s.getVersions)
 	mux.HandleFunc("POST /api/testboot", s.startTestBoot)
 	mux.HandleFunc("POST /api/testboot/stop", s.stopTestBoot)
+	mux.HandleFunc("GET /api/testboot/screen", s.screen)
 	mux.HandleFunc("POST /api/fixup/plan", s.planFix)
 	mux.HandleFunc("POST /api/fixup", s.doFix)
 	mux.HandleFunc("GET /api/list", s.saveList)
 	mux.HandleFunc("GET /api/record.csv", s.saveInventory)
 	mux.HandleFunc("POST /api/sets", s.saveSet)
+	mux.HandleFunc("POST /api/torrent/send", s.sendTorrent)
+	mux.HandleFunc("POST /api/torrent/config", s.setTorrent)
+	mux.HandleFunc("POST /api/torrent/test", s.testTorrent)
 	mux.HandleFunc("POST /api/sets/delete", s.deleteSet)
 	mux.HandleFunc("POST /api/fill/plan", s.planFill)
 	mux.HandleFunc("POST /api/fill", s.fill)

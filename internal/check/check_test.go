@@ -168,11 +168,11 @@ func TestSampleDrive(t *testing.T) {
 		{"MX-21.3_x64.iso", UpdateAvailable, "25.3", true, ""},
 		{"MX-23.3_x32.iso", UpdateAvailable, "23.6", false, ""},
 		{"manjaro-xfce-23.0.4-231015-linux65.iso", UpdateAvailable, "26.1.0", false, ""},
-		{"clonezilla-live-20231102-mantic-amd64.iso", UpdateAvailable, "20261126", false, ""},
+		{"clonezilla-live-20231102-mantic-amd64.iso", UpdateAvailable, "20261203", false, ""},
 		{"CentOS-7-i386-Minimal-2009.iso", EOL, "2009", true, ""},
 		// The stand-in files can't match the published checksums.
 		{"netboot.xyz.iso", UpdateAvailable, "3.0.3", false, "checksum changed"},
-		{"bazzite-deck-gnome-stable-live-amd64.iso", UpdateAvailable, "45.20261125", false, "checksum changed"},
+		{"bazzite-deck-gnome-stable-live-amd64.iso", UpdateAvailable, "45.20261207", false, "checksum changed"},
 		{"FydeOS_for_PC_iris_v22.0-SP1-io.bin", NotBootable, "", false, "renames it to end in .img"},
 		{"HBCD_PE_x64.iso", Manual, "", false, ""},
 		{"Windows.iso", Unrecognized, "", false, ""},

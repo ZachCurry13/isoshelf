@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style type="text/css">
+table {
+	border-top: 1px solid black;
+	border-bottom: 1px solid black;
+}
+th { background: aquamarine; }
+tr:nth-child(even) { background: lavender; }
+</style>
+<title>Index of pub/NetBSD/</title></head>
+<body><h1>Index of pub/NetBSD/</h1>
+<table cols=3>
+<thead>
+<tr><th>Name<th>Last modified<th align=right>Size
+<tbody>
+<tr><td><a href="../">Parent Directory</a><td>30-Sep-2017 22:31<td align=right>1kB
+<tr><td><a href=".message">.message</a><td>10-Feb-2016 06:22<td align=right>1kB
+<tr><td><a href=".snapshot/">.snapshot/</a><td>03-Nov-2008 22:24<td align=right>1kB
+<tr><td><a href="NetBSD-10.0/">NetBSD-10.0/</a><td>04-Oct-2026 14:17<td align=right>1kB
+<tr><td><a href="NetBSD-10.1/">NetBSD-10.1/</a><td>04-Oct-2026 14:18<td align=right>1kB
+<tr><td><a href="NetBSD-10.2/">NetBSD-10.2/</a><td>16-Sep-2026 09:42<td align=right>2kB
+<tr><td><a href="NetBSD-11.0/">NetBSD-11.0/</a><td>01-Aug-2026 05:48<td align=right>2kB
+<tr><td><a href="NetBSD-11.1/">NetBSD-11.1/</a><td>03-Nov-2026 12:38<td align=right>2kB
+<tr><td><a href="NetBSD-9.0/">NetBSD-9.0/</a><td>12-Jun-2024 12:04<td align=right>1kB
+<tr><td><a href="NetBSD-9.1/">NetBSD-9.1/</a><td>16-Jun-2024 05:27<td align=right>1kB
+<tr><td><a href="NetBSD-9.2/">NetBSD-9.2/</a><td>10-Dec-2024 16:48<td align=right>1kB
+<tr><td><a href="NetBSD-9.3/">NetBSD-9.3/</a><td>04-Oct-2026 14:13<td align=right>2kB
+<tr><td><a href="NetBSD-9.4/">NetBSD-9.4/</a><td>04-Oct-2026 14:15<td align=right>2kB
+<tr><td><a href="NetBSD-9.5/">NetBSD-9.5/</a><td>01-Sep-2026 06:22<td align=right>2kB
+<tr><td><a href="NetBSD-archive/">NetBSD-archive/</a><td>12-Jul-2020 06:17<td align=right>1kB
+<tr><td><a href="NetBSD-current/">NetBSD-current/</a><td>17-Dec-2022 20:12<td align=right>1kB
+<tr><td><a href="NetBSD-daily/">NetBSD-daily/</a><td>06-Oct-2016 17:25<td align=right>1kB
+<tr><td><a href="NetBSD-release-10/">NetBSD-release-10/</a><td>31-Jul-2025 17:01<td align=right>1kB
+<tr><td><a href="NetBSD-release-11/">NetBSD-release-11/</a><td>31-Jul-2025 17:07<td align=right>1kB
+<tr><td><a href="README">README</a><td>03-Nov-2026 20:20<td align=right>2kB
+<tr><td><a href="README.export-control">README.export-control</a><td>10-Feb-2016 06:22<td align=right>1kB
+<tr><td><a href="arch/">arch/</a><td>22-May-2022 21:27<td align=right>2kB
+<tr><td><a href="images/">images/</a><td>03-Nov-2026 12:37<td align=right>1kB
+<tr><td><a href="install-images/">install-images/</a><td>03-Nov-2026 12:37<td align=right>1kB
+<tr><td><a href="iso/">iso/</a><td>03-Nov-2026 12:37<td align=right>1kB
+<tr><td><a href="misc/">misc/</a><td>12-Jul-2026 15:50<td align=right>4kB
+<tr><td><a href="packages/">packages/</a><td>25-Mar-2012 16:15<td align=right>1kB
+<tr><td><a href="releng/">releng/</a><td>03-Nov-2026 06:59<td align=right>1kB
+<tr><td><a href="security/">security/</a><td>08-Sep-2017 14:18<td align=right>1kB
+<tr><td><a href="torrent/">torrent/</a><td>03-Nov-2026 12:43<td align=right>27kB
+</table>
+</body></html>
+

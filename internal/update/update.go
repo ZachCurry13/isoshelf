@@ -74,7 +74,17 @@ type Options struct {
 	// checksum there is nothing to check a stranger's bytes against, so the
 	// project's own site is the only place isoshelf will look.
 	Nearer func(filename, sha256 string) []string
+	// Local, when set, is the finished file to place instead of downloading
+	// it: a torrent client's completed file. Everything else is the same
+	// (the newest or chosen version is worked out, its checksum comes from
+	// the project's own site and must match), and LocalFrom is the address
+	// the file is recorded as coming from, the project's own torrent.
+	Local, LocalFrom string
 }
+
+// ErrLocalName means a finished file isn't the file the catalog expects:
+// usually a newer version came out while the torrent ran.
+var ErrLocalName = errors.New("the finished file isn't the one the catalog expects")
 
 // Result describes what an update did.
 type Result struct {
@@ -177,7 +187,17 @@ func Run(ctx context.Context, opts Options) (*Result, error) {
 	// can be checked when they arrive.
 	urls := artifact.URLs
 	var near []string
-	if opts.Nearer != nil && artifact.Checksum != nil && artifact.Checksum.Algorithm == verify.SHA256 {
+	if opts.Local != "" {
+		// A torrent of several files is a folder; the image is the file in it
+		// with the catalog's name.
+		if fi, err := os.Stat(opts.Local); err == nil && fi.IsDir() && filepath.Base(artifact.Filename) == artifact.Filename && artifact.Filename != ".." {
+			opts.Local = filepath.Join(opts.Local, artifact.Filename)
+		}
+		if filepath.Base(opts.Local) != artifact.Filename {
+			return nil, fmt.Errorf("%w: it is %s and the catalog expects %s. Send the newest one again.", ErrLocalName, filepath.Base(opts.Local), artifact.Filename)
+		}
+		urls = []string{opts.LocalFrom}
+	} else if opts.Nearer != nil && artifact.Checksum != nil && artifact.Checksum.Algorithm == verify.SHA256 {
 		if near = opts.Nearer(artifact.Filename, artifact.Checksum.Hex); len(near) > 0 {
 			urls = append(append([]string{}, near...), urls...)
 		}
@@ -193,6 +213,7 @@ func Run(ctx context.Context, opts Options) (*Result, error) {
 		Size:     artifact.Size,
 		Checksum: artifact.Checksum,
 		Replace:  sameName,
+		Local:    opts.Local,
 	}
 	if artifact.ImageSignature != nil {
 		request.Signature = &fetch.ImageSignature{Key: opts.Entry.Artifact.Signer(), Sig: artifact.ImageSignature}

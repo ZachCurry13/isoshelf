@@ -100,7 +100,7 @@ async function updateAll() {
   const chosen = new Set(answer.ids);
   for (const item of items.filter((it) => chosen.has(it.entry))) {
     try {
-      await api("POST", "/api/update", { entry: item.entry, removal: REMOVAL[choiceFor(item)] });
+      await askForDownload(item.entry, REMOVAL[choiceFor(item)]);
     } catch (err) {
       showNotice(err.message, true);
     }

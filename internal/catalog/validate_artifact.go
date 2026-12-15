@@ -87,6 +87,9 @@ func (ec entryCheck) checkArtifact(keys map[string]SigningKey) {
 	// named groups in artifact.file (v0.8.9, #6).
 	withFile := append(append(slices.Clone(vars), "file"), FileGroups(a.File)...)
 
+	if a.Torrent != "" && ec.checkPlaceholders("artifact.torrent", a.Torrent, withFile) {
+		ec.checkURL("artifact.torrent", a.Torrent, withFile, relativeURL)
+	}
 	if a.Base == "" {
 		ec.problem("artifact.base", "required")
 	} else {
