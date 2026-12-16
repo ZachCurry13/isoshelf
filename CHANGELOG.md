@@ -6,6 +6,15 @@ Version numbers: the middle number rises for new abilities or a new look
 (v0.3.0 was the redesign, v0.3.1 Settings, v0.3.2 checking by itself); the
 last number rises for improvements to what it already does, like v0.3.3.
 
+## [v0.24.1] - 2026-12-16
+
+### Upkeep
+- The library that unpacks `.xz` files is updated (0.5.17 to 0.5.18): a
+  decoding bug fixed, and a tighter limit on the memory a file can make it
+  use. No security advisory was published for it.
+- The built-in image list is the one from this repository on the day of the
+  release.
+
 ## [v0.24.0] - 2026-12-07
 
 ### Test boot: closer to a real PC
