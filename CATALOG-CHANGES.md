@@ -9,6 +9,17 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-12-21
+
+### Changed (revision 2026122101)
+- **Manjaro Xfce** now has an Update button: its checksum comes from
+  `download.manjaro.org`, as for Manjaro KDE and GNOME, and its official
+  torrent can be sent to qBittorrent.
+- Not added: Clonezilla, Manjaro ARM, Puppy Linux, PCLinuxOS and Mageia (the
+  reasons are in `docs/catalog-sources.md`).
+- The live check could not reach pfSense's download server (a timeout, from
+  here and from GitHub's check); that entry is unchanged.
+
 ## 2026-12-14
 
 ### Changed (revision 2026121401)

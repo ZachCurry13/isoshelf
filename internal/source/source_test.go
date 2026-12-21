@@ -42,13 +42,13 @@ func TestLatestRecorded(t *testing.T) {
 		wantCycle   string
 		wantTag     string
 	}{
-		{"linuxmint-cinnamon", "22.3", "22.3", ""},
+		{"linuxmint-cinnamon", "27", "27", ""},
 		{"mx-linux-xfce-x64", "25.3", "25", ""},
 		{"mx-linux-xfce-x32", "23.6", "23", ""},
 		{"centos-7-i386-minimal", "7 (2009)", "7", ""},
 		{"netbootxyz", "3.0.3", "", "3.0.3"},
 		{"netbootxyz-multiarch", "3.0.3", "", "3.0.3"},
-		{"bazzite-deck-gnome", "45.20261207", "", "45.20261207"},
+		{"bazzite-deck-gnome", "45.20261221", "", "45.20261221"},
 		{"popos-2204-intel", "58", "", ""},
 		{"cachyos-desktop", "261123", "", ""},
 		{"manjaro-xfce", "26.1.0", "", ""},

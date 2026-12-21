@@ -21,15 +21,15 @@ import (
 // here - the project's answer is one isoshelf remembers.
 func TestCheckItProvesAFileAgainstThePublishedChecksum(t *testing.T) {
 	dirs, target := testDirs(t), t.TempDir()
-	const name = "linuxmint-22.3-cinnamon-64bit.iso"
+	const name = "linuxmint-27-cinnamon-64bit.iso"
 	body := []byte("an image")
 	if err := os.WriteFile(filepath.Join(target, name), body, 0o644); err != nil {
 		t.Fatal(err)
 	}
 	sum := sha256.Sum256(body)
-	const published = "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/sha256sum.txt"
+	const published = "https://mirrors.edge.kernel.org/linuxmint/stable/27/sha256sum.txt"
 	answers := lastcheck.Load(dirs.Config)
-	answers.Remember("linuxmint-cinnamon", &source.Release{Version: "22.3"}, &resolve.Artifact{
+	answers.Remember("linuxmint-cinnamon", &source.Release{Version: "27"}, &resolve.Artifact{
 		Filename:    name,
 		Checksum:    &verify.Checksum{Name: name, Algorithm: verify.SHA256, Hex: hex.EncodeToString(sum[:])},
 		ChecksumURL: published,

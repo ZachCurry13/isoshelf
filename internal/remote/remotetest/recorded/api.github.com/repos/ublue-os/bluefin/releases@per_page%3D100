@@ -2,6 +2,24 @@
   {
     "assets": [],
     "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261218",
+    "name": "stable-20261218: Stable (F45.20261218, #86422ce)",
+    "prerelease": false,
+    "published_at": "2026-12-18T05:09:20Z",
+    "tag_name": "stable-20261218"
+  },
+  {
+    "assets": [],
+    "draft": false,
+    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261215",
+    "name": "stable-20261215: Stable (F45.20261215, #3ca3349)",
+    "prerelease": false,
+    "published_at": "2026-12-15T02:05:02Z",
+    "tag_name": "stable-20261215"
+  },
+  {
+    "assets": [],
+    "draft": false,
     "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20261208",
     "name": "stable-20261208: Stable (F45.20261208, #b0a6116)",
     "prerelease": false,
@@ -160,23 +178,5 @@
     "prerelease": false,
     "published_at": "2026-08-25T02:14:21Z",
     "tag_name": "stable-20260825"
-  },
-  {
-    "assets": [],
-    "draft": false,
-    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260818",
-    "name": "stable-20260818: Stable (F44.20260818, #23b1b4d)",
-    "prerelease": false,
-    "published_at": "2026-08-18T02:32:25Z",
-    "tag_name": "stable-20260818"
-  },
-  {
-    "assets": [],
-    "draft": false,
-    "html_url": "https://github.com/ublue-os/bluefin/releases/tag/stable-20260811",
-    "name": "stable-20260811: Stable (F44.20260811, #6de55c3)",
-    "prerelease": false,
-    "published_at": "2026-08-11T02:12:39Z",
-    "tag_name": "stable-20260811"
   }
 ]

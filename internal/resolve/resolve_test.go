@@ -37,9 +37,9 @@ func TestResolveRecorded(t *testing.T) {
 		url      string
 		sha256   string
 	}{
-		{"linuxmint-cinnamon", "linuxmint-22.3-cinnamon-64bit.iso",
-			"https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
-			"a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4"},
+		{"linuxmint-cinnamon", "linuxmint-27-cinnamon-64bit.iso",
+			"https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
+			"ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec"},
 		{"popos-2204-intel", "pop-os_22.04_amd64_intel_58.iso",
 			"https://iso.pop-os.org/22.04/amd64/intel/58/pop-os_22.04_amd64_intel_58.iso",
 			"4e1c5e391062c79dc611ce383c2a709fecac36798ebd81444a734fd41252608e"},
@@ -77,7 +77,7 @@ func TestResolveRecorded(t *testing.T) {
 		}
 	}
 
-	for _, id := range []string{"mx-linux-xfce-x64", "manjaro-xfce", "hirens-bootcd-pe"} {
+	for _, id := range []string{"mx-linux-xfce-x64", "hirens-bootcd-pe"} {
 		rel := &source.Release{Version: "1"}
 		if _, err := Resolve(context.Background(), c, cat.Entry(id), rel); !errors.Is(err, ErrNoArtifact) {
 			t.Errorf("%s: got %v, want ErrNoArtifact", id, err)
