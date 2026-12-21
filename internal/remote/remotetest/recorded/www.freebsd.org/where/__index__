@@ -43,7 +43,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://www.freebsd.org/where/">
   <meta property="og:site_name" content="The FreeBSD Project">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","dateModified":"2026-11-13T00:02:42Z","inLanguage":"en","isPartOf":{"@id":"https://www.freebsd.org/#website"},"name":"Get FreeBSD","publisher":{"@id":"https://www.freebsd.org/#organization"},"url":"https://www.freebsd.org/where/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","dateModified":"2026-12-14T18:47:47Z","inLanguage":"en","isPartOf":{"@id":"https://www.freebsd.org/#website"},"name":"Get FreeBSD","publisher":{"@id":"https://www.freebsd.org/#organization"},"url":"https://www.freebsd.org/where/"}</script>
   
   <script defer src="/js/theme-chooser.min.min.8092532efdb609053066fc22b0c17b181c34d26bf70462c8c786714097331134.js" integrity="sha256-gJJTLv22CQUwZvwisMF7GBw00mv3BGLIx4ZxQJczETQ="></script>
     <script async src="https://plausible.io/js/pa-QLSHWxEIso-L-cKLRNOUO.js" ></script>
@@ -314,8 +314,8 @@
   <li>
     <a href=/releases>Release Information</a>
     <ul>
-      <li>Production Release: <a href=https://www.FreeBSD.org/releases/15.1R/announce/>15.1</a></li>
-      <li>Legacy Release: <a href=https://www.FreeBSD.org/releases/15.0R/announce/>15.0</a></li>
+      <li>Production Release: <a href=https://www.FreeBSD.org/releases/15.2R/announce/>15.2</a></li>
+      <li>Legacy Release: <a href=https://www.FreeBSD.org/releases/15.1R/announce/>15.1</a></li>
       <li>Legacy Release: <a href=https://www.FreeBSD.org/releases/14.5R/announce/>14.5</a></li>
       <li>Legacy Release: <a href=https://www.FreeBSD.org/releases/14.4R/announce/>14.4</a></li>
     </ul>
@@ -328,8 +328,6 @@
         <li>Upcoming Release: <a href=https://www.FreeBSD.org/releases/14.6R/schedule/>14.6</a></li>
         
         
-        
-        <li>Upcoming Release: <a href=https://www.FreeBSD.org/releases/15.2R/schedule/>15.2</a></li>
         
         
         
@@ -385,6 +383,164 @@ or the <a href="http://ftp-archive.FreeBSD.org/pub/FreeBSD-Archive/old-releases/
 <div class="sectionbody">
 <div class="paragraph">
 <p>Production Releases are the latest supported versions produced by <a href="../releng">Release Engineering</a> for new installations.</p>
+</div>
+<div class="sect2">
+<h3 id="download-rel152">FreeBSD 15.2-RELEASE</h3>
+<table class="tableblock frame-all grid-all stretch tblbasic tblDownload">
+<colgroup>
+<col style="width: 25%;"/>
+<col style="width: 25%;"/>
+<col style="width: 25%;"/>
+<col style="width: 25%;"/>
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Installer</th>
+<th class="tableblock halign-left valign-top">VM</th>
+<th class="tableblock halign-left valign-top">SD Card</th>
+<th class="tableblock halign-left valign-top">Documentation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="ulist">
+<ul>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/amd64/amd64/ISO-IMAGES/15.2/">amd64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">aarch64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm/armv7/ISO-IMAGES/15.2/">armv7</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/powerpc/powerpc64/ISO-IMAGES/15.2/">powerpc64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/powerpc/powerpc64le/ISO-IMAGES/15.2/">powerpc64le</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/riscv/riscv64/ISO-IMAGES/15.2/">riscv64</a></p>
+</li>
+</ul>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="ulist">
+<ul>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/VM-IMAGES/README.txt">README</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/VM-IMAGES/15.2-RELEASE/amd64/Latest/">amd64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/VM-IMAGES/15.2-RELEASE/aarch64/Latest/">aarch64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/VM-IMAGES/15.2-RELEASE/riscv64/Latest/">riscv64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/CI-IMAGES/15.2-RELEASE/amd64/Latest/">amd64</a> (BASIC-CI)</p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/CI-IMAGES/15.2-RELEASE/aarch64/Latest/">aarch64</a> (BASIC-CI)</p>
+</li>
+</ul>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="ulist">
+<ul>
+<li>
+<p>aarch64</p>
+</li>
+<li>
+<p></p>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">PINE64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">PINE64-LTS</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">ROCK64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">ROCKPRO64</a></p>
+</li>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm64/aarch64/ISO-IMAGES/15.2/">RPI</a> (3/4)</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>armv7</p>
+</li>
+<li>
+<p></p>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/arm/armv7/ISO-IMAGES/15.2/">GENERICSD</a></p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>riscv64</p>
+</li>
+<li>
+<p></p>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://download.FreeBSD.org/releases/riscv/riscv64/ISO-IMAGES/15.2/">GENERICSD</a></p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="ulist">
+<ul>
+<li>
+<p></p>
+</li>
+<li>
+<p><a href="../releases/#current">Released</a>: December 15, 2026</p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/relnotes/">Release Notes</a></p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/readme/">Readme</a></p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/hardware/">Hardware Compatibility List</a></p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/upgrading/">Upgrading Instructions</a></p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/errata/">Errata</a></p>
+</li>
+<li>
+<p><a href="https://www.FreeBSD.org/releases/15.2R/signatures/">Signed Checksums</a></p>
+</li>
+</ul>
+</div></div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_legacy_production_quality">Legacy Production Quality</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Legacy Production Releases are previous releases still under support for maintaining existing installations.</p>
 </div>
 <div class="sect2">
 <h3 id="download-rel151">FreeBSD 15.1-RELEASE</h3>
@@ -535,14 +691,6 @@ or the <a href="http://ftp-archive.FreeBSD.org/pub/FreeBSD-Archive/old-releases/
 </tr>
 </tbody>
 </table>
-</div>
-</div>
-</div>
-<div class="sect1">
-<h2 id="_legacy_production_quality">Legacy Production Quality</h2>
-<div class="sectionbody">
-<div class="paragraph">
-<p>Legacy Production Releases are previous releases still under support for maintaining existing installations.</p>
 </div>
 <div class="sect2">
 <h3 id="download-rel145">FreeBSD 14.5-RELEASE</h3>
@@ -932,7 +1080,7 @@ or the <a href="http://ftp-archive.FreeBSD.org/pub/FreeBSD-Archive/old-releases/
 
     <hr>
     <div>
-      <p><strong>Last modified on</strong>: November 12, 2026 by <a href="https://cgit.freebsd.org/doc/commit/?id=04f38fa909" target="_blank">Colin Percival</a></p>
+      <p><strong>Last modified on</strong>: December 14, 2026 by <a href="https://cgit.freebsd.org/doc/commit/?id=48404152c3" target="_blank">Colin Percival</a></p>
     </div>
     
   </div>

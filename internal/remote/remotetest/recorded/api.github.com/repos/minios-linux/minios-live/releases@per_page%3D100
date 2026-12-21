@@ -2,6 +2,52 @@
   {
     "assets": [
       {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-flux-minimum-amd64-6.0.5.iso",
+        "digest": "sha256:379f25e80122f10755117932b13bedd36ade7d80e5110242853a52ddc525d96d",
+        "name": "minios-trixie-flux-minimum-amd64-6.0.5.iso",
+        "size": 738668544
+      },
+      {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-flux-minimum-i386-6.0.5.iso",
+        "digest": "sha256:d757dc6667a23ffb22d7f0249301496fc553b8c5c41722a23f950b1904673075",
+        "name": "minios-trixie-flux-minimum-i386-6.0.5.iso",
+        "size": 707211264
+      },
+      {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-xfce-standard-amd64-6.0.5.iso",
+        "digest": "sha256:2758b1c735f8e101334fe557e8392078631b27e472ca0767e542db781ef4180a",
+        "name": "minios-trixie-xfce-standard-amd64-6.0.5.iso",
+        "size": 855060480
+      },
+      {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-xfce-standard-i386-6.0.5.iso",
+        "digest": "sha256:0e0514e9cee979007bd7a1ede08187e3f23922d2771c5f0972ca1fe40bb3547b",
+        "name": "minios-trixie-xfce-standard-i386-6.0.5.iso",
+        "size": 815214592
+      },
+      {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-xfce-toolbox-amd64-6.0.5.iso",
+        "digest": "sha256:bb69caec0d01fb214ac7e4842c26c7ea0e47c4c2b17139d6655ca6f2401b7962",
+        "name": "minios-trixie-xfce-toolbox-amd64-6.0.5.iso",
+        "size": 1312927744
+      },
+      {
+        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.5/minios-trixie-xfce-ultra-amd64-6.0.5.iso",
+        "digest": "sha256:2d225f5dd086d050aaaab469c4708201346129e94c6d97630f980a318569ff50",
+        "name": "minios-trixie-xfce-ultra-amd64-6.0.5.iso",
+        "size": 1918545920
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/minios-linux/minios-live/releases/tag/v6.0.5",
+    "name": "Release v6.0.5",
+    "prerelease": false,
+    "published_at": "2026-12-14T21:53:46Z",
+    "tag_name": "v6.0.5"
+  },
+  {
+    "assets": [
+      {
         "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-flux-minimum-amd64-6.0.4.iso",
         "digest": "sha256:061b25bfbefbbdee03726f1552e53fdfebe7820f88e58ab9e3ae29c151279005",
         "name": "minios-trixie-flux-minimum-amd64-6.0.4.iso",
@@ -1754,195 +1800,5 @@
     "prerelease": false,
     "published_at": "2023-10-19T12:57:41Z",
     "tag_name": "v3.3"
-  },
-  {
-    "assets": [
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-en-lkm-aufs-amd64-xz-20230815_1009.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-en-lkm-aufs-amd64-xz-20230815_1009.iso",
-        "size": 382730240
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-en-lkm-aufs-i386-xz-20230815_1022.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-en-lkm-aufs-i386-xz-20230815_1022.iso",
-        "size": 363855872
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-es-lkm-aufs-amd64-xz-20230815_1152.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-es-lkm-aufs-amd64-xz-20230815_1152.iso",
-        "size": 397410304
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-es-lkm-aufs-i386-xz-20230815_1206.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-es-lkm-aufs-i386-xz-20230815_1206.iso",
-        "size": 377487360
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-ru-lkm-aufs-amd64-xz-20230815_0819.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-ru-lkm-aufs-amd64-xz-20230815_0819.iso",
-        "size": 385875968
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-flux-minimum-ru-lkm-aufs-i386-xz-20230815_0836.iso",
-        "digest": null,
-        "name": "minios-bookworm-flux-minimum-ru-lkm-aufs-i386-xz-20230815_0836.iso",
-        "size": 365953024
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-maximum-en-lkm-aufs-amd64-zstd-20230815_0927.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-maximum-en-lkm-aufs-amd64-zstd-20230815_0927.iso",
-        "size": 728760320
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-maximum-es-lkm-aufs-amd64-zstd-20230815_1053.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-maximum-es-lkm-aufs-amd64-zstd-20230815_1053.iso",
-        "size": 799014912
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-maximum-ru-lkm-aufs-amd64-zstd-20230815_0801.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-maximum-ru-lkm-aufs-amd64-zstd-20230815_0801.iso",
-        "size": 735051776
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-base-en-lkm-aufs-amd64-zstd-20230815_1035.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-base-en-lkm-aufs-amd64-zstd-20230815_1035.iso",
-        "size": 555745280
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-base-es-lkm-aufs-amd64-zstd-20230815_1203.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-base-es-lkm-aufs-amd64-zstd-20230815_1203.iso",
-        "size": 584056832
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-base-ru-lkm-aufs-amd64-zstd-20230815_0910.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-base-ru-lkm-aufs-amd64-zstd-20230815_0910.iso",
-        "size": 559939584
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-en-lkm-aufs-amd64-zstd-20230815_1021.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-en-lkm-aufs-amd64-zstd-20230815_1021.iso",
-        "size": 1786396672
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-es-lkm-aufs-amd64-zstd-20230815_1148.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-es-lkm-aufs-amd64-zstd-20230815_1148.iso",
-        "size": 1858633728
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-puzzle-ru-lkm-aufs-amd64-zstd-20230815_0854.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-puzzle-ru-lkm-aufs-amd64-zstd-20230815_0854.iso",
-        "size": 1795162112
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-en-lkm-aufs-amd64-zstd-20230815_1122.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-en-lkm-aufs-amd64-zstd-20230815_1122.iso",
-        "size": 595591168
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-en-lkm-aufs-i386-zstd-20230815_1137.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-en-lkm-aufs-i386-zstd-20230815_1137.iso",
-        "size": 574619648
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-es-lkm-aufs-amd64-zstd-20230815_1304.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-es-lkm-aufs-amd64-zstd-20230815_1304.iso",
-        "size": 630194176
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-es-lkm-aufs-i386-zstd-20230815_1319.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-es-lkm-aufs-i386-zstd-20230815_1319.iso",
-        "size": 609222656
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-ru-lkm-aufs-amd64-zstd-20230815_0938.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-ru-lkm-aufs-amd64-zstd-20230815_0938.iso",
-        "size": 600834048
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-standard-ru-lkm-aufs-i386-zstd-20230815_0953.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-standard-ru-lkm-aufs-i386-zstd-20230815_0953.iso",
-        "size": 578813952
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-ultra-en-lkm-aufs-amd64-zstd-20230815_0953.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-ultra-en-lkm-aufs-amd64-zstd-20230815_0953.iso",
-        "size": 1481506816
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-ultra-es-lkm-aufs-amd64-zstd-20230815_1118.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-ultra-es-lkm-aufs-amd64-zstd-20230815_1118.iso",
-        "size": 1573978112
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-bookworm-xfce-ultra-ru-lkm-aufs-amd64-zstd-20230815_0826.iso",
-        "digest": null,
-        "name": "minios-bookworm-xfce-ultra-ru-lkm-aufs-amd64-zstd-20230815_0826.iso",
-        "size": 1490255872
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-en-lkm-aufs-amd64-xz-20230815_1045.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-en-lkm-aufs-amd64-xz-20230815_1045.iso",
-        "size": 391118848
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-en-lkm-aufs-i386-xz-20230815_1107.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-en-lkm-aufs-i386-xz-20230815_1107.iso",
-        "size": 387973120
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-es-lkm-aufs-amd64-xz-20230815_1228.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-es-lkm-aufs-amd64-xz-20230815_1228.iso",
-        "size": 416284672
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-es-lkm-aufs-i386-xz-20230815_1248.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-es-lkm-aufs-i386-xz-20230815_1248.iso",
-        "size": 412090368
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-ru-lkm-aufs-amd64-xz-20230815_0900.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-ru-lkm-aufs-amd64-xz-20230815_0900.iso",
-        "size": 395313152
-      },
-      {
-        "browser_download_url": "https://github.com/minios-linux/minios-live/releases/download/v3.2/minios-buster-xfce-minimum-ru-lkm-aufs-i386-xz-20230815_0922.iso",
-        "digest": null,
-        "name": "minios-buster-xfce-minimum-ru-lkm-aufs-i386-xz-20230815_0922.iso",
-        "size": 392167424
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/minios-linux/minios-live/releases/tag/v3.2",
-    "name": "v3.2",
-    "prerelease": false,
-    "published_at": "2023-08-14T13:25:53Z",
-    "tag_name": "v3.2"
   }
 ]

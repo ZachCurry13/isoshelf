@@ -65,8 +65,8 @@ Update and EOL checks work, but there's nothing to download yet.
     through a redirect to a mirror, which the catalog refuses, so the entry
     stays check-only.
 - **Manjaro Xfce**: listing of `manjaro.org/products/download/x86/` (the address
-  without the trailing slash redirects). No directory index for the exact
-  filename.
+  without the trailing slash redirects). Downloadable since 2026-12-21, as
+  Manjaro KDE: `{file}.sha256` and a `.torrent` beside it on `download.manjaro.org`.
 - **Manjaro ARM Xfce (generic)**: github `manjaro-arm/generic-images`, last
   release 23.02; its assets predate GitHub digests and only have `.sha1` files.
 - **Clonezilla (Ubuntu-based)**: SourceForge RSS; no checksum file found.
@@ -110,11 +110,9 @@ in this order, and writes down in "Ruled out" what stopped it for any it
 can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
-1. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-2. Clonezilla (`clonezilla-alternative`)
-3. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-4. PikaOS (`pikaos-kde`, `pikaos-other`)
-5. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+1. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
+2. PikaOS (`pikaos-kde`, `pikaos-other`)
+3. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
 ## Torrents
 
@@ -142,23 +140,20 @@ and moves ruled-out ones to "Ruled out" with the reason.
    If the catalog can't follow that link, leave it out and say so. Left out
    2026-12-07: `latest.iso.sha256` is a redirect, and the recorder can't
    replay one, so it needs a code change first.
-2. Puppy Linux
-3. PCLinuxOS
-4. Mageia
-5. pearOS
-6. ChromeOS Flex (Google's own installer; probably link only)
-7. Exton
-8. HackerOS
-9. Linuxfx
-10. KDE Linux
-11. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
-12. Aurora
-13. OPNsense
-14. Talos Linux
-15. Proxmox Datacenter Manager
-16. LibreELEC
-17. Umbrel
-18. Memtest86+
+2. pearOS
+3. ChromeOS Flex (Google's own installer; probably link only)
+4. Exton
+5. HackerOS
+6. Linuxfx
+7. KDE Linux
+8. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+9. Aurora
+10. OPNsense
+11. Talos Linux
+12. Proxmox Datacenter Manager
+13. LibreELEC
+14. Umbrel
+15. Memtest86+
 
 ### Manual entries to look at again
 
@@ -190,6 +185,20 @@ discontinued.
 
 ### Ruled out
 
+- **Manjaro ARM Xfce (generic)** as a download (2026-12-21): the last release
+  (23.02) only has `.sha1` files. Stays update-check only; it comes off the
+  check-only list.
+- **Clonezilla (Ubuntu-based)** as a download (2026-12-21): clonezilla.org
+  publishes `CHECKSUMS.TXT` with SHA256 lines, but the newest release it names
+  (`20261214-stonking`) is not at the SourceForge address the images use
+  (`downloads.sourceforge.net/project/clonezilla/clonezilla_live_alternative/<version>/`
+  answers 404; the newest folder there is `20261203-stonking`), and the
+  project's download page is a form that hides the address. Try again when
+  that folder has the release. Comes off the check-only list.
+- **Puppy Linux, PCLinuxOS, Mageia** (2026-12-21): on a quick look, none shows
+  a checksum on the project's own HTTPS site (Puppy's files are on
+  `distro.ibiblio.org`, PCLinuxOS's and Mageia's on mirrors). Not looked at
+  deeply, so worth another look if someone asks for them.
 - **NixOS** as a download (2026-12-14): the `latest-` image and its `.sha256`
   on channels.nixos.org both redirect to a folder named after a build
   (`releases.nixos.org/nixos/26.05/nixos-26.05.NNNNN.HASH/`), and the only

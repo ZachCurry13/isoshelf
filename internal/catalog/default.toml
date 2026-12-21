@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026121401 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026122101 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -1057,6 +1057,7 @@ name = "Manjaro Xfce"
 arch = "x86_64"
 match = 'manjaro-xfce-(?P<version>\d+(?:\.\d+)+)-\d{6}-linux\d+\.iso'
 samples = ["manjaro-xfce-23.0.4-231015-linux65.iso", "manjaro-xfce-26.1.0-260812-linux71.iso"]
+size = 5142491136
 page = "https://manjaro.org/products/download/x86/"
 category = "desktop"
 family = "manjaro"
@@ -1067,7 +1068,13 @@ forum = "https://forum.manjaro.org/"
 [entry.source]
 type = "listing"
 url = "https://manjaro.org/products/download/x86/"
-regex = 'download\.manjaro\.org/xfce/(?P<version>\d+(?:\.\d+)+)/manjaro-xfce-'
+regex = 'manjaro-xfce-(?P<version>\d+\.\d+\.\d+)-\d{6}-linux\d+\.iso'
+
+[entry.artifact]
+base = "https://download.manjaro.org/xfce/{version}/"
+file = 'manjaro-xfce-{version}-\d{6}-linux\d+\.iso'
+manifest = "{file}.sha256"
+torrent = "{file}.torrent"
 
 [[entry]]
 id = "clonezilla-alternative"
