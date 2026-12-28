@@ -8,7 +8,7 @@
 #   3. manual: recognized, with a download page link
 
 schema = 1
-revision = 2026121401 # YYYYMMDDNN: the date, plus a counter for same-day changes
+revision = 2026122801 # YYYYMMDDNN: the date, plus a counter for same-day changes
 
 # ---------------------------------------------------------------------------
 # 1. Download
@@ -1075,6 +1075,7 @@ name = "Clonezilla Live (Ubuntu-based)"
 arch = "x86_64"
 match = 'clonezilla-live-(?P<version>\d{8})-[a-z]+-amd64\.iso'
 samples = ["clonezilla-live-20231102-mantic-amd64.iso", "clonezilla-live-20260705-resolute-amd64.iso"]
+size = 630194176
 page = "https://clonezilla.org/downloads.php"
 category = "rescue"
 family = "clonezilla"
@@ -1082,9 +1083,16 @@ site = "https://clonezilla.org/"
 forum = "https://sourceforge.net/p/clonezilla/discussion/"
 
 [entry.source]
+# The Ubuntu-based build, from NCHC's own server like the stable one: images
+# and a SHA256SUMS in one folder, no redirect to a mirror.
 type = "listing"
-url = "https://sourceforge.net/projects/clonezilla/rss?path=/clonezilla_live_alternative"
+url = "https://free.nchc.org.tw/clonezilla-live/alternative/stable/SHA256SUMS"
 regex = 'clonezilla-live-(?P<version>\d{8})-[a-z]+-amd64\.iso'
+
+[entry.artifact]
+base = "https://free.nchc.org.tw/clonezilla-live/alternative/stable/"
+file = 'clonezilla-live-{version}-[a-z]+-amd64\.iso'
+manifest = "SHA256SUMS"
 
 [[entry]]
 id = "manjaro-arm-xfce-generic"
@@ -2114,12 +2122,47 @@ base = "https://cf.anduinos.com/"
 file = 'AnduinOS-{version}-amd64\.iso'
 manifest = "AnduinOS-{version}-amd64.sha256"
 
-# PikaOS lists an MD5 for each ISO on its own site (iso.pika-os.com), but the
-# server answers an automated request for those files with 403, as it does for
-# the folder's index (a bot check, not something to get round). It let the KDE
-# one through at first and it was downloaded, marked weak; on 2026-11-03 it
-# began refusing GitHub's check runners too, so KDE is a link like the rest.
-# Each is its own entry so the editions are never mixed up.
+# PikaOS publishes a .sha256 beside each ISO on its own site
+# (iso.pika-os.com), but the ISO itself answers an automated request with a
+# bot check (Bunny Shield) unless the address carries the site's own
+# "?v=<size in bytes>" ending, which changes with every release and which the
+# catalog can't work out. So these are check-only links. In December 2026 the
+# editions became Full and Minimal; the older KDE, GNOME, COSMIC, Hyprland and
+# NVIDIA entries stay, hidden, so files already on a drive are still named.
+
+[[entry]]
+id = "pikaos-full"
+name = "PikaOS Full"
+arch = "x86_64"
+match = 'PikaOS-Nest-Full-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
+samples = ["PikaOS-Nest-Full-4.0-amd64-v3-26.12.27-60.iso"]
+page = "https://pika-os.com/#full"
+category = "gaming"
+family = "pikaos"
+site = "https://pika-os.com/"
+caution = "Built for x86-64-v3: it needs a processor with AVX2, roughly 2013 or later."
+
+[entry.source]
+type = "listing"
+url = "https://pika-os.com/"
+regex = 'PikaOS-Nest-Full-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
+
+[[entry]]
+id = "pikaos-minimal"
+name = "PikaOS Minimal"
+arch = "x86_64"
+match = 'PikaOS-Nest-Minimal-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
+samples = ["PikaOS-Nest-Minimal-4.0-amd64-v3-26.12.27-46.iso"]
+page = "https://pika-os.com/#minimal"
+category = "gaming"
+family = "pikaos"
+site = "https://pika-os.com/"
+caution = "Built for x86-64-v3: it needs a processor with AVX2, roughly 2013 or later."
+
+[entry.source]
+type = "listing"
+url = "https://pika-os.com/"
+regex = 'PikaOS-Nest-Minimal-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
 
 [[entry]]
 id = "pikaos-kde"
@@ -2127,37 +2170,31 @@ name = "PikaOS KDE"
 arch = "x86_64"
 match = 'PikaOS-Nest-KDE-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
 samples = ["PikaOS-Nest-KDE-4.0-amd64-v3-26.08.20-4.iso"]
-page = "https://pika-os.com/#editions"
+page = "https://pika-os.com/"
 category = "gaming"
 family = "pikaos"
 site = "https://pika-os.com/"
-caution = "Built for x86-64-v3: it needs a processor with AVX2, roughly 2013 or later."
+unlisted = true
+caution = "PikaOS stopped building this edition in December 2026. Its Full and Minimal images replace it."
 
 [entry.source]
-type = "listing"
-url = "https://pika-os.com/"
-regex = 'PikaOS-Nest-KDE-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
+type = "manual"
 
 [[entry]]
-# Every other edition shares the KDE one's version. One entry for the lot
-# checks for updates and links to the download, rather than choosing which to
-# fetch: their MD5 files can't be fetched (see above), and the NVIDIA ones are
-# 3.9 GB and up.
 id = "pikaos-other"
 name = "PikaOS (GNOME, COSMIC, Hyprland, NVIDIA)"
 arch = "x86_64"
 match = 'PikaOS-Nest-(?:GNOME|COSMIC|Hyprland|NVIDIA-[A-Za-z]+)-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
 samples = ["PikaOS-Nest-GNOME-4.0-amd64-v3-26.08.20-4.iso", "PikaOS-Nest-NVIDIA-KDE-4.0-amd64-v3-26.08.20-4.iso"]
-page = "https://pika-os.com/#editions"
+page = "https://pika-os.com/"
 category = "gaming"
 family = "pikaos"
 site = "https://pika-os.com/"
-caution = "Built for x86-64-v3: it needs a processor with AVX2, roughly 2013 or later."
+unlisted = true
+caution = "PikaOS stopped building these editions in December 2026. Its Full and Minimal images replace them; NVIDIA drivers are on both."
 
 [entry.source]
-type = "listing"
-url = "https://pika-os.com/"
-regex = 'PikaOS-Nest-(?:GNOME|COSMIC|Hyprland|NVIDIA-[A-Za-z]+)-[\d.]+-amd64-v3-(?P<version>\d+\.\d+\.\d+-\d+)\.iso'
+type = "manual"
 
 # BigLinux publishes an MD5 for each ISO on its own site (iso.biglinux.com.br),
 # so these download, are checked and are marked weak (v0.8.10). Each release
@@ -4570,3 +4607,25 @@ type = "github"
 repo = "IceWhaleTech/ZimaOS"
 tag = '(?P<version>\d+\.\d+\.\d+)'
 asset = 'zimaos-x86_64-[\d.]+_installer\.iso'
+
+# Mageia's checksum files sit only on mirrors; its own download page prints
+# the SHA-512 in the page text, which isoshelf can't read. So this is
+# update-check only: the version from the release notes the download page
+# links to.
+[[entry]]
+id = "mageia-x64"
+name = "Mageia (64-bit installer)"
+arch = "x86_64"
+match = 'Mageia-(?P<version>\d+(?:\.\d+)?)-x86_64\.iso'
+samples = ["Mageia-9-x86_64.iso", "Mageia-10-x86_64.iso"]
+page = "https://www.mageia.org/en/downloads/"
+category = "desktop"
+family = "mageia"
+icon = "disc"
+site = "https://www.mageia.org/"
+forum = "https://forums.mageia.org/"
+
+[entry.source]
+type = "listing"
+url = "https://www.mageia.org/en/downloads/"
+regex = 'Mageia_(?P<version>\d+(?:\.\d+)?)_Release_Notes'

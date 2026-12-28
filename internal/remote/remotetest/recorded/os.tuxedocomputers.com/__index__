@@ -23,12 +23,12 @@ All TUXEDO OS ISO images are protected by SHA256 checksums and a cryptographic G
 <h3>Latest builds</h3>
 /</h1>
 <table id="list"><thead><tr><th style="width:55%"><a href="?C=N&amp;O=A">File Name</a>&nbsp;<a href="?C=N&amp;O=D">&nbsp;&darr;&nbsp;</a></th><th style="width:20%"><a href="?C=S&amp;O=A">File Size</a>&nbsp;<a href="?C=S&amp;O=D">&nbsp;&darr;&nbsp;</a></th><th style="width:25%"><a href="?C=M&amp;O=A">Date</a>&nbsp;<a href="?C=M&amp;O=D">&nbsp;&darr;&nbsp;</a></th></tr></thead>
-<tbody><tr><td class="link"><a href="checksums/" title="checksums">checksums/</a></td><td class="size">-</td><td class="date">2026-Oct-19 17:01</td></tr>
-<tr><td class="link"><a href="TUXEDO-OS-202610191505.iso" title="TUXEDO-OS-202610191505.iso">TUXEDO-OS-202610191505.iso</a></td><td class="size">4.7 GiB</td><td class="date">2026-Oct-19 17:00</td></tr>
-<tr><td class="link"><a href="TUXEDO-OS-202610191505.iso.torrent" title="TUXEDO-OS-202610191505.iso.torrent">TUXEDO-OS-202610191505.iso.torrent</a></td><td class="size">373.3 KiB</td><td class="date">2026-Oct-19 17:00</td></tr>
-<tr><td class="link"><a href="TUXEDO-OS-202610191505.manifest" title="TUXEDO-OS-202610191505.manifest">TUXEDO-OS-202610191505.manifest</a></td><td class="size">159.3 KiB</td><td class="date">2026-Oct-19 17:00</td></tr>
-<tr><td class="link"><a href="TUXEDO-OS_current.iso" title="TUXEDO-OS_current.iso">TUXEDO-OS_current.iso</a></td><td class="size">4.7 GiB</td><td class="date">2026-Oct-19 17:00</td></tr>
-<tr><td class="link"><a href="TUXEDO-OS_current.manifest" title="TUXEDO-OS_current.manifest">TUXEDO-OS_current.manifest</a></td><td class="size">159.3 KiB</td><td class="date">2026-Oct-19 17:00</td></tr>
+<tbody><tr><td class="link"><a href="checksums/" title="checksums">checksums/</a></td><td class="size">-</td><td class="date">2026-Dec-23 17:21</td></tr>
+<tr><td class="link"><a href="TUXEDO-OS-202612231528.iso" title="TUXEDO-OS-202612231528.iso">TUXEDO-OS-202612231528.iso</a></td><td class="size">4.6 GiB</td><td class="date">2026-Dec-23 17:20</td></tr>
+<tr><td class="link"><a href="TUXEDO-OS-202612231528.iso.torrent" title="TUXEDO-OS-202612231528.iso.torrent">TUXEDO-OS-202612231528.iso.torrent</a></td><td class="size">368.9 KiB</td><td class="date">2026-Dec-23 17:20</td></tr>
+<tr><td class="link"><a href="TUXEDO-OS-202612231528.manifest" title="TUXEDO-OS-202612231528.manifest">TUXEDO-OS-202612231528.manifest</a></td><td class="size">160.3 KiB</td><td class="date">2026-Dec-23 17:20</td></tr>
+<tr><td class="link"><a href="TUXEDO-OS_current.iso" title="TUXEDO-OS_current.iso">TUXEDO-OS_current.iso</a></td><td class="size">4.6 GiB</td><td class="date">2026-Dec-23 17:20</td></tr>
+<tr><td class="link"><a href="TUXEDO-OS_current.manifest" title="TUXEDO-OS_current.manifest">TUXEDO-OS_current.manifest</a></td><td class="size">160.3 KiB</td><td class="date">2026-Dec-23 17:20</td></tr>
 </tbody></table><br />
 <span style="font-size: small;color: #bbb;">&copy; TUXEDO Computers  --  <a style="color: #bbb;" href="https://tuxedocomputers.com/os">  Go to main website</a></style>
 </body>
