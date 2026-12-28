@@ -9,6 +9,29 @@ Every image here was checked against the project's own site before it went in.
 Something missing? [Ask for it](https://github.com/ZachCurry13/isoshelf/issues/new?template=missing-image.yml);
 requests are looked at every Monday.
 
+## 2026-12-28
+
+### Added (revision 2026122801)
+- **PikaOS Full** and **PikaOS Minimal**, the two editions PikaOS now builds.
+  isoshelf tells you when a new one is out and links to the download page.
+- **Mageia** (the 64-bit installer), update check and link to the download
+  page.
+
+### Changed
+- **Clonezilla Live (Ubuntu-based)** now downloads, checked against the
+  SHA-256 on Clonezilla's own server (NCHC), like the stable build.
+- PikaOS's older **KDE, GNOME, COSMIC, Hyprland and NVIDIA** editions are no
+  longer listed under Add images. A copy you already have is still
+  recognized, with a note saying Full and Minimal replaced it.
+- Newer versions picked up from each project's site, among them Linux Mint 27,
+  MX Linux 25.4 and a new Bazzite build.
+
+### Not fixed yet
+- **pfSense CE**: Netgate's file server has not answered since at least
+  2026-12-21, so the update check for it fails. Nothing else was changed.
+- **Trisquel**: its download server's certificate expired on 2026-12-23, so
+  isoshelf refuses to talk to it until Trisquel renews it.
+
 ## 2026-12-14
 
 ### Changed (revision 2026121401)

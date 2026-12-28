@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Download Mageia 10 </title>
+    <meta name="description" content="Download Mageia 10 DVD, LiveDVD, network install ISO images.">
+    <meta name="keywords" content="mageia, Mageia 10, linux, free, download, iso, torrent, vm, http, ftp, rsync, bittorrent">
+    <meta name="robots" content="index,nofollow,nosnippet">
+    <link rel="canonical" href="/en/10/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/g/style/bootstrap.min.css">
+    <link rel="stylesheet" href="/g/style/bootstrap_theme.css">
+    <link rel="stylesheet" href="/g/style/common_footer.css">
+    <link rel="icon" type="image/png" href="/g/favicon.png" />
+    <style>
+
+input[type="radio"]:checked + label,.ui-button:active  {
+    background: #2383C2;
+    background: -webkit-linear-gradient(top, #3494D3 0%, #2383C2 50%);
+    background: -moz-linear-gradient(top, #3494D3 0%, #2383C2 50%);
+    background: -o-linear-gradient(top, #3494D3 0%, #2383C2 50%);
+    background: linear-gradient(top, #3494D3 0%, #2383C2 50%);
+    color: white;
+}
+input[type="radio"], input[type="submit"], .popover-content  {
+    display: none;
+}
+.warn {
+	color:#a00;
+}
+</style>
+</head>
+<body class="release downloads" >
+    <header id="hmgn" class="sticky-top"><!--googleoff: all-->
+    <div class="mganav">
+        <nav id="mgnav" class="container navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand text-hide" href="//www.mageia.org/en">Mageia</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+                <div class="collapse navbar-collapse" style="text-align: left;" id="navbarNav">
+                    <ul class="navbar-nav mr-auto"><li class="nav-item"><a href="//www.mageia.org/en/about/" class="about nav-link" title="Learn more about Mageia.">About&nbsp;us</a></li><li class="nav-item"><a href="//www.mageia.org/en/downloads/" class="downloads nav-link" title="Download Mageia ISO and updates.">Downloads</a></li><li class="nav-item"><a href="//www.mageia.org/en/support/" class="support nav-link" title="Get support from Mageia community.">Support</a></li><li class="nav-item"><a href="//wiki.mageia.org/" class="wiki nav-link" title="Wiki of the Mageia Community">Wiki</a></li><li class="nav-item"><a href="//www.mageia.org/en/doc/" class="doc nav-link" title="Documentations of Mageia">Docs</a></li><li class="nav-item"><a href="//www.mageia.org/en/community/" class="community nav-link" title="">Community</a></li><li class="nav-item"><a href="//www.mageia.org/en/contribute/" class="contribute nav-link" title="You too can build Mageia with us!">Contribute</a></li><li class="nav-item"><a href="//www.mageia.org/en/donate/" class="donate nav-link" title="">Donate</a></li><li class="nav-item"><a href="//identity.mageia.org/" class="you nav-link" title="Your Mageia online account.">You</a></li><li class="nav-item"><a href="//www.mageia.org/en/contact/" class="contact nav-link" title="Contact Us">Contact</a></li></ul><ul class="navbar-nav"><li class="nav-item"><a class="nav-link globe-icon" href="#langsModal" data-toggle="modal" data-target="#langsModal">English</a></li></ul>
+                </div>
+            </nav>
+    </div><!--googleon: all-->
+</header><div class="modal fade" id="langsModal">
+   <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+        </div>
+       <div class="modal-body">
+            <form class="form-group" id="lang_form" dir="ltr" method="get" action="/">
+            <input class="form-control" type="hidden" name="furl" value="/en/downloads/" />
+                <select class="form-control custom-select" id="flang" name="flang" dir="ltr" onchange="this.form.submit()">
+                <option value="af">Afrikaans</option><option value="ar">العربية/عربي</option><option value="ast">Asturianu</option><option value="bg">Български</option><option value="bn">বাংলা</option><option value="ca">Català</option><option value="cy">Cymraeg</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="en" selected="selected">English</option><option value="en-gb">English GB</option><option value="eo">Esperanto</option><option value="es">Español</option><option value="et">Eesti</option><option value="eu">Euskara</option><option value="fi">Suomeksi</option><option value="fr">Français</option><option value="he">עברית</option><option value="hi">हिन्दी</option><option value="hr">Hrvatski</option><option value="hu">Magyar</option><option value="ia">Interlingua</option><option value="id">Bahasa Indonesia</option><option value="it">Italiano</option><option value="ja">日本語</option><option value="lo">ພາສາລາວ</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="nb">Bokmål</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="pms">Piemontèis</option><option value="pt">Português</option><option value="pt-br">Português do Brasil</option><option value="ro">Română</option><option value="ru">Русский</option><option value="sco">Scots</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="sq">Gjuha shqipe</option><option value="sr">Српски</option><option value="sv">Svenska</option><option value="tg">Тоҷикӣ</option><option value="th">ภาษาไทย</option><option value="tr">Türkçe</option><option value="uk">Українська</option><option value="ur">اردو</option><option value="zh-cn">简体中文</option><option value="zh-tw">正體中文</option>
+                </select>
+            <noscript><div><input type="submit" id="lang_submit" value="Hop!" /></div></noscript>
+            </form>
+        </div>
+      </div>
+    </div>
+</div> <!--end modal -->
+    <h1 id="mgnavt">Download <strong>Mageia 10 </strong></h1>
+        <div id="mgnavsub"><ul id="mgnavsubl" class="nav nav-pills flex-column flex-sm-row justify-content-center"><li class="text-sm-center nav-item"><a href="/en/10/" class="nav-link">Mageia&nbsp;10</a></li><li class="text-sm-center nav-item"><a href="/en/downloads/" class="nav-link active">Download</a></li><li class="text-sm-center nav-item"><a href="https://wiki.mageia.org/en/Mageia_10_Release_Notes" class="nav-link">Release notes</a></li><li class="text-sm-center nav-item"><a href="https://wiki.mageia.org/en/Mageia_10_Errata" class="nav-link">Errata</a></li></ul></div>
+    <div id="doc4" class="yui-t7" style="margin-bottom: 0px;">
+        <div id="bd" role="main">
+            <div class="yui-ge bb1 row">
+            <div class="yui-u first col-md-8">
+
+<noscript>
+<div class="para alert alert-info"><p>It looks like you have JavaScript disabled. Please <a href="http://www.enable-javascript.com/">enable</a> it to have better rendering. At the <a href="#NoscriptDownload">end</a> of this page there will be download link for you, but what is written between is important.</p></div>
+<style>.pop{display: none;} .popover-content{display:block ;}</style>
+</noscript>
+
+<div class="para">
+        <p>
+    Mageia is provided as ISO image files that have to be written to blank <a href="https://wiki.mageia.org/en/Writing_CD_and_DVD_images">CD or DVD discs</a>.     <br>
+    All ISOs can also be launched from a <a href="https://wiki.mageia.org/en/Installation_Media#Dump_Mageia_ISO_on_a_USB_flash_drive">USB drive</a>.</p><p>To <a href="#" data-tip="iso2usb" class="pop">dump</a> a Mageia installation ISO on a USB stick, you may try one of several tools:</p><ul><li>For Linux, IsoDumper, available inside repo. Or any tools based on <span class="italic" >dd</span>. <span class="warn">UNetbootin is not supported.</span>    </li>
+    <li>For Windows please have a look on our <a href="https://wiki.mageia.org/en/Dump_Mageia_ISO_on_a_USB_flash_drive_-_Alternative_tools">wiki</a> for your options.</li>    </ul>
+    <div id="iso2usbEx" class="popover-content"><p>
+    "Dumping" an image onto a flash device destroys any prior file-system in the partition; access to any data not destroyed will be lost, and partition capacity will be reduced to the image size. In other words, all prior data on the device is at risk.    </p></div>
+    <p>
+    If you have <a href="http://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface">UEFI</a>, a procedure is available in the <a href="https://wiki.mageia.org/en/Installing_on_systems_with_UEFI_firmware">wiki</a>.    </p>
+<p></p></div>
+
+<div class="para" id="format">
+
+<div id="classicalEx" class="popover-content">
+    <h2>Classical Installation Flavours</h2>
+    <p>The Classical ISO is the traditional way to install Mageia directly. Take a look at the complete <a href="../doc/">documentation</a> for this installer.</p>    <p>
+        Up to 167 locales are supported:            Deutsch, English, Español, Français, Italiano, Português, Svenska, Nederlands, Polski, Dansk, Pусский
+        and so much more!        <a href="https://wiki.mageia.org/en/Available_locales" hreflang="en">See the comprehensive list</a>.
+    </p>
+    <p>These ISOs contains Free Software and some proprietary drivers.You will be asked of which kind of Software you want to install.The installer includes the capability of adding the online Mageia repositories during the installation, which means you can install even more packages than those available on the ISO.    </p>
+
+    <p class="dlinfo">For 32 and 64bit, size of the ISOs is about 4.1GB.</p>
+</div>
+
+
+<div id="liveEx" class="popover-content">
+    <h3>LiveDVDs</h3>
+    <p>Live ISO's let you try Mageia 10 without installation. You can run Mageia directly from a DVD or USB device, and try it using one of the graphical user interfaces such as GNOME, Plasma or Xfce.</p><p>If you are happy with the Mageia experience, you can then install it onto your hard drive from the Live media.</p>
+    <p>Use LiveDVDs for fresh new installs ONLY.    <span class="warn">DO NOT use these LiveDVDs to upgrade from the prior Mageia release!</span>
+    Use a classical installation and see <a href="https://wiki.mageia.org/en/Mageia_10_Release_Notes#Upgrading_from_Mageia_9" hreflang="en">upgrade guide</a>.    </p>
+
+    <p class="dlinfo">For LiveDVDs, size of the ISOs is about 4 - 5GB.</p></div>
+
+<div id="lanEx" class="popover-content">
+    <h3>Wired Network-based Installation CD</h3><p>Download quickly and immediately boot into install mode from <em>wired</em> network or a local disk.</p><p>Have a look in the <a href="https://wiki.mageia.org/en/Boot.iso_install">wiki</a> to get a list of possibilities.</p><p class="dlinfo">Size of the ISOs is about 50MB.</p></div>
+
+<div class="d-sm-flex justify-content-center">
+    <input type="radio" value="DVD" name="format" id="classical"/>
+    <label for="classical" class="btn btn-outline-primary" >Classic Installation     <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="classical">?</a></label>    <input type="radio" id="live" value="Live" name="format" />
+    <label for="live" class="btn btn-outline-primary">Live Media    <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="live">?</a></label>    <input type="radio" id="lan" value="netinstall" name="format" />
+    <label for="lan" class="btn btn-outline-primary">Network Installation    <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="lan">?</a></label>
+</div>
+</div>
+
+
+<div class="para" id="desktop">
+    <h2>Desktop</h2>
+    <div id="gnomeEx" class="popover-content">
+        <h3>GNOME Desktop</h3>            </div>
+    <div id="kdeEx" class="popover-content">
+        <h3>Plasma Desktop</h3>            </div>
+    <div id="xfceEx" class="popover-content">
+        <h3>Xfce Desktop</h3>            </div>    
+
+    <div class="d-sm-flex justify-content-center">
+        <input type="radio" id="kde" value="Plasma" name="desktop" />
+        <label for="kde" class="btn btn-outline-primary">Plasma Desktop        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="kde">?</a></label>
+        <input type="radio" id="gnome" value="GNOME" name="desktop" />
+        <label for="gnome" class="btn btn-outline-primary">GNOME Desktop        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="gnome">?</a></label>
+        <input type="radio" id="xfce" value="Xfce" name="desktop" />
+        <label for="xfce" class="btn btn-outline-primary">Xfce Desktop        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="xfce">?</a></label>
+    </div>
+</div>
+<div class="para" id="nat">
+    <h2>Network installer</h2>
+    <div id="freeEx" class="popover-content">
+        <h3>Network installer, Free Software CD</h3><p>Contain only free software</p>    </div>
+    <div id="nonfreeEx" class="popover-content">
+        <h3>Network installer + nonfree firmware CD</h3><p>Contain nonfree drivers needed for some disc controllers, some network cards, etc.</p>    </div>
+    <div class="d-sm-flex justify-content-center">
+        <input type="radio" id="free" value="-" name="nat" />
+        <label for="free" class="btn btn-outline-primary">Free Software CD        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="free">?</a></label>
+        <input type="radio" id="nonfree" value="nonfree" name="nat" />
+        <label for="nonfree" class="btn btn-outline-primary">Nonfree Firmware CD        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="nonfree">?</a></label>
+    </div>
+</div>
+
+<div class="para" id="arch">
+    <h2>Supported Architecture</h2>    <div id='64bEx' class="popover-content">
+        <h3>64 bit</h3><p>Most new computers support x86-64 (also known as AMD64 and Intel64), but some laptop processors and netbook processors do not support it.</p>    </div>
+    <div id='32bEx' class="popover-content">
+        <h3>32 bit</h3><p>This version runs on all PCs including those that support 64 Bit. If you have more than 3 GB of RAM you should prefer the 64 Bit version though.</p>    </div>
+
+    <div class="d-sm-flex justify-content-center">
+        <input type="radio" id="32b" value="i686" name="arch" />
+        <label for="32b" class="btn btn-outline-primary">32 bit        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="32b">?</a></label>
+        <input type="radio" id="64b" value="x86_64" name="arch" />
+        <label for="64b" class="btn btn-outline-primary">64 bit        <a role="button" class="badge badge-pill badge-info text-white pop" data-tip="64b">?</a></label>
+    </div>
+</div>
+
+<div class="dllink para" id="dllink" >
+    <h2>Download Method</h2>    <div id="directEx" class="popover-content">
+        <h3>Direct Link</h3><p>You will be redirected to a HTTP or FTP mirror.</p>    </div>
+
+
+    <div id="torrentEx" class="popover-content">
+    <h3>BitTorrent</h3><p>We recommend you to use <a href=http://en.wikipedia.org/wiki/BitTorrent>BitTorrent</a> for downloading as it usually give a higher speeds and more reliable download of large files.</p>    </div>
+
+    <div class="d-sm-flex justify-content-center">
+            <a href="#" id="torrentlink" class="btn btn-outline-primary">BitTorrent        <span class="badge badge-pill badge-info text-white pop" data-tip="torrent">?</span></a>        <a href="#" id="directlink" class="btn btn-outline-primary" >Direct Link        <span class="badge badge-pill badge-info text-white pop" data-tip="direct">?</span></a>
+    </div>
+</div>
+
+<noscript>
+<div class="para" id="NoscriptDownload"><a href="/downloads/alternative/">Alternative downloads</a></div>
+</noscript>
+                </div>
+
+                <div class="yui-u col">
+                    <div class="para mt-3">
+                        <ul class="hl">
+                            <li><a href="https://wiki.mageia.org/en/Mageia_10_Release_Notes">Release notes</a></li>
+                            <li><a href="https://wiki.mageia.org/en/Mageia_10_Errata">More about known issues or limitation in installation and usage</a></li>
+                            <li><a href="https://wiki.mageia.org/en/Installation_Media">Which to choose</a></li>                            <li><a href="https://wiki.mageia.org/en/Installation_Media#Dump_Mageia_ISO_on_a_USB_flash_drive">Get ISO on USB flash drive</a></li>                            <li>Newcomer? <a href="https://wiki.mageia.org/en/Newcomers_start_here">Here's a wiki page for you.</a></li>                            <li>Help us on <a href="../contribute/">Mageia</a></li>                                                        <li><a href="../downloads/alternative/">Alternative downloads</a></li>
+                        </ul>
+
+                            <h3>Upgrading<br>from Mageia 9 ?</h3><ul class="hl"><li><strong>do not</strong> use LiveDVDs;</li><li>see the <a href="https://wiki.mageia.org/en/Mageia_10_Release_Notes#Upgrading_from_Mageia_9" hreflang="en">upgrade guide</a></li></ul>
+                    </div>
+                    <hr>
+                </div>
+            </div>
+        </div>
+    </div>
+<hr class="divider">
+<div id="down">
+    <div class="container">
+        <ul id="navb"><li><a class="nav-support" href="/en/support/">Support</a></li><li><a class="nav-community" href="/en/community/">Community</a></li><li><a class="nav-about" href="/en/about/">About&nbsp;Mageia.Org</a></li></ul>
+        <hr class="divider">
+        <p id="fnotes">
+            <a href="/en/map/">Sitemap</a>
+            | <a href="/en/about/policies/privacy/">Privacy policy</a>
+        </p>
+    </div>
+</div>
+<script src="/g/js/jquery.min.js"></script>
+<script src="/g/js/popper.min.js"></script>
+<script src="/g/js/bootstrap.min.js"></script>
+<script>
+
+$(function () {
+
+
+$('.pop').each(function () {
+  $(this).popover({
+    html: true,
+    container: 'body',
+    trigger: 'manual',
+    placement: 'auto',
+    content: function () {
+      var id = $(this).data('tip')
+      return $('#' + id + 'Ex').html();
+    }
+  }).on('mouseenter', function () {
+    var _this = this;
+    $(this).popover('show');
+    $('.popover').on('mouseleave', function () {
+      $(_this).popover('hide');
+    });
+  }).on('mouseleave', function () {
+    var _this = this;
+    setTimeout(function () {
+      if (!$('.popover:hover').length) {
+        $(_this).popover('hide');
+      }
+    }, 300);
+  });
+});
+});
+
+function lazyload(){
+$('img.lazy').each(function(){
+        $(this)
+        .attr( 'src', $(this).data('src') )
+        .removeClass('hidden')
+        .removeAttr('data-src');
+});
+}
+
+    $('#arch,#nat,#desktop,#dllink').hide();
+    $('input[name=format]').click(function () {
+        $('#arch')[this.id == 'classical' ? 'slideDown' : 'slideUp']();
+        $('label[for="32b"]').show();
+        $('input[name="desktop"],input[name="nat"],input[name="arch"],input[name="dllink"]').prop('checked', false);
+        $('#desktop')[this.id == 'live' ? 'slideDown' : 'slideUp']();
+        $('#nat')[this.id == 'lan' ? 'slideDown' : 'slideUp']();
+        $('#dllink')[$('#lan,#live,#classical').is(':checked') ? 'slideUp' : 'slideDown']();
+    });
+
+    $('input[name=nat]').click(function () {
+        $('#arch')[ $('#free,#nonfree').is(':checked') ? 'slideDown' : 'slideUp']();
+    });
+
+    $('input[name=desktop]').click(function () {
+        $('#arch')[ $('#gnome,#kde,#xfce').is(':checked') ? 'slideDown' : 'slideUp']();
+        $('label[for="32b"]')[$('#gnome,#kde').is(':checked') ? 'hide' : 'show']()
+        $('#dllink')[$('#lan,#live,#classical').is(':checked') ? 'slideUp' : 'slideDown']();
+        lazyload();
+    });
+
+    $('input[name=arch]').click(function () {
+        $('#dllink')[$('#32b,#64b').is(':checked') ? 'slideDown' : 'slideUp']();
+        $('input[name="dllink"]').prop('checked', false);
+        $('#torrentlink')[$('#lan').is(':checked') ? 'hide' : 'show']();
+    });
+
+    $('#directlink,#torrentlink').hover(function () {
+        format = $('input[name=format]:checked').val();
+        desktop = $('input[name=desktop]:checked').val();
+        nat = (nat = $('input[name=nat]:checked').val()) == '-' ? '-' : '-' + nat + '-';
+        arch = $('input[name=arch]:checked').val();
+        getname ='Mageia-10' + '-';
+        file = $('#live').is(':checked') ? getname + format + '-' + desktop + '-' + arch + '.iso' : $('#classical').is(':checked') ? getname + arch + '.iso' : getname + format + nat + arch + '.iso';
+        file = (this.id == 'torrentlink') ? file + '&torrent=1' :  file ;
+        $("a.btn").attr('href','../downloads/get/?q=' + file);
+    });
+</script>
+</body>
+</html>

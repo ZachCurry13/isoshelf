@@ -86,17 +86,17 @@ img.banner {
 <p>Finnix is the <em>original</em> utility live Linux distribution. Write it to a USB flash drive or burn it to a CD, boot it, and you're seconds from a root prompt with hundreds of utilities available for recovery, maintenance, testing and more.</p>
 
 <h2 class="download">
-<a href="https://www.finnix.org/releases/251/finnix-251.iso">
-Download Finnix 251
+<a href="https://www.finnix.org/releases/252/finnix-252.iso">
+Download Finnix 252
 <img src="usbthumbdrive-blue.svg" class="wordsize-image" alt="USB thumb drive icon">
 <img src="cd-blue.svg" class="wordsize-image" alt="CD icon">
 </a>
 </h2>
 <p>
-577 MiB AMD64 ISO image, released 2025-11-17<br/>
-<a href="https://www.finnix.org/releases/251/finnix-251.iso">ISO download</a> &bull;
-<a href="https://www.finnix.org/releases/251/finnix-251.iso.torrent">BitTorrent download</a> &bull;
-<a href="https://blog.finnix.org/2025/11/17/finnix-251-released/">Release announcement</a>
+647 MiB AMD64 ISO image, released 2026-12-22<br/>
+<a href="https://www.finnix.org/releases/252/finnix-252.iso">ISO download</a> &bull;
+<a href="https://www.finnix.org/releases/252/finnix-252.iso.torrent">BitTorrent download</a> &bull;
+<a href="https://blog.finnix.org/2026/12/22/finnix-252-released/">Release announcement</a>
 </p>
 
 <video width="640" height="360" controls poster="finnix-boot.png">

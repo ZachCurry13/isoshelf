@@ -144,7 +144,7 @@ func TestCheckJSON(t *testing.T) {
 	}
 	for path, want := range map[string]struct{ status, latest string }{
 		"pop-os_22.04_amd64_intel_56.iso":   {"update available", "58"},
-		"linuxmint-22.3-cinnamon-64bit.iso": {"up to date", "22.3"},
+		"linuxmint-22.3-cinnamon-64bit.iso": {"update available", "27"},
 		"CentOS-7-i386-Minimal-2009.iso":    {"EOL", "2009"},
 		"netboot.xyz.iso":                   {"update available", "3.0.3"},
 	} {

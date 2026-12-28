@@ -69,7 +69,6 @@ Update and EOL checks work, but there's nothing to download yet.
   filename.
 - **Manjaro ARM Xfce (generic)**: github `manjaro-arm/generic-images`, last
   release 23.02; its assets predate GitHub digests and only have `.sha1` files.
-- **Clonezilla (Ubuntu-based)**: SourceForge RSS; no checksum file found.
 - **TrueNAS Community Edition (SCALE)**: endoflife `truenas` (about one point
   release behind the download page). Download folders carry a codename
   (`TrueNAS-SCALE-Goldeye/25.10.7/`) that can't be derived from the version.
@@ -111,10 +110,7 @@ can't (never a checksum from a mirror, a forum or a third party). When one is
 done it becomes a downloadable entry and comes off this list.
 
 1. Manjaro (`manjaro-xfce`, `manjaro-arm-xfce-generic`)
-2. Clonezilla (`clonezilla-alternative`)
-3. KDE neon (`kde-neon-user`; its site sends every file to a mirror)
-4. PikaOS (`pikaos-kde`, `pikaos-other`)
-5. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
+2. MX Linux (`mx-linux-xfce-x64`, `mx-linux-xfce-x32`)
 
 ## Torrents
 
@@ -142,23 +138,20 @@ and moves ruled-out ones to "Ruled out" with the reason.
    If the catalog can't follow that link, leave it out and say so. Left out
    2026-12-07: `latest.iso.sha256` is a redirect, and the recorder can't
    replay one, so it needs a code change first.
-2. Puppy Linux
-3. PCLinuxOS
-4. Mageia
-5. pearOS
-6. ChromeOS Flex (Google's own installer; probably link only)
-7. Exton
-8. HackerOS
-9. Linuxfx
-10. KDE Linux
-11. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
-12. Aurora
-13. OPNsense
-14. Talos Linux
-15. Proxmox Datacenter Manager
-16. LibreELEC
-17. Umbrel
-18. Memtest86+
+2. pearOS
+3. ChromeOS Flex (Google's own installer; probably link only)
+4. Exton
+5. HackerOS
+6. Linuxfx
+7. KDE Linux
+8. Bazzite's Deck variants with NVIDIA or KDE, and the older `bazzite-nvidia`
+9. Aurora
+10. OPNsense
+11. Talos Linux
+12. Proxmox Datacenter Manager
+13. LibreELEC
+14. Umbrel
+15. Memtest86+
 
 ### Manual entries to look at again
 
@@ -190,6 +183,20 @@ discontinued.
 
 ### Ruled out
 
+- **KDE neon** as a download (2026-12-28): `files.kde.org` has no checksum
+  file beside the image any more (the `.sha256sum` answers 404; only a `.sig`
+  is there, and the catalog carries no signing keys yet), and the image itself
+  is sent to a mirror. Stays update-check only.
+- **PikaOS** as a download (2026-12-28): a `.sha256` now sits beside each ISO
+  on `iso.pika-os.com`, but the ISO answers an automated request with a bot
+  check (Bunny Shield) unless the address ends in the site's own
+  `?v=<size in bytes>`, which changes every release. Taking the link from the
+  page would need a change in isoshelf. Stays update-check only.
+- **Puppy Linux** (2026-12-28): there is no single release: each "puppy" is
+  its own build, and the images sit on mirrors (ibiblio and others) and in the
+  forum. The project's GitHub releases carry kernel kits, not images.
+- **PCLinuxOS** (2026-12-28): its download page answers every automated
+  request with a bot check (Cloudflare), so nothing on it can be checked.
 - **NixOS** as a download (2026-12-14): the `latest-` image and its `.sha256`
   on channels.nixos.org both redirect to a folder named after a build
   (`releases.nixos.org/nixos/26.05/nixos-26.05.NNNNN.HASH/`), and the only
@@ -202,7 +209,6 @@ discontinued.
   the project's download page, not in a file, and the images sit on
   archive.org and SourceForge. Needs page-text checksum reading first (as
   Garuda's redirect needs a code change).
-- **KDE neon**: added as update-check only, see below.
 - **Tails** as a download (2026-12-07): the checksum is on tails.net, but only
   inside `latest.json`, which isoshelf can't read. It would take a change in
   isoshelf.
@@ -261,6 +267,8 @@ discontinued.
   2026-11-03, so KDE became check-only as well), and has a bot check on its
   folder index. All its editions are check-only entries (`pikaos-kde`,
   `pikaos-other`): their ISOs answer, their checksums can't be fetched.
+  (In December 2026 those editions were replaced by Full and Minimal; see
+  "Added 2026-12-28".)
   BigLinux's `.iso.md5` files are on its own site, and agree with the
   MD5 printed on its download page.
 - **AnduinOS** downloads (2026-11-03): the SHA-256 file on its own site is a bare
@@ -350,7 +358,7 @@ Checked live the same day, and all of them resolve in a full recorder run.
 | Fedora Workstation, Fedora KDE | endoflife `fedora`, latest | `Fedora-{edition}-{version}-{compose}-x86_64-CHECKSUM` | The checksum file is named after the compose (`44-1.7`), which no version source gives, so the image is found in the release folder (`{cycle}`) first and the compose read from its name: a named group in `file` (since v0.8.9). It followed the newest release by hand until 2026-11-03 (#6). `dl.fedoraproject.org` is the master and doesn't redirect; `download.fedoraproject.org` sends you to a mirror. If endoflife lists a new Fedora before its images are published, the Monday check fails for it until they are. |
 | Arch Linux | listing of `geo.mirror.pkgbuild.com/iso/latest/sha256sums.txt` | the same file | Monthly, named by date. The folder also holds an unversioned `archlinux-x86_64.iso` copy, which stays unrecognized on purpose. |
 | openSUSE Tumbleweed | listing of `download.opensuse.org/tumbleweed/iso/` | `…-Snapshot{version}-Media.iso.sha256` | Rolling, one snapshot per day. The `-Current` names redirect to whichever snapshot is newest, so the dated name is read from the folder. |
-| Clonezilla Live (stable) | listing of `free.nchc.org.tw/clonezilla-live/stable/CHECKSUMS.TXT` | the same file | Clonezilla is developed at NCHC, whose server carries the stable images and checksums without redirecting. The file has MD5, SHA1 and SHA256 sections; the strongest wins. The older `clonezilla-alternative` entry is the Ubuntu-based build and stays check-only. |
+| Clonezilla Live (stable) | listing of `free.nchc.org.tw/clonezilla-live/stable/CHECKSUMS.TXT` | the same file | Clonezilla is developed at NCHC, whose server carries the stable images and checksums without redirecting. The file has MD5, SHA1 and SHA256 sections; the strongest wins. The `clonezilla-alternative` entry, the Ubuntu-based build, downloads from the same server since 2026-12-28. |
 | GParted Live | listing of `gparted.org/gparted-live/stable/CHECKSUMS.TXT` | the same file, by absolute URL | Images are on SourceForge, checksums on gparted.org: bytes from a mirror, checksums from the origin. It must be the `/project/gparted/gparted-live-stable/{version}/` path — the short `/gparted/<file>` one serves a "your download is starting" web page, which is how the size check caught it at 143 KB. |
 
 ### Entries with a release number written in
@@ -505,3 +513,17 @@ tool).
 
 Left out the same day: **Aurora, LibreELEC** (no current image address found in a
 quick look), **Umbrel** (its GitHub release holds no image).
+
+## Added 2026-12-28
+
+| Entry | Source | Checksums | Notes |
+|---|---|---|---|
+| Clonezilla Live (Ubuntu-based), now downloadable | listing of `free.nchc.org.tw/clonezilla-live/alternative/stable/SHA256SUMS` | the same file | NCHC's own server, as for the stable build; no redirect. Was update-check only from SourceForge's RSS. |
+| PikaOS Full, PikaOS Minimal (check-only) | listing of `pika-os.com` | none usable: see "Ruled out" | PikaOS replaced its KDE, GNOME, COSMIC, Hyprland and NVIDIA editions with these two in December 2026. The old entries stay, hidden, with a note, so files already on a drive are still named. |
+| Mageia 64-bit installer (check-only) | listing of `www.mageia.org/en/downloads/` (the release-notes link) | none usable | The `.sha512` files are only on mirrors; the hash is printed on the download page, which isoshelf can't read (like SparkyLinux). Only the classic 64-bit installer for now; the Live images could follow. |
+
+Left as they were: **pfSense CE** (`atxfiles.netgate.com` has timed out
+since at least 2026-12-21; the download page now offers only Netgate's
+installer, so no new address for the CE ISO was found) and **Trisquel**
+(`cdimage.trisquel.info`'s certificate expired on 2026-12-23). Both keep
+their recordings from before.

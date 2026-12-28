@@ -7,7 +7,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="author" content="MirrorCache contributors">
 
-      <meta name="csrf-token" content="39348b9e9a7266cb0c65ab9d57a61d038dba9ab80fcd3192a2798da364b429163fb3bfb060373123" />
+      <meta name="csrf-token" content="7f643e9d3639252d2c8314c3dddfaafd4daf0a8b33591a8cbcc32263302d1dbb24718f77d10cbfdf" />
       <meta name="csrf-param" content="csrf_token" />
 
 
@@ -501,7 +501,7 @@ tr.td.a::after{
         <a class="list-inline-item" href="https://en.opensuse.org/Imprint">Legal notice</a>
         <a class="list-inline-item" href="https://github.com/openSUSE/MirrorCache">Source code</a>
         <a class="list-inline-item" href="https://github.com/openSUSE/MirrorCache/issues/new">Report issue</a>
-        <a>MirrorCache 1.106
+        <a>MirrorCache 1.107
 </a>
       </div>
     </div>

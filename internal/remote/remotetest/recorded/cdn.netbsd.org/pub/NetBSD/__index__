@@ -40,7 +40,7 @@ tr:nth-child(even) { background: lavender; }
 <tr><td><a href="images/">images/</a><td>03-Nov-2026 12:37<td align=right>1kB
 <tr><td><a href="install-images/">install-images/</a><td>03-Nov-2026 12:37<td align=right>1kB
 <tr><td><a href="iso/">iso/</a><td>03-Nov-2026 12:37<td align=right>1kB
-<tr><td><a href="misc/">misc/</a><td>12-Jul-2026 15:50<td align=right>4kB
+<tr><td><a href="misc/">misc/</a><td>26-Dec-2026 10:43<td align=right>4kB
 <tr><td><a href="packages/">packages/</a><td>25-Mar-2012 16:15<td align=right>1kB
 <tr><td><a href="releng/">releng/</a><td>03-Nov-2026 06:59<td align=right>1kB
 <tr><td><a href="security/">security/</a><td>08-Sep-2017 14:18<td align=right>1kB
